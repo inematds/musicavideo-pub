@@ -4,6 +4,509 @@
  "musicavideo": [
   {
    "fonte": "musicavideo",
+   "slug": "classic-1980s-arena-rock-anthem-119-bpm",
+   "mvd": "MVD#167",
+   "titulo": "Alive Tonight",
+   "quando": "2026-09-08T02:40:35-03:00",
+   "atualizado": "2026-09-08T09:43:58-03:00",
+   "origem": "",
+   "origem_mvd": "",
+   "solicitacao": "Classic 1980s arena rock anthem, 119 BPM, E major. Driving staccato piano intro expanding into energetic drums, melodic bassline, soaring expressive male tenor lead vocals, roaring distorted rock guitars, and an explosive uplifting chorus.",
+   "genero": "classic 1980s arena rock anthem",
+   "bpm": 119,
+   "tom": "Mi maior",
+   "estados": {
+    "musica": "pronto",
+    "capa": "pronto",
+    "clipe": "pronto"
+   },
+   "motores": {
+    "musica": "kie:suno-v4.5",
+    "capa": "agnes:agnes-image-2.1-flash",
+    "clipe": "agnes:agnes-video-v2.0"
+   },
+   "custo": 0.08,
+   "tags": [
+    "eufórico",
+    "triunfante",
+    "nostálgico",
+    "de estádio",
+    "crescente"
+   ],
+   "capa": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/classic-1980s-arena-rock-anthem-119-bpm/capa.png",
+   "thumb": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/classic-1980s-arena-rock-anthem-119-bpm/capa-thumb.jpg",
+   "capas": [
+    {
+     "url": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/classic-1980s-arena-rock-anthem-119-bpm/capa.png",
+     "rotulo": "quadrada 1:1"
+    },
+    {
+     "url": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/classic-1980s-arena-rock-anthem-119-bpm/capa-v1.png",
+     "rotulo": "variante · faixa 1"
+    },
+    {
+     "url": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/classic-1980s-arena-rock-anthem-119-bpm/capa-v2.png",
+     "rotulo": "variante · faixa 2"
+    }
+   ],
+   "clipe": null,
+   "faixa": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/classic-1980s-arena-rock-anthem-119-bpm/faixa-1.mp3",
+   "faixas": [
+    {
+     "url": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/classic-1980s-arena-rock-anthem-119-bpm/faixa-1.mp3",
+     "nome": "faixa-1.mp3",
+     "n": "1",
+     "aprovada": true,
+     "thumb": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/classic-1980s-arena-rock-anthem-119-bpm/capa-v1-thumb.jpg",
+     "likes": 0,
+     "capa": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/classic-1980s-arena-rock-anthem-119-bpm/capa-v1.png",
+     "clipe": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/classic-1980s-arena-rock-anthem-119-bpm/clipe-1.mp4",
+     "nuvem": "publicado"
+    },
+    {
+     "url": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/classic-1980s-arena-rock-anthem-119-bpm/faixa-2.mp3",
+     "nome": "faixa-2.mp3",
+     "n": "2",
+     "aprovada": false,
+     "thumb": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/classic-1980s-arena-rock-anthem-119-bpm/capa-v2-thumb.jpg",
+     "likes": 0,
+     "capa": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/classic-1980s-arena-rock-anthem-119-bpm/capa-v2.png",
+     "clipe": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/classic-1980s-arena-rock-anthem-119-bpm/clipe-2.mp4",
+     "nuvem": "publicado"
+    }
+   ],
+   "versoes": [
+    {
+     "n": "1",
+     "clipe": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/classic-1980s-arena-rock-anthem-119-bpm/clipe-1.mp4",
+     "faixa": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/classic-1980s-arena-rock-anthem-119-bpm/faixa-1.mp3",
+     "aprovada": true,
+     "nuvem": "publicado"
+    },
+    {
+     "n": "2",
+     "clipe": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/classic-1980s-arena-rock-anthem-119-bpm/clipe-2.mp4",
+     "faixa": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/classic-1980s-arena-rock-anthem-119-bpm/faixa-2.mp3",
+     "aprovada": false,
+     "nuvem": "publicado"
+    }
+   ],
+   "bytes": 615920740,
+   "doc": "# Alive Tonight\n\n**slug:** `classic-1980s-arena-rock-anthem-119-bpm`  ·  **solicitação:** Classic 1980s arena rock anthem, 119 BPM, E major. Driving staccato piano intro expanding into energetic drums, melodic bassline, soaring expressive male tenor lead vocals, roaring distorted rock guitars, and an explosive uplifting chorus.\n\n| parte | estado | arquivo | motor | custo (US$) |\n|---|---|---|---|---|\n| Faixa | pronto | faixa-1.mp3 | kie:suno-v4.5 | 0.0800 |\n| Capa | pronto | capa.png | agnes:agnes-image-2.1-flash | 0.0000 |\n| Clipe | pronto | clipe.mp4 | agnes:agnes-video-v2.0 | 0.0000 |\n\n**Custo total gasto:** US$ 0.0800\n\n**Pasta:** `/home/nmaldaner/projetos/output/musicavideo/classic-1980s-arena-rock-anthem-119-bpm`\n\n✅ Pacote completo.\n\n────────────────────────────────────────────────────────────\n\n# Alive Tonight\n\n\n\n**slug:** `classic-1980s-arena-rock-anthem-119-bpm`  ·  **criado:** 2026-09-08T02:40:35-03:00\n\n**solicitação:** Classic 1980s arena rock anthem, 119 BPM, E major. Driving staccato piano intro expanding into energetic drums, melodic bassline, soaring expressive male tenor lead vocals, roaring distorted rock guitars, and an explosive uplifting chorus.\n\n**estilo de referência:** anthem-pop-rock  ·  **pesquisa:** não\n\n\n\n## Música — `kie:suno-v4.5`\n\n- **Gênero:** classic 1980s arena rock anthem  ·  **BPM:** 119  ·  **Tom:** Mi maior\n- **Mood:** eufórico, triunfante, nostálgico, de estádio, crescente\n- **Instrumentação:** piano acústico em staccato (riff de abertura e cama rítmica), bateria ao vivo enérgica com gated reverb, baixo elétrico melódico em linha corrida, guitarras rock distorcidas e rasgadas, gang vocals nos refrões, pad analógico discreto de fundo\n- **Voz:** \"masculina, tenor G3–B4, belting em peito→misto, timbre brilhante e metálico com leve rasp nos picos, vibrato médio controlado, sustentações longas no refrão; backing em gang vocals masculinos nos refrões\"\n- **Params:** `{}`\n\n**Prompt de estilo (EN, vai pro Suno):**\n\n> Classic 1980s arena rock anthem, 119 BPM, E major. Opens with a driving staccato acoustic piano riff, expanding into energetic live drums with gated reverb, melodic running electric bass, and roaring distorted electric rhythm guitars. Soaring expressive male tenor lead vocal, bright metallic timbre with light rasp at peak power, controlled belting and long sustained notes. Explosive uplifting sing-along chorus with gang backing vocals, melodic guitar solo bridge, huge stadium-scale reverb, polished analog 80s production, triumphant nostalgic energy.\n\n**Estrutura:** intro (10s) · verso 1 (25s) · pre-refrao 1 (13s) · refrao 1 (22s) · verso 2 (20s) · pre-refrao 2 (10s) · refrao 2 (22s) · ponte (18s) · refrao final (28s) · outro (12s)\n\n**Letra** (origem: `gerada`, en-US):\n\n```\n[Intro — staccato piano]\n\n[Verse 1]\nPunch the card, the whistle ends the day\nNeon on wet asphalt lights my way\nI hear the engine calling out my name\nOne spark is all it takes to start the flame\n\n[Pre-Chorus]\nWe've been waiting all our lives\nFor this moment to arrive\nTurn it up — don't let it die\n\n[Chorus]\nWe're alive tonight\nHearts like thunder, burning bright\nNo one's gonna dim this light\nRaise your hands up to the sky\nWe're alive tonight\nEvery scar turns into fire\nWe were born to take it higher\nHold on — we're alive tonight\n\n[Verse 2]\nRadio is roaring down the interstate\nWindows down, we're racing with the fate\nEvery mile's a promise that we made\nYoung enough to never be afraid\n\n[Pre-Chorus]\nWe've been running on a dream\nLouder than we've ever been\nTurn it up — let it begin\n\n[Chorus]\nWe're alive tonight\nHearts like thunder, burning bright\nNo one's gonna dim this light\nRaise your hands up to the sky\nWe're alive tonight\nEvery scar turns into fire\nWe were born to take it higher\nHold on — we're alive tonight\n\n[Bridge — guitar solo]\nIf the world falls down, we're still standing\nShoulder to shoulder, hearts still pounding\n\n[Final Chorus]\nWe're alive tonight\nHearts like thunder, burning bright\nNo one's gonna dim this light\nRaise your hands up to the sky\nWe're alive tonight (oh-oh-oh)\nEvery scar turns into fire\nWe were born to take it higher\nHold on — we're alive tonight\n\n[Outro — piano returns alone]\nWhen the lights go out... we still shine\nAlive tonight\n```\n\n## Capa — `agnes:agnes-image-2.1-flash`\n\n- **Template:** retrato-centralizado  ·  **Paleta:** #0b0b22, #2b3a8f, #d94f8c, #ffb36b, #f2efe4\n- **Params:** `{}`\n\n**Conceito:** O cantor DE COSTAS, punho erguido, encarando a muralha de refletores da arena através da fumaça — a capa promete o show antes da primeira nota. Escolha de olhar: de costas, sem rosto legível (varia das capas recentes do acervo, que usaram retrato frontal e silhueta em pose de canto); a figura engolida pela luz conta a mesma história do clipe. O piano de cauda na borda do palco, em âmbar quente, assina o gancho da música — é o piano que abre a faixa. Paleta medida do concert film 80s: azul profundo, magenta e âmbar sobre negro, com grain e halation.\n\n**Prompt (EN):**\n\n> cinematic 1:1 still: dramatic centered figure of a male rock singer seen from behind, worn leather jacket, one fist raised high, facing a blinding wall of stadium floodlights through thick haze, silhouette rimmed in electric blue and hot magenta light, a black grand piano catching warm amber light at the stage edge beside him, tiny flames of a distant crowd below, 1980s concert film look, 35mm film grain, heavy halation, shallow haze beams, clean empty area at the bottom for a title, no text anywhere\n\n**Negativo:** text, letters, typography, words, lettering, watermark, logo, extra limbs, deformed hands, modern smartphones, LED screens, readable faces in crowd\n\n## Clipe — `agnes:agnes-video-v2.0`\n\n- **Template:** performance  ·  **Sincronia:** Média de ~15,5 cortes/min (57 shots em 220s), distribuída de forma desigual: a intro segura o plano (2 cortes em 10s), os versos respiram a ~8,6-10 cortes/min, os refrões picam a ~21 cortes/min — e o NÚCLEO medido na onda (202,5-215s, shots 52-56) é o trecho mais picado do clipe, 5 planos de 2,5s (24 cortes/min) abrindo com o melhor plano do vídeo: é esse bloco que vira Short. A faixa pronta tem 220s e o trecho mais forte termina em 215 de 220, então o refrão final é dobrado (161-215s) e absorve quase todos os 40s extras, sobrando um outro de piano de apenas 5s. Âncora: cher-if-i-could-turn-back-time — concert film 80s a 120 bpm, praticamente o nosso BPM (119) — mediu 29,4 cortes/min com corte seco no beat e dissolve nas viradas de seção; ana-castela (arena ao vivo, 128 bpm) mediu 23,5 cortes/min com drone/steadicam/travelling e slowmo pontual. Fico entre as duas no pico porque shot gerado por IA segura menos variação interna que footage real, e sigo só a montagem MEDIDA: corte seco cravado no beat, dissolve apenas nas trocas de seção, fade-in na abertura e fade final no outro (cher), slow motion/speed ramp só nos dois momentos medidos — o crash de prato (shot 29) e o solo da ponte (shot 35). Nada de wipe, zoom digital ou efeito que não apareceu na medição.\n- **Params:** `{}`\n- **Shots:** 57  ·  **Duração total:** 220.0s\n\n| # | seção | dur | câmera | descrição |\n|---|---|---|---|---|\n| 1 | intro | 6s | dolly-in | Fade-in: arena escura, um facho branco sobre o piano de cauda, dolly lento |\n| 2 | intro | 4s | estatico | Close nas teclas do piano no staccato de abertura |\n| 3 | verso 1 | 7s | steadicam | Steadicam sai dos bastidores e revela o palco e a plateia de isqueiros |\n| 4 | verso 1 | 7s | travelling | Perfil médio do cantor no pedestal, microfone à frente do rosto |\n| 5 | verso 1 | 7s | estatico | Detalhe do baixo andando a linha melódica |\n| 6 | verso 1 | 7s | drone | Drone sobe lento sobre a plateia em direcao ao palco |\n| 7 | pre-refrao 1 | 5s | dolly-in | Dolly no cantor de cabeca baixa, maos no pedestal, respiracao funda |\n| 8 | pre-refrao 1 | 5s | estatico | Baquetas na caixa acelerando o build |\n| 9 | pre-refrao 1 | 4s | handheld | Guitarrista avanca em silhueta, braco da guitarra erguido |\n| 10 | refrao 1 | 3s | drone | Mergulho de drone sobre a plateia quando o refrao explode |\n| 11 | refrao 1 | 3s | handheld | Cantor inclinado para tras, punho ao ceu, olhos cerrados |\n| 12 | refrao 1 | 3s | travelling | Travelling rapido pela beira do palco passando por baixo e guitarra |\n| 13 | refrao 1 | 3s | estatico | Detalhe do power chord na guitarra |\n| 14 | refrao 1 | 3s | estatico | Grande plano geral contra-plongee do palco inteiro estrobando |\n| 15 | refrao 1 | 3s | handheld | Plateia pulando em contraluz, bracos para cima |\n| 16 | refrao 1 | 3s | steadicam | Cantor desce a passarela varrendo o braco sobre a plateia |\n| 17 | refrao 1 | 2.5s | handheld | Pianista de pe atacando os acordes, banco empurrado para tras |\n| 18 | refrao 1 | 2.5s | estatico | Rack de refletores batendo de azul para magenta no beat |\n| 19 | verso 2 | 7s | travelling | Arco lento ao redor do baterista no groove |\n| 20 | verso 2 | 6s | gimbal | Cantor caminha lento pela passarela, mao no peito, plateia de chamas |\n| 21 | verso 2 | 5s | steadicam | Cantor na beira do palco estende o braco sobre o mar de chamas |\n| 22 | verso 2 | 5s | estatico | Bota de couro marcando o beat no assoalho do palco |\n| 23 | pre-refrao 2 | 4s | dolly-in | Por tras do pianista, acordes staccato contra a arena acesa |\n| 24 | pre-refrao 2 | 4s | handheld | Baixista e guitarrista costas com costas, contra-plongee |\n| 25 | pre-refrao 2 | 4s | dolly-in | Punho fechando no pedestal do microfone |\n| 26 | refrao 2 | 3s | drone | Drone varre a treliça de luz com o palco abaixo |\n| 27 | refrao 2 | 3s | handheld | Cantor salta do praticable da bateria, bracos abertos |\n| 28 | refrao 2 | 3s | travelling | Travelling pela grade: maos batendo palma acima das cabecas |\n| 29 | refrao 2 | 2.5s | estatico | Slow motion breve: baqueta estoura o prato, speed ramp de volta |\n| 30 | refrao 2 | 3s | estatico | Plano geral do fundo da arena, palco pulsando no beat |\n| 31 | refrao 2 | 3s | steadicam | Cantor aponta para o guitarrista, que ergue a guitarra em resposta |\n| 32 | refrao 2 | 3s | gimbal | Whip pan do piano ate o guitarrista, rastros de luz |\n| 33 | refrao 2 | 3s | handheld | Gang vocals: tres integrantes ombro a ombro num so microfone |\n| 34 | refrao 2 | 2.5s | estatico | Um isqueiro aceso em primeiro plano, mar de chamas atras |\n| 35 | ponte | 7s | dolly-in | Solo: guitarrista ajoelhado em silhueta no facho branco, slow motion |\n| 36 | ponte | 6s | estatico | Detalhe do braco da guitarra, dedos subindo o solo |\n| 37 | ponte | 4s | estatico | Cantor e guitarrista ombro a ombro na beira do palco, luz azul |\n| 38 | ponte | 5s | estatico | Cantor com a testa apoiada no pedestal, luz azul, quietude antes do fim |\n| 39 | refrao final | 3.5s | estatico | Todos os refletores acendem de uma vez, muralha branca |\n| 40 | refrao final | 3s | drone | Mergulho FPV da treliça sobre a plateia ate a passarela |\n| 41 | refrao final | 3s | handheld | Cantor de queixo erguido, pescoco tenso, punho socando o ar |\n| 42 | refrao final | 3s | estatico | Fontes de fagulhas douradas na beira do palco |\n| 43 | refrao final | 3.5s | travelling | Travelling pela passarela entre cantor e guitarrista, fagulhas ao fundo |\n| 44 | refrao final | 3s | estatico | Fileiras da plateia balancando bracos em unissono |\n| 45 | refrao final | 3s | estatico | Glissando no piano, dedos varrendo as teclas |\n| 46 | refrao final | 3.5s | drone | Drone orbita o palco em chamas, pirotecnia nos cantos |\n| 47 | refrao final | 3s | handheld | Baterista de pe estoura os dois pratos |\n| 48 | refrao final | 3.5s | handheld | Cantor e baixista dividem o mesmo pedestal, punhos no ar |\n| 49 | refrao final | 3.5s | steadicam | Steadicam recua diante do cantor de bracos abertos, chuva de fagulhas |\n| 50 | refrao final | 3s | gimbal | Whip pan da plateia ao cantor erguendo o pedestal como bandeira |\n| 51 | refrao final | 3s | estatico | Contra-plongee heroico do palco no climax, pose final se armando |\n| 52 | refrao final | 2.5s | drone | NUCLEO/SHORT — o melhor plano: drone passa pelo cantor de bracos abertos na ponta da passarela e abre sobre a arena inteira em erupcao |\n| 53 | refrao final | 2.5s | handheld | NUCLEO — a primeira fila explode, maos e chamas lancadas para cima |\n| 54 | refrao final | 2.5s | estatico | NUCLEO — guitarrista e baixista saltam juntos do praticable, congelados no estrobo |\n| 55 | refrao final | 2.5s | handheld | NUCLEO — cantor de cabeca jogada para tras, garganta tensa, punho martelando o ceu |\n| 56 | refrao final | 2.5s | estatico | NUCLEO — ultimo golpe: o rig inteiro estoura num flash branco, corte seco |\n| 57 | outro | 5s | dolly-in | O piano volta sozinho: luzes morrem por setores ate sobrar um facho no piano, fade final |\n\n**Prompts (EN):**\n\n1. Fade in from black: a dark empty arena stage at night, one hard white spotlight cutting through thick haze onto a black grand piano, slow dolly-in toward the piano, deep blue gel light on the truss behind, 1980s concert film look, 35mm film grain, halation, anamorphic flares\n2. Extreme close-up of piano keys played in a fast staccato rhythm, framed so tightly that only the keys and fingers are visible, cut off by the frame edge, warm key light against deep blue background, shallow depth of field, 35mm grain, 1980s film look\n3. Steadicam glides from the dark wings past amplifier stacks onto a huge arena stage as banks of floodlights ignite one by one, revealing a sea of small lighter flames in the crowd below, drummer and bassist silhouettes taking position, haze beams, 1980s concert film, film grain\n4. Medium profile shot of a male rock singer in a worn leather jacket standing at a vintage chrome microphone stand, the microphone covering the front of his face, head steady, one hand gripping the stand, backlit by blue floodlights through haze, camera travelling slowly around him, 35mm grain, halation\n5. Extreme close-up of an electric bass, framed so tightly that only the four strings and fretboard are visible, fingers walking a melodic line up the neck, cut off by the frame edge, magenta gel light glinting on the strings, shallow focus, 1980s film grain\n6. Slow aerial drone rise over a packed arena at night, thousands of small lighter flames swaying gently, drifting toward a glowing stage bathed in blue and magenta light, haze hanging over the bowl, 1980s concert film look, film grain, no readable faces\n7. Slow dolly-in on the singer from the chest up, head bowed toward the microphone stand, both hands gripping the chrome pole, shoulders rising with a deep breath, a single white spot tightening on him, blue haze behind, building tension, 35mm grain, halation\n8. Extreme close-up framed so tightly that only two drumsticks and the snare drum are visible, sticks hammering a quickening build, cut off by the frame edge, backlit mist rising off the drumhead, magenta rim light, 1980s film look\n9. Handheld low angle: a lead guitarist strides to the front of the stage in silhouette, legs planted wide, raising the guitar neck toward the lighting rig as floodlights flare behind him, haze beams, lens flare, 1980s arena film grain\n10. Fast drone dive from the lighting truss over the crowd toward the stage as every floodlight blasts on for the chorus, blue and magenta beams sweeping, haze exploding with light, 1980s concert film, film grain\n11. Handheld medium shot: the singer leans far back, chin to the sky, eyes squeezed shut, fist raised high, the microphone stand tilted in his other hand, white backlight flaring around him, sweat glinting, 1980s film grain, halation\n12. Fast travelling shot skimming along the stage lip past the bassist and rhythm guitarist, both bouncing on the beat, crowd hands blurring in the foreground, strobing blue and magenta gels, motion blur, 1980s arena film\n13. Extreme close-up framed so tightly that only the electric guitar body and the strumming hand are visible, slamming a big open chord, cut off by the frame edge, string blur, hot reflections on the finish, magenta light, film grain\n14. Static ultra-wide low angle of the full stage: singer at center, guitarist and bassist flanking, drum riser behind, the entire lighting rig strobing blue and magenta on the beat, haze columns, tiny crowd silhouettes in the foreground, 1980s concert film\n15. Rows of crowd silhouettes jumping in unison, arms up, backlit by stage light bursts, lighter flames streaking, shallow haze, no readable faces, 1980s arena film grain\n16. Steadicam tracking the singer as he strides down a catwalk into the crowd, arm sweeping over reaching hands below, white backlight and haze behind him, blue gels raking the floor, 1980s film look\n17. Handheld shot of a pianist standing at the grand piano, hammering big chords with both arms, the bench kicked back behind him, head tossed back, blue and magenta strobes raking the piano's glossy lid, haze drifting, 1980s concert film grain\n18. Close on a bank of vintage stage lights slamming from blue to magenta on the beat, haze drifting through the beams, lens flare blooming, shallow focus, 1980s film grain\n19. Slow travelling arc around the drummer mid-groove, sticks crossing hi-hat and snare, sweat mist in the backlight, deep blue wash, chrome hardware glinting, kit on a riser, 1980s concert film grain\n20. Gimbal follows the singer walking slowly along the catwalk, medium shot from behind his shoulder, his free hand pressed flat over his heart, a sea of small flames swaying beyond, soft blue light, haze, 1980s film look\n21. Steadicam medium shot from behind the singer standing at the stage edge, one arm extended slowly out over a dark sea of small swaying flames, leather jacket rimmed in soft blue light, haze drifting between him and the crowd, 1980s concert film grain\n22. Extreme close-up framed so tightly that only a leather boot and ankle are visible, stomping the beat on worn stage boards, cut off by the frame edge, cables snaking past, blue side light, dust jumping with each hit, film grain\n23. Over-the-shoulder from behind the pianist toward the blazing arena, silhouetted arms hammering staccato chords, the crowd's flames beyond the piano's open lid, lights swelling brighter, haze, 1980s film grain\n24. Handheld low angle: bassist and guitarist back to back at center stage, instrument necks raised high, floodlights flaring between them, silhouettes rimmed in magenta, rising energy, 1980s arena film grain\n25. Extreme close-up framed so tightly that only a fist closing around the chrome microphone stand is visible, knuckles whitening, cut off by the frame edge, the edge of a white spotlight cutting across, haze drifting, film grain\n26. Drone sweep along the steel lighting truss itself, rows of hot lamps blazing down into haze, the stage and crowd far below washed in blue and magenta, fast lateral move, 1980s concert film grain\n27. Handheld: the singer leaps off the drum riser, both arms spread wide mid-air, haze splitting around him, white backlight burst, strobe-frozen feel, 1980s arena film, grain\n28. Fast travelling shot along the front row barrier, framed so that only raised arms and clapping hands fill the frame, stage light strobing across them, motion blur, film grain\n29. Brief slow motion: a drumstick smashes a crash cymbal, a backlit spray of droplets fanning off the metal, magenta rim light, black background, then speed ramps back to real time, film grain\n30. Static wide from the back of the arena floor: the full stage pulsing blue and magenta on every beat, haze columns, the band tiny and blazing, thousands of silhouetted heads and small flames in the foreground, 1980s film look\n31. Steadicam: the singer points across the stage to the lead guitarist, who answers by thrusting his guitar neck skyward, both rimmed in white backlight, haze between them, 1980s concert film grain\n32. Fast whip pan from the grand piano across the drum riser to the guitarist, streaking blue and magenta light trails, landing on a sharp silhouette pose, motion blur, 1980s arena film\n33. Handheld medium shot: three band members crowd shoulder to shoulder around one vintage chrome microphone, the microphone covering the center of the frame, heads tipped back, fists raised, magenta backlight flaring behind them, haze, 1980s concert film grain\n34. Extreme close-up of a single lighter flame held high, framed so tightly that only the flame and fingers are visible, cut off by the frame edge, bokeh of a thousand other flames behind, warm glow against blue haze, film grain\n35. Slow motion, slow dolly-in: the lead guitarist kneels at the stage edge in full silhouette against one hard white spotlight, head thrown back, guitar raised, haze rolling, crowd flames swaying gently beyond, 1980s concert film, heavy halation\n36. Extreme close-up framed so tightly that only the guitar fretboard and fingers sliding fast up the neck are visible, cut off by the frame edge, white backlight through haze, string shimmer, shallow focus, film grain\n37. The singer and the guitarist stand shoulder to shoulder at the stage edge in a single blue spotlight, arms draped over each other's shoulders, heads bowed, the dark arena holding a sea of still small flames beyond, haze, 35mm film grain\n38. The singer rests his forehead against the microphone stand, eyes shut, framed from the eyes up, sweat tracing his temple, a single blue spot on him, the arena dark and hushed behind, the quiet before the storm, 35mm grain\n39. Every floodlight in the arena ignites at once into a blinding white wall, band silhouettes swallowed by light, haze flashing, lens flare across the frame, 1980s concert film, film grain\n40. Drone dive from the rig plunging over the crowd toward the stage, blue and magenta beams raking past the lens, small flames streaking below, leveling out low over the catwalk, 1980s film grain\n41. Handheld: the singer with chin raised high, throat taut, veins standing, fist pumping the sky on every beat, framed from the eyes up against white backlight, sweat flying, film grain, halation\n42. Golden pyrotechnic spark fountains erupting at the stage lip, framed close so cascading sparks fill the frame, blue haze behind, shallow focus, 1980s arena film grain\n43. Fast travelling shot down the catwalk past the singer toward the guitarist, both leaning back, backlit by the white wall of light, spark fountains framing the move, motion blur, film grain\n44. Wide rows of the crowd swaying arm in arm, raised hands and small flames moving side to side in unison, backlit silhouettes, no readable faces, stage glow washing over them, 1980s film look\n45. Extreme close-up framed so tightly that only piano keys and fingers sweeping a fast glissando are visible, cut off by the frame edge, magenta light raking the keys, motion blur, film grain\n46. Drone orbit around the blazing stage, the full lighting rig strobing blue and magenta, golden spark fountains at the corners, haze columns rising, the band reduced to tiny silhouettes at the center, thousands of small flames circling below, 1980s concert film grain\n47. Handheld: the drummer stands up mid-beat, arms high, then slams both crash cymbals, sweat mist exploding in the backlight, magenta rim light, film grain\n48. Handheld low angle: the singer and the bassist lean into the same chrome microphone stand from opposite sides, heads tipped back, eyes shut, free fists pounding the air on the beat, white backlight flaring between them, haze, 1980s arena film grain\n49. Steadicam pulling backward up the catwalk in front of the singer as he walks forward, arms spread wide to the whole arena, golden sparks raining behind him, white backlight, haze, triumphant, 1980s concert film\n50. Fast whip pan from the dark crowd to the stage, streaking blue and magenta light trails, landing on the singer leaning far back and lifting the chrome microphone stand overhead like a flag, white backlight, motion blur, 1980s arena film grain\n51. Static heroic low angle of the full stage at the climax: the band in a final pose, spark fountains, the full rig blazing, haze columns, crowd arms silhouetted at the bottom of the frame, 1980s arena film grain\n52. Low drone shot rising from behind the singer as he stands at the very tip of the catwalk, both arms spread wide to the whole arena, golden spark fountains erupting on both sides, every floodlight blazing white, the camera pushing past him out over thousands of small flames below, 1980s concert film, heavy halation, film grain\n53. Handheld in the front row: the crowd erupts, arms and small flames thrown upward together, strobing white and magenta bursts across backlit silhouettes, haze flashing, motion blur, no readable faces, 1980s arena film grain\n54. Static low angle: the guitarist and the bassist leap off the drum riser in perfect sync, silhouetted mid-air against a white light burst, instrument necks high, golden sparks framing them, strobe-frozen feel, motion blur at the edges, 1980s arena film grain\n55. Handheld close on the singer, head thrown all the way back, throat taut, eyes squeezed shut, fist hammering the sky, sweat flying off him in the white backlight, lens flare, 1980s film grain, heavy halation\n56. Every lamp in the arena rig flashes to peak brightness in one blinding final hit, the whole frame washing toward white through thick haze, lens flares streaking across, band silhouettes dissolving into the glow, 1980s concert film grain\n57. Slow dolly-in through settling haze toward the grand piano alone on the dark stage as banks of arena lights die one by one, leaving a single white spotlight on the piano, tiny flames winking out far below, the image slowly fading to black, 1980s film grain, halation\n\n## Publicação (YouTube)\n\n- **Título:** Alive Tonight\n- **Tags:** euforico, triunfante, nostalgico, de estadio, anthem pop rock\n\n**Descrição:**\n\nUm hino de arena como se fazia nos anos oitenta: piano em staccato abrindo sozinho, bateria e baixo entrando em marcha, guitarras distorcidas rasgando e um refrão feito para milhares de vozes cantarem juntas. A letra fala de quem termina o expediente, liga o carro e decide que a noite ainda pertence a ele — a promessa de estar vivo esta noite, custe o que custar.\n\nA voz é um tenor que sobe sem medo, com brilho metálico e um leve raspado nos momentos de força, sustentando notas longas por cima do coro. Aos 119 BPM em Mi maior, a música cresce de verso em verso até um solo de guitarra e um último refrão com tudo aberto.\n\nNo vídeo, um show de arena filmado como os concert films da época: luz azul e magenta atravessando a fumaça, isqueiros acesos na plateia, passarela, drone mergulhando sobre a multidão — e, no fim, o piano de volta sozinho sob um único refletor.\n\n## Disponibilidade dos provedores\n\n- **agnes:** ok\n- **fal:** ok\n- **inemaimg:** ok\n- **kie:** ok\n- **kling:** kling: indisponível — CLI oficial não instalado (`npm i -g @klingai/cli-global`)",
+   "prompts": {
+    "estilo": "Classic 1980s arena rock anthem, 119 BPM, E major. Opens with a driving staccato acoustic piano riff, expanding into energetic live drums with gated reverb, melodic running electric bass, and roaring distorted electric rhythm guitars. Soaring expressive male tenor lead vocal, bright metallic timbre with light rasp at peak power, controlled belting and long sustained notes. Explosive uplifting sing-along chorus with gang backing vocals, melodic guitar solo bridge, huge stadium-scale reverb, polished analog 80s production, triumphant nostalgic energy.",
+    "imagem": "cinematic 1:1 still: dramatic centered figure of a male rock singer seen from behind, worn leather jacket, one fist raised high, facing a blinding wall of stadium floodlights through thick haze, silhouette rimmed in electric blue and hot magenta light, a black grand piano catching warm amber light at the stage edge beside him, tiny flames of a distant crowd below, 1980s concert film look, 35mm film grain, heavy halation, shallow haze beams, clean empty area at the bottom for a title, no text anywhere",
+    "negativo": "text, letters, typography, words, lettering, watermark, logo, extra limbs, deformed hands, modern smartphones, LED screens, readable faces in crowd",
+    "conceito": "O cantor DE COSTAS, punho erguido, encarando a muralha de refletores da arena através da fumaça — a capa promete o show antes da primeira nota. Escolha de olhar: de costas, sem rosto legível (varia das capas recentes do acervo, que usaram retrato frontal e silhueta em pose de canto); a figura engolida pela luz conta a mesma história do clipe. O piano de cauda na borda do palco, em âmbar quente, assina o gancho da música — é o piano que abre a faixa. Paleta medida do concert film 80s: azul profundo, magenta e âmbar sobre negro, com grain e halation.",
+    "tagline": "hoje ninguém apaga a nossa luz",
+    "shots": [
+     {
+      "n": 1,
+      "secao": "intro",
+      "camera": "dolly-in",
+      "prompt": "Fade in from black: a dark empty arena stage at night, one hard white spotlight cutting through thick haze onto a black grand piano, slow dolly-in toward the piano, deep blue gel light on the truss behind, 1980s concert film look, 35mm film grain, halation, anamorphic flares",
+      "alt": "Slow dolly-in through drifting stage haze toward a grand piano alone under a single spotlight in a dark arena, cold blue light on metal trusses, film grain and soft halation, no people"
+     },
+     {
+      "n": 2,
+      "secao": "intro",
+      "camera": "estatico",
+      "prompt": "Extreme close-up of piano keys played in a fast staccato rhythm, framed so tightly that only the keys and fingers are visible, cut off by the frame edge, warm key light against deep blue background, shallow depth of field, 35mm grain, 1980s film look",
+      "alt": "Extreme close-up inside a grand piano: felt hammers striking bright strings in a fast staccato rhythm, warm light raking across the strings, deep blue shadows, film grain, shallow focus"
+     },
+     {
+      "n": 3,
+      "secao": "verso 1",
+      "camera": "steadicam",
+      "prompt": "Steadicam glides from the dark wings past amplifier stacks onto a huge arena stage as banks of floodlights ignite one by one, revealing a sea of small lighter flames in the crowd below, drummer and bassist silhouettes taking position, haze beams, 1980s concert film, film grain",
+      "alt": "Steadicam slides past tall amplifier stacks toward a wall of floodlights switching on one by one over a dark arena, thousands of tiny flames flickering far below like stars, thick haze beams, film grain, no readable faces"
+     },
+     {
+      "n": 4,
+      "secao": "verso 1",
+      "camera": "travelling",
+      "prompt": "Medium profile shot of a male rock singer in a worn leather jacket standing at a vintage chrome microphone stand, the microphone covering the front of his face, head steady, one hand gripping the stand, backlit by blue floodlights through haze, camera travelling slowly around him, 35mm grain, halation",
+      "alt": "A lone figure in silhouette at a microphone stand against a blazing wall of blue floodlights, camera travelling slowly sideways, haze beams wrapping the outline, rim light on a leather jacket, film grain, face not visible"
+     },
+     {
+      "n": 5,
+      "secao": "verso 1",
+      "camera": "estatico",
+      "prompt": "Extreme close-up of an electric bass, framed so tightly that only the four strings and fretboard are visible, fingers walking a melodic line up the neck, cut off by the frame edge, magenta gel light glinting on the strings, shallow focus, 1980s film grain",
+      "alt": "Extreme close-up of round-wound bass strings vibrating under magenta stage light, the headstock cut off by the frame, dust drifting in the light beam, shallow focus, film grain"
+     },
+     {
+      "n": 6,
+      "secao": "verso 1",
+      "camera": "drone",
+      "prompt": "Slow aerial drone rise over a packed arena at night, thousands of small lighter flames swaying gently, drifting toward a glowing stage bathed in blue and magenta light, haze hanging over the bowl, 1980s concert film look, film grain, no readable faces",
+      "alt": "Slow aerial rise over a dark arena bowl filled with thousands of tiny swaying flames, a distant stage glowing blue and magenta through haze, silhouettes only, film grain"
+     },
+     {
+      "n": 7,
+      "secao": "pre-refrao 1",
+      "camera": "dolly-in",
+      "prompt": "Slow dolly-in on the singer from the chest up, head bowed toward the microphone stand, both hands gripping the chrome pole, shoulders rising with a deep breath, a single white spot tightening on him, blue haze behind, building tension, 35mm grain, halation",
+      "alt": "Slow dolly-in on a long shadow stretched across the stage floor from a figure at a microphone stand, the shadow sharpening as a spotlight tightens, blue haze rolling low, film grain"
+     },
+     {
+      "n": 8,
+      "secao": "pre-refrao 1",
+      "camera": "estatico",
+      "prompt": "Extreme close-up framed so tightly that only two drumsticks and the snare drum are visible, sticks hammering a quickening build, cut off by the frame edge, backlit mist rising off the drumhead, magenta rim light, 1980s film look",
+      "alt": "Extreme close-up of a cymbal edge vibrating faster and faster under magenta light, droplets bouncing off the metal in backlight, dark background, film grain"
+     },
+     {
+      "n": 9,
+      "secao": "pre-refrao 1",
+      "camera": "handheld",
+      "prompt": "Handheld low angle: a lead guitarist strides to the front of the stage in silhouette, legs planted wide, raising the guitar neck toward the lighting rig as floodlights flare behind him, haze beams, lens flare, 1980s arena film grain",
+      "alt": "Handheld low angle of an electric guitar lifted high in silhouette against a flaring wall of white floodlights, haze beams cutting the frame, lens flare, no visible face"
+     },
+     {
+      "n": 10,
+      "secao": "refrao 1",
+      "camera": "drone",
+      "prompt": "Fast drone dive from the lighting truss over the crowd toward the stage as every floodlight blasts on for the chorus, blue and magenta beams sweeping, haze exploding with light, 1980s concert film, film grain",
+      "alt": "Fast aerial push through sweeping blue and magenta light beams over a dark sea of silhouettes toward a blazing stage, glowing haze, film grain, no faces legible"
+     },
+     {
+      "n": 11,
+      "secao": "refrao 1",
+      "camera": "handheld",
+      "prompt": "Handheld medium shot: the singer leans far back, chin to the sky, eyes squeezed shut, fist raised high, the microphone stand tilted in his other hand, white backlight flaring around him, sweat glinting, 1980s film grain, halation",
+      "alt": "Handheld silhouette of a figure leaning back with one fist raised high against an exploding white backlight, a microphone stand tilted beside him, haze and lens flare, no facial features"
+     },
+     {
+      "n": 12,
+      "secao": "refrao 1",
+      "camera": "travelling",
+      "prompt": "Fast travelling shot skimming along the stage lip past the bassist and rhythm guitarist, both bouncing on the beat, crowd hands blurring in the foreground, strobing blue and magenta gels, motion blur, 1980s arena film",
+      "alt": "Fast lateral travelling shot along a row of glowing stage monitors and cables, blurred silhouettes of musicians beyond, strobing blue and magenta light, motion blur, film grain"
+     },
+     {
+      "n": 13,
+      "secao": "refrao 1",
+      "camera": "estatico",
+      "prompt": "Extreme close-up framed so tightly that only the electric guitar body and the strumming hand are visible, slamming a big open chord, cut off by the frame edge, string blur, hot reflections on the finish, magenta light, film grain",
+      "alt": "Extreme close-up of guitar strings blurring under a heavy strum, the body edge cut by the frame, magenta light streaking across the glossy finish, film grain"
+     },
+     {
+      "n": 14,
+      "secao": "refrao 1",
+      "camera": "estatico",
+      "prompt": "Static ultra-wide low angle of the full stage: singer at center, guitarist and bassist flanking, drum riser behind, the entire lighting rig strobing blue and magenta on the beat, haze columns, tiny crowd silhouettes in the foreground, 1980s concert film",
+      "alt": "Static ultra-wide of a monumental concert stage as its full lighting rig strobes blue and magenta over haze columns, band figures reduced to distant silhouettes, film grain"
+     },
+     {
+      "n": 15,
+      "secao": "refrao 1",
+      "camera": "handheld",
+      "prompt": "Rows of crowd silhouettes jumping in unison, arms up, backlit by stage light bursts, lighter flames streaking, shallow haze, no readable faces, 1980s arena film grain",
+      "alt": "A backlit forest of raised arms and small flames bouncing in rhythm against bursts of stage light, silhouettes only, haze, film grain"
+     },
+     {
+      "n": 16,
+      "secao": "refrao 1",
+      "camera": "steadicam",
+      "prompt": "Steadicam tracking the singer as he strides down a catwalk into the crowd, arm sweeping over reaching hands below, white backlight and haze behind him, blue gels raking the floor, 1980s film look",
+      "alt": "Steadicam gliding down an empty glowing catwalk between waves of reaching silhouetted hands, white backlight and haze at the far end, film grain, no faces"
+     },
+     {
+      "n": 17,
+      "secao": "refrao 1",
+      "camera": "handheld",
+      "prompt": "Handheld shot of a pianist standing at the grand piano, hammering big chords with both arms, the bench kicked back behind him, head tossed back, blue and magenta strobes raking the piano's glossy lid, haze drifting, 1980s concert film grain",
+      "alt": "Handheld silhouette of a figure standing over a grand piano, arms slamming down onto the keys, strobing blue and magenta light on the glossy lid, haze, film grain, no facial detail"
+     },
+     {
+      "n": 18,
+      "secao": "refrao 1",
+      "camera": "estatico",
+      "prompt": "Close on a bank of vintage stage lights slamming from blue to magenta on the beat, haze drifting through the beams, lens flare blooming, shallow focus, 1980s film grain",
+      "alt": "Close on vintage stage lamps snapping between blue and magenta, beams sweeping through haze, soft lens bloom, shallow focus, film grain"
+     },
+     {
+      "n": 19,
+      "secao": "verso 2",
+      "camera": "travelling",
+      "prompt": "Slow travelling arc around the drummer mid-groove, sticks crossing hi-hat and snare, sweat mist in the backlight, deep blue wash, chrome hardware glinting, kit on a riser, 1980s concert film grain",
+      "alt": "Slow arc around a drum kit in deep blue light, cymbals and chrome hardware flashing as sticks move, sweat mist hanging in a backlight beam, the player kept in full silhouette, film grain"
+     },
+     {
+      "n": 20,
+      "secao": "verso 2",
+      "camera": "gimbal",
+      "prompt": "Gimbal follows the singer walking slowly along the catwalk, medium shot from behind his shoulder, his free hand pressed flat over his heart, a sea of small flames swaying beyond, soft blue light, haze, 1980s film look",
+      "alt": "Gimbal drifting along a catwalk over a swaying field of tiny warm flames, an out-of-focus shoulder in the near frame, soft blue haze, film grain, no faces"
+     },
+     {
+      "n": 21,
+      "secao": "verso 2",
+      "camera": "steadicam",
+      "prompt": "Steadicam medium shot from behind the singer standing at the stage edge, one arm extended slowly out over a dark sea of small swaying flames, leather jacket rimmed in soft blue light, haze drifting between him and the crowd, 1980s concert film grain",
+      "alt": "A silhouetted arm reaching out over a dark field of tiny warm flames from a stage edge, soft blue rim light, drifting haze, film grain, no faces visible"
+     },
+     {
+      "n": 22,
+      "secao": "verso 2",
+      "camera": "estatico",
+      "prompt": "Extreme close-up framed so tightly that only a leather boot and ankle are visible, stomping the beat on worn stage boards, cut off by the frame edge, cables snaking past, blue side light, dust jumping with each hit, film grain",
+      "alt": "Extreme close-up of worn stage boards vibrating with a stomped beat, a cable jumping slightly on each hit, blue side light and dust, film grain"
+     },
+     {
+      "n": 23,
+      "secao": "pre-refrao 2",
+      "camera": "dolly-in",
+      "prompt": "Over-the-shoulder from behind the pianist toward the blazing arena, silhouetted arms hammering staccato chords, the crowd's flames beyond the piano's open lid, lights swelling brighter, haze, 1980s film grain",
+      "alt": "From behind a grand piano's open lid toward a blazing arena of tiny flames, swelling light and haze, the keyboard below the frame line, film grain"
+     },
+     {
+      "n": 24,
+      "secao": "pre-refrao 2",
+      "camera": "handheld",
+      "prompt": "Handheld low angle: bassist and guitarist back to back at center stage, instrument necks raised high, floodlights flaring between them, silhouettes rimmed in magenta, rising energy, 1980s arena film grain",
+      "alt": "Two electric guitars raised high in silhouette by back-to-back figures rimmed in magenta against flaring floodlights, haze, no faces, film grain"
+     },
+     {
+      "n": 25,
+      "secao": "pre-refrao 2",
+      "camera": "dolly-in",
+      "prompt": "Extreme close-up framed so tightly that only a fist closing around the chrome microphone stand is visible, knuckles whitening, cut off by the frame edge, the edge of a white spotlight cutting across, haze drifting, film grain",
+      "alt": "Extreme close-up of a chrome microphone stand catching a tightening ring of white spotlight, haze curling around the pole, dark background, film grain"
+     },
+     {
+      "n": 26,
+      "secao": "refrao 2",
+      "camera": "drone",
+      "prompt": "Drone sweep along the steel lighting truss itself, rows of hot lamps blazing down into haze, the stage and crowd far below washed in blue and magenta, fast lateral move, 1980s concert film grain",
+      "alt": "Drone glide along a steel lighting truss, lamps blazing into haze, the blurred glow of a stage and tiny flames far below, film grain"
+     },
+     {
+      "n": 27,
+      "secao": "refrao 2",
+      "camera": "handheld",
+      "prompt": "Handheld: the singer leaps off the drum riser, both arms spread wide mid-air, haze splitting around him, white backlight burst, strobe-frozen feel, 1980s arena film, grain",
+      "alt": "Handheld silhouette of a figure mid-jump with arms spread wide against a white light burst, haze splitting, no facial detail, film grain"
+     },
+     {
+      "n": 28,
+      "secao": "refrao 2",
+      "camera": "travelling",
+      "prompt": "Fast travelling shot along the front row barrier, framed so that only raised arms and clapping hands fill the frame, stage light strobing across them, motion blur, film grain",
+      "alt": "Fast travelling shot along a barrier line of backlit raised arms clapping in rhythm, silhouettes only, strobing light, motion blur, film grain"
+     },
+     {
+      "n": 29,
+      "secao": "refrao 2",
+      "camera": "estatico",
+      "prompt": "Brief slow motion: a drumstick smashes a crash cymbal, a backlit spray of droplets fanning off the metal, magenta rim light, black background, then speed ramps back to real time, film grain",
+      "alt": "Brief slow motion of water droplets fanning off a struck cymbal in magenta backlight, black background, speed ramping back to real time, film grain"
+     },
+     {
+      "n": 30,
+      "secao": "refrao 2",
+      "camera": "estatico",
+      "prompt": "Static wide from the back of the arena floor: the full stage pulsing blue and magenta on every beat, haze columns, the band tiny and blazing, thousands of silhouetted heads and small flames in the foreground, 1980s film look",
+      "alt": "Static wide of a distant blazing stage pulsing blue and magenta over a dark field of silhouetted heads and tiny flames, haze columns, film grain"
+     },
+     {
+      "n": 31,
+      "secao": "refrao 2",
+      "camera": "steadicam",
+      "prompt": "Steadicam: the singer points across the stage to the lead guitarist, who answers by thrusting his guitar neck skyward, both rimmed in white backlight, haze between them, 1980s concert film grain",
+      "alt": "Two backlit silhouettes across a hazy stage, one arm pointing, one guitar neck thrust skyward, white rim light, film grain, no faces"
+     },
+     {
+      "n": 32,
+      "secao": "refrao 2",
+      "camera": "gimbal",
+      "prompt": "Fast whip pan from the grand piano across the drum riser to the guitarist, streaking blue and magenta light trails, landing on a sharp silhouette pose, motion blur, 1980s arena film",
+      "alt": "Fast whip pan across a stage streaking blue and magenta light trails, ending on an electric guitar held high in silhouette, motion blur, film grain"
+     },
+     {
+      "n": 33,
+      "secao": "refrao 2",
+      "camera": "handheld",
+      "prompt": "Handheld medium shot: three band members crowd shoulder to shoulder around one vintage chrome microphone, the microphone covering the center of the frame, heads tipped back, fists raised, magenta backlight flaring behind them, haze, 1980s concert film grain",
+      "alt": "Three backlit silhouettes pressed shoulder to shoulder around a single microphone stand, fists raised, magenta rim light and haze, film grain, no faces visible"
+     },
+     {
+      "n": 34,
+      "secao": "refrao 2",
+      "camera": "estatico",
+      "prompt": "Extreme close-up of a single lighter flame held high, framed so tightly that only the flame and fingers are visible, cut off by the frame edge, bokeh of a thousand other flames behind, warm glow against blue haze, film grain",
+      "alt": "A single small flame in sharp focus against a bokeh field of thousands of warm flames in blue haze, dark surroundings, film grain"
+     },
+     {
+      "n": 35,
+      "secao": "ponte",
+      "camera": "dolly-in",
+      "prompt": "Slow motion, slow dolly-in: the lead guitarist kneels at the stage edge in full silhouette against one hard white spotlight, head thrown back, guitar raised, haze rolling, crowd flames swaying gently beyond, 1980s concert film, heavy halation",
+      "alt": "Slow motion silhouette of a kneeling figure with a raised electric guitar against a single hard white spotlight, rolling haze, swaying flames far beyond, heavy halation, no facial detail"
+     },
+     {
+      "n": 36,
+      "secao": "ponte",
+      "camera": "estatico",
+      "prompt": "Extreme close-up framed so tightly that only the guitar fretboard and fingers sliding fast up the neck are visible, cut off by the frame edge, white backlight through haze, string shimmer, shallow focus, film grain",
+      "alt": "Extreme close-up of guitar strings shimmering and bending under white backlight, the neck cut off by the frame, haze drifting, shallow focus, film grain"
+     },
+     {
+      "n": 37,
+      "secao": "ponte",
+      "camera": "estatico",
+      "prompt": "The singer and the guitarist stand shoulder to shoulder at the stage edge in a single blue spotlight, arms draped over each other's shoulders, heads bowed, the dark arena holding a sea of still small flames beyond, haze, 35mm film grain",
+      "alt": "Two silhouetted figures shoulder to shoulder in one blue spotlight at a stage edge, arms across each other's backs, a dark arena of still tiny flames beyond, haze, film grain, no faces"
+     },
+     {
+      "n": 38,
+      "secao": "ponte",
+      "camera": "estatico",
+      "prompt": "The singer rests his forehead against the microphone stand, eyes shut, framed from the eyes up, sweat tracing his temple, a single blue spot on him, the arena dark and hushed behind, the quiet before the storm, 35mm grain",
+      "alt": "A microphone stand in a single blue spotlight with a bowed head resting against it in silhouette, haze drifting through the beam, a dark hushed arena behind, film grain"
+     },
+     {
+      "n": 39,
+      "secao": "refrao final",
+      "camera": "estatico",
+      "prompt": "Every floodlight in the arena ignites at once into a blinding white wall, band silhouettes swallowed by light, haze flashing, lens flare across the frame, 1980s concert film, film grain",
+      "alt": "A blinding white wall of floodlights igniting at once over a hazy stage, small dark silhouettes swallowed by the glow, lens flare, film grain"
+     },
+     {
+      "n": 40,
+      "secao": "refrao final",
+      "camera": "drone",
+      "prompt": "Drone dive from the rig plunging over the crowd toward the stage, blue and magenta beams raking past the lens, small flames streaking below, leveling out low over the catwalk, 1980s film grain",
+      "alt": "Aerial plunge through blue and magenta beams over a dark sea of streaking flames, leveling out low over a glowing empty catwalk, film grain, no faces"
+     },
+     {
+      "n": 41,
+      "secao": "refrao final",
+      "camera": "handheld",
+      "prompt": "Handheld: the singer with chin raised high, throat taut, veins standing, fist pumping the sky on every beat, framed from the eyes up against white backlight, sweat flying, film grain, halation",
+      "alt": "Handheld silhouette from behind of a raised fist pumping the sky against white backlight bursts, sweat droplets flashing in the beam, film grain"
+     },
+     {
+      "n": 42,
+      "secao": "refrao final",
+      "camera": "estatico",
+      "prompt": "Golden pyrotechnic spark fountains erupting at the stage lip, framed close so cascading sparks fill the frame, blue haze behind, shallow focus, 1980s arena film grain",
+      "alt": "Cascading golden sparks filling the frame against blue haze, soft glittering bokeh, shallow focus, film grain"
+     },
+     {
+      "n": 43,
+      "secao": "refrao final",
+      "camera": "travelling",
+      "prompt": "Fast travelling shot down the catwalk past the singer toward the guitarist, both leaning back, backlit by the white wall of light, spark fountains framing the move, motion blur, film grain",
+      "alt": "Fast travelling shot down a glowing catwalk between two backlit silhouettes and golden spark fountains, motion blur, film grain"
+     },
+     {
+      "n": 44,
+      "secao": "refrao final",
+      "camera": "estatico",
+      "prompt": "Wide rows of the crowd swaying arm in arm, raised hands and small flames moving side to side in unison, backlit silhouettes, no readable faces, stage glow washing over them, 1980s film look",
+      "alt": "Wide rows of backlit silhouetted arms and small flames swaying side to side in unison under a warm stage glow, haze, no faces, film grain"
+     },
+     {
+      "n": 45,
+      "secao": "refrao final",
+      "camera": "estatico",
+      "prompt": "Extreme close-up framed so tightly that only piano keys and fingers sweeping a fast glissando are visible, cut off by the frame edge, magenta light raking the keys, motion blur, film grain",
+      "alt": "A ripple of piano keys catching magenta rake light in fast sequence, frame cropped to the keyboard alone, motion blur, film grain"
+     },
+     {
+      "n": 46,
+      "secao": "refrao final",
+      "camera": "drone",
+      "prompt": "Drone orbit around the blazing stage, the full lighting rig strobing blue and magenta, golden spark fountains at the corners, haze columns rising, the band reduced to tiny silhouettes at the center, thousands of small flames circling below, 1980s concert film grain",
+      "alt": "Aerial orbit around a monumental blazing stage wrapped in strobing blue and magenta light, spark fountains and haze columns, a dark ring of tiny flames below, film grain, no faces"
+     },
+     {
+      "n": 47,
+      "secao": "refrao final",
+      "camera": "handheld",
+      "prompt": "Handheld: the drummer stands up mid-beat, arms high, then slams both crash cymbals, sweat mist exploding in the backlight, magenta rim light, film grain",
+      "alt": "Both crash cymbals slamming together in magenta backlight, mist exploding off the metal, dark background, the player unseen, film grain"
+     },
+     {
+      "n": 48,
+      "secao": "refrao final",
+      "camera": "handheld",
+      "prompt": "Handheld low angle: the singer and the bassist lean into the same chrome microphone stand from opposite sides, heads tipped back, eyes shut, free fists pounding the air on the beat, white backlight flaring between them, haze, 1980s arena film grain",
+      "alt": "Two backlit silhouettes leaning into one microphone stand from opposite sides, fists in the air, white light flaring between them, haze and lens flare, film grain, no faces"
+     },
+     {
+      "n": 49,
+      "secao": "refrao final",
+      "camera": "steadicam",
+      "prompt": "Steadicam pulling backward up the catwalk in front of the singer as he walks forward, arms spread wide to the whole arena, golden sparks raining behind him, white backlight, haze, triumphant, 1980s concert film",
+      "alt": "Steadicam pulling back along a catwalk toward a wide-armed silhouette, golden sparks raining behind it, white backlight and haze, no facial detail"
+     },
+     {
+      "n": 50,
+      "secao": "refrao final",
+      "camera": "gimbal",
+      "prompt": "Fast whip pan from the dark crowd to the stage, streaking blue and magenta light trails, landing on the singer leaning far back and lifting the chrome microphone stand overhead like a flag, white backlight, motion blur, 1980s arena film grain",
+      "alt": "Fast whip pan streaking light trails across a dark arena, ending on a backlit silhouette raising a microphone stand overhead like a flag, motion blur, film grain, no facial detail"
+     },
+     {
+      "n": 51,
+      "secao": "refrao final",
+      "camera": "estatico",
+      "prompt": "Static heroic low angle of the full stage at the climax: the band in a final pose, spark fountains, the full rig blazing, haze columns, crowd arms silhouetted at the bottom of the frame, 1980s arena film grain",
+      "alt": "Static heroic low angle of a monumental stage at full blaze, spark fountains and haze columns, distant band silhouettes, dark raised arms at the frame bottom, film grain"
+     },
+     {
+      "n": 52,
+      "secao": "refrao final",
+      "camera": "drone",
+      "prompt": "Low drone shot rising from behind the singer as he stands at the very tip of the catwalk, both arms spread wide to the whole arena, golden spark fountains erupting on both sides, every floodlight blazing white, the camera pushing past him out over thousands of small flames below, 1980s concert film, heavy halation, film grain",
+      "alt": "Low aerial rising past a wide-armed backlit silhouette at the tip of a glowing catwalk, spark fountains on both sides, opening out over a dark sea of thousands of tiny flames under blazing white light, heavy halation, film grain, no facial detail"
+     },
+     {
+      "n": 53,
+      "secao": "refrao final",
+      "camera": "handheld",
+      "prompt": "Handheld in the front row: the crowd erupts, arms and small flames thrown upward together, strobing white and magenta bursts across backlit silhouettes, haze flashing, motion blur, no readable faces, 1980s arena film grain",
+      "alt": "A wall of backlit arms and tiny flames hurled upward in one burst, strobing white and magenta light, silhouettes only, motion blur, haze, film grain"
+     },
+     {
+      "n": 54,
+      "secao": "refrao final",
+      "camera": "estatico",
+      "prompt": "Static low angle: the guitarist and the bassist leap off the drum riser in perfect sync, silhouetted mid-air against a white light burst, instrument necks high, golden sparks framing them, strobe-frozen feel, motion blur at the edges, 1980s arena film grain",
+      "alt": "Two silhouettes with electric guitars frozen mid-jump against a white light burst, golden sparks framing the frame edges, haze, film grain, no faces"
+     },
+     {
+      "n": 55,
+      "secao": "refrao final",
+      "camera": "handheld",
+      "prompt": "Handheld close on the singer, head thrown all the way back, throat taut, eyes squeezed shut, fist hammering the sky, sweat flying off him in the white backlight, lens flare, 1980s film grain, heavy halation",
+      "alt": "Handheld close silhouette of a head thrown back and a fist hammering upward against exploding white backlight, sweat droplets flashing in the beam, lens flare, film grain, no facial features"
+     },
+     {
+      "n": 56,
+      "secao": "refrao final",
+      "camera": "estatico",
+      "prompt": "Every lamp in the arena rig flashes to peak brightness in one blinding final hit, the whole frame washing toward white through thick haze, lens flares streaking across, band silhouettes dissolving into the glow, 1980s concert film grain",
+      "alt": "A blinding white flash consuming a hazy stage in one hit, lens flares streaking, dark silhouettes dissolving into pure light, film grain"
+     },
+     {
+      "n": 57,
+      "secao": "outro",
+      "camera": "dolly-in",
+      "prompt": "Slow dolly-in through settling haze toward the grand piano alone on the dark stage as banks of arena lights die one by one, leaving a single white spotlight on the piano, tiny flames winking out far below, the image slowly fading to black, 1980s film grain, halation",
+      "alt": "Slow push through settling haze toward a grand piano under the last white spotlight in a darkening arena, distant tiny flames winking out, slow fade to black, film grain, no people"
+     }
+    ]
+   },
+   "nuvem": "subindo",
+   "likes": 0,
+   "docs": []
+  },
+  {
+   "fonte": "musicavideo",
    "slug": "faixa-pronta-mvd-132-1",
    "mvd": "MVD#158",
    "titulo": "Segunda Chance",
@@ -416,7 +919,7 @@
      }
     ]
    },
-   "nuvem": "subindo",
+   "nuvem": "publicado",
    "likes": 0,
    "docs": []
   },
