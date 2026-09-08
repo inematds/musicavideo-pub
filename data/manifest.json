@@ -4,6 +4,460 @@
  "musicavideo": [
   {
    "fonte": "musicavideo",
+   "slug": "energetic-late-1960s-hard-rock-track-at",
+   "mvd": "MVD#168",
+   "titulo": "Miles to Burn",
+   "quando": "2026-09-08T02:50:56-03:00",
+   "atualizado": "2026-09-08T09:47:54-03:00",
+   "origem": "",
+   "origem_mvd": "",
+   "solicitacao": "Energetic late 1960s hard rock track at 146 BPM in E major. Features raw overdrive guitar riffs, punchy acoustic drums, driving bassline, gritty Hammond organ chords, and rebellious raspy male rock vocals. Fast-paced open-highway road trip feel building to an anthemic chorus.",
+   "genero": "late 1960s hard rock",
+   "bpm": 146,
+   "tom": "Mi maior",
+   "estados": {
+    "musica": "pronto",
+    "capa": "pronto",
+    "clipe": "pronto"
+   },
+   "motores": {
+    "musica": "kie:suno-v4.5",
+    "capa": "agnes:agnes-image-2.1-flash",
+    "clipe": "agnes:agnes-video-v2.0"
+   },
+   "custo": 0.08,
+   "tags": [
+    "rebelde",
+    "acelerado",
+    "solar e empoeirado",
+    "de estrada aberta",
+    "hino de arquibancada"
+   ],
+   "capa": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/energetic-late-1960s-hard-rock-track-at/capa.png",
+   "thumb": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/energetic-late-1960s-hard-rock-track-at/capa-thumb.jpg",
+   "capas": [
+    {
+     "url": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/energetic-late-1960s-hard-rock-track-at/capa.png",
+     "rotulo": "quadrada 1:1"
+    },
+    {
+     "url": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/energetic-late-1960s-hard-rock-track-at/capa-v1.png",
+     "rotulo": "variante · faixa 1"
+    },
+    {
+     "url": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/energetic-late-1960s-hard-rock-track-at/capa-v2.png",
+     "rotulo": "variante · faixa 2"
+    }
+   ],
+   "clipe": null,
+   "faixa": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/energetic-late-1960s-hard-rock-track-at/faixa-1.mp3",
+   "faixas": [
+    {
+     "url": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/energetic-late-1960s-hard-rock-track-at/faixa-1.mp3",
+     "nome": "faixa-1.mp3",
+     "n": "1",
+     "aprovada": true,
+     "thumb": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/energetic-late-1960s-hard-rock-track-at/capa-v1-thumb.jpg",
+     "likes": 0,
+     "capa": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/energetic-late-1960s-hard-rock-track-at/capa-v1.png",
+     "clipe": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/energetic-late-1960s-hard-rock-track-at/clipe-1.mp4",
+     "nuvem": "publicado"
+    },
+    {
+     "url": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/energetic-late-1960s-hard-rock-track-at/faixa-2.mp3",
+     "nome": "faixa-2.mp3",
+     "n": "2",
+     "aprovada": false,
+     "thumb": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/energetic-late-1960s-hard-rock-track-at/capa-v2-thumb.jpg",
+     "likes": 0,
+     "capa": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/energetic-late-1960s-hard-rock-track-at/capa-v2.png",
+     "clipe": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/energetic-late-1960s-hard-rock-track-at/clipe-2.mp4",
+     "nuvem": "publicado"
+    }
+   ],
+   "versoes": [
+    {
+     "n": "1",
+     "clipe": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/energetic-late-1960s-hard-rock-track-at/clipe-1.mp4",
+     "faixa": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/energetic-late-1960s-hard-rock-track-at/faixa-1.mp3",
+     "aprovada": true,
+     "nuvem": "publicado"
+    },
+    {
+     "n": "2",
+     "clipe": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/energetic-late-1960s-hard-rock-track-at/clipe-2.mp4",
+     "faixa": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/energetic-late-1960s-hard-rock-track-at/faixa-2.mp3",
+     "aprovada": false,
+     "nuvem": "publicado"
+    }
+   ],
+   "bytes": 390429562,
+   "doc": "# Miles to Burn\n\n**slug:** `energetic-late-1960s-hard-rock-track-at`  ·  **solicitação:** Energetic late 1960s hard rock track at 146 BPM in E major. Features raw overdrive guitar riffs, punchy acoustic drums, driving bassline, gritty Hammond organ chords, and rebellious raspy male rock vocals. Fast-paced open-highway road trip feel building to an anthemic chorus.\n\n| parte | estado | arquivo | motor | custo (US$) |\n|---|---|---|---|---|\n| Faixa | pronto | faixa-1.mp3 | kie:suno-v4.5 | 0.0800 |\n| Capa | pronto | capa.png | agnes:agnes-image-2.1-flash | 0.0000 |\n| Clipe | pronto | clipe.mp4 | agnes:agnes-video-v2.0 | 0.0000 |\n\n**Custo total gasto:** US$ 0.0800\n\n**Pasta:** `/home/nmaldaner/projetos/output/musicavideo/energetic-late-1960s-hard-rock-track-at`\n\n✅ Pacote completo.\n\n────────────────────────────────────────────────────────────\n\n# Miles to Burn\n\n\n\n**slug:** `energetic-late-1960s-hard-rock-track-at`  ·  **criado:** 2026-09-08T02:50:56-03:00\n\n**solicitação:** Energetic late 1960s hard rock track at 146 BPM in E major. Features raw overdrive guitar riffs, punchy acoustic drums, driving bassline, gritty Hammond organ chords, and rebellious raspy male rock vocals. Fast-paced open-highway road trip feel building to an anthemic chorus.\n\n**estilo de referência:** None  ·  **pesquisa:** não\n\n\n\n## Música — `kie:suno-v4.5`\n\n- **Gênero:** late 1960s hard rock  ·  **BPM:** 146  ·  **Tom:** Mi maior\n- **Mood:** rebelde, acelerado, solar e empoeirado, de estrada aberta, hino de arquibancada\n- **Instrumentação:** raw overdriven electric guitar riffs, punchy acoustic drum kit, driving melodic bassline, gritty vintage electric organ chords, tambourine on choruses, gang backing vocals\n- **Voz:** \"masculina rasgada e rebelde, médio-agudo com grit constante, gritos bluesy curtos de ad-lib, refrão aberto com vozes de gangue\"\n- **Params:** `{\"instrumental\": false}`\n\n**Prompt de estilo (EN, vai pro Suno):**\n\n> Energetic late 1960s hard rock, 146 BPM, E major. Raw overdriven electric guitar riffs with bluesy double-stops, punchy live acoustic drums with driving eighth-note hi-hats and hard snare backbeat, melodic driving bassline locked to the kick, gritty overdriven vintage electric organ chords swelling under the choruses. Rebellious raspy male lead vocal with constant grit, short bluesy shouts and ad-libs, gang backing vocals on the anthemic sing-along chorus. Fast open-highway road trip energy: lean mean verses, rising pre-chorus, explosive chorus. Vintage analog production, warm tape saturation, live room drum sound, slightly gritty master, tambourine on choruses.\n\n**Estrutura:** intro (10s) · verso 1 (25s) · pre-refrao 1 (10s) · refrao 1 (20s) · verso 2 (25s) · pre-refrao 2 (10s) · refrao 2 (20s) · ponte-solo (20s) · refrao final (28s) · outro (12s)\n\n**Letra** (origem: `gerada`, en):\n\n```\n[Intro]\n(raw guitar riff over engine revs, drums kick in hard)\n\n[Verse 1]\nSlammed the door on Sunday, left my name in the hall\nFull tank of trouble, ain't nobody to call\nWhite lines keep on rollin' like a drum in my chest\nSun climbs up my shoulder — the road does the rest\n\n[Pre-Chorus]\nKick it once, hear it howl\nNo brakes, no maps, no vows\n\n[Chorus]\nWe got miles to burn — miles to burn\nWide open road and it's our turn\nMiles to burn — miles to burn\nLet the whole world watch us go\nWe got miles to burn!\n\n[Verse 2]\nGas-stop prophet told me, son, you're movin' too fast\nTipped my hat to the mirror, left his sermon in the past\nCanyon walls are ringin' with the growl of the machine\nEvery busted mile marker's one more place I've been\n\n[Pre-Chorus]\nKick it twice, hear it roar\nThe horizon's beggin' for more\n\n[Chorus]\nWe got miles to burn — miles to burn\nWide open road and it's our turn\nMiles to burn — miles to burn\nLet the whole world watch us go\nWe got miles to burn!\n\n[Bridge]\n(guitar solo, organ swelling underneath)\nBurn — burn — we don't slow down\nBurn — burn — long gone from this town\n\n[Final Chorus] (bigger, gang vocals, tambourine)\nWe got miles to burn — miles to burn\nWide open road and it's our turn\nMiles to burn — miles to burn\nLet the whole world watch us go\nWe got miles to burn!\nMiles to burn!\n\n[Outro]\n(riff decays, engine fades into the night)\n```\n\n## Capa — `agnes:agnes-image-2.1-flash`\n\n- **Template:** paisagem-simbolica  ·  **Paleta:** #E8E6E3, #1D1919, #B24C3B, #A5733A, #535971, #78222E\n- **Params:** `{}`\n\n**Conceito:** Capa SEM pessoa — escolha deliberada de olhar: quem olha é a estrada. Uma moto vintage sozinha parada no acostamento de uma rodovia deserta de duas pistas, cromados pegando a última luz âmbar do pôr do sol, calor tremendo no asfalto. É a promessa da música inteira num quadro: o tanque cheio e o horizonte aberto. Look de impresso de disco dos anos 60, grão Kodachrome pesado, paleta ferrugem e âmbar da referência medida. Céu vazio no topo recebe o título.\n\n**Prompt (EN):**\n\n> album cover, wide symbolic landscape of an endless two-lane desert highway at burning sunset, a lone vintage motorcycle parked on the gravel shoulder, chrome tank and exhaust catching the last amber light, heat shimmer rising off the asphalt, telephone poles vanishing to the horizon, late 1960s film photography look, heavy Kodachrome grain, warm palette of rust red #B24C3B, amber #A5733A, cream #E8E6E3, deep black #1D1919, cinematic lighting, large negative space in the sky for a title, 1:1\n\n**Negativo:** text, letters, typography, words, watermark, logo, people in foreground, faces, modern cars, readable road signs, clean digital look\n\n## Clipe — `agnes:agnes-video-v2.0`\n\n- **Template:** performance  ·  **Sincronia:** ~15 cortes/min na média (50 planos em 195s), ancorado nos 15 cortes/min medidos no clipe live the-sound-of-war-drums (corte seco no beat, crash-zoom, handheld/gimbal). A música é mais rápida (146 bpm), então os REFRÕES picam para 2.5–3s (puxando na direção do teto de 35.5 cortes/min medido no reference rave, sem chegar lá), os versos respiram em 6–7s e a intro segura 6s. A duração nunca é parelha: refrão pica, verso respira, outro desacelera até parar. NÚCLEO medido na onda em 161–173s: é o trecho do Short — cai inteiro no refrão final, com 5 planos seguidos de 2.5s (24 cortes/min, o ritmo mais picado do clipe) e o melhor plano (salto sincronizado em slowmo, n.44) exatamente no centro da janela; depois do pico, um dolly-out de 6.5s respira antes do outro. Recursos de montagem só os medidos nas referências: corte seco no beat, whip pan e crash-zoom pontuais, slowmo/speedramp em 2 picos (prato do refrão 2 e salto do refrão final). Alternância performance (banda em galpão/beira de estrada, luz âmbar) × estrada (moto na rodovia), com a estrada dominando versos e a banda dominando refrões.\n- **Params:** `{}`\n- **Shots:** 50  ·  **Duração total:** 195.0s\n\n| # | seção | dur | câmera | descrição |\n|---|---|---|---|---|\n| 1 | intro | 6.0s | geral · drone travelling frontal | Rodovia deserta ao amanhecer, drone avança baixo sobre o asfalto |\n| 2 | intro | 4.0s | close · estático | Motor cromado da moto vintage acordando, escape vibra |\n| 3 | verso 1 | 7.0s | geral · travelling lateral | Motoqueiro de jaqueta de couro cruza a rodovia, câmera acompanha baixa e lateral |\n| 4 | verso 1 | 6.0s | close · estático | Mão enluvada girando o acelerador, só mão e guidão no quadro |\n| 5 | verso 1 | 6.0s | médio · handheld | Vocalista no galpão ensolarado, cabeça inclinada para trás, olhos fechados, mão no pedestal |\n| 6 | verso 1 | 6.0s | geral · travelling frontal POV | POV da estrada: postes e retas engolidos pela moto |\n| 7 | pre-refrao 1 | 4.0s | close · dolly-in | Baquetas cravando na caixa, só baquetas e pele no quadro |\n| 8 | pre-refrao 1 | 3.0s | close · estático | Raios da roda girando, sol vazando entre eles |\n| 9 | pre-refrao 1 | 3.0s | geral para médio · crash-zoom | Crash-zoom da rodovia vazia até a moto chegando |\n| 10 | refrao 1 | 3.0s | geral · gimbal | Banda inteira tocando pesado na porta do galpão, contraluz dourada e poeira |\n| 11 | refrao 1 | 3.0s | médio · contra-plongée handheld | Guitarrista girando o braço sobre a guitarra, ângulo baixo |\n| 12 | refrao 1 | 3.0s | geral · travelling com speedramp | Moto ultrapassa a câmera em velocidade, leve speedramp |\n| 13 | refrao 1 | 3.0s | close · estático | Vocalista dos olhos para cima, testa franzida, contraluz |\n| 14 | refrao 1 | 2.5s | close · handheld | Mão chacoalhando o pandeiro no ritmo, só mão e pandeiro no quadro |\n| 15 | refrao 1 | 2.5s | geral · drone subindo | Drone sobe revelando a moto pequena na imensidão da rodovia |\n| 16 | refrao 1 | 2.5s | close · estático | Dedos esmagando acordes no órgão, só dedos e teclas |\n| 17 | refrao 1 | 2.5s | médio · handheld | Baixista balançando com o groove, poeira em contraluz |\n| 18 | verso 2 | 7.0s | geral · estático | Parada no posto velho: moto encostada na bomba antiga, motoqueiro sentado no chão bebendo do cantil |\n| 19 | verso 2 | 6.0s | close · plongée estático | Mapa aberto sobre o tanque, rota riscada a lápis, só mapa e tanque |\n| 20 | verso 2 | 6.0s | geral · travelling lateral | Moto atravessando canyon, sombras das paredes estrobando |\n| 21 | verso 2 | 6.0s | close · perfil travelling | Perfil do motoqueiro contra a paisagem correndo, vento no cabelo |\n| 22 | pre-refrao 2 | 4.0s | médio · dolly-in | Dolly no vocalista: ombros sobem na inspiração, punho fecha no pedestal, olhos apertados |\n| 23 | pre-refrao 2 | 3.0s | close · estático | Bota batendo no assoalho no tempo, só bota e tábuas |\n| 24 | pre-refrao 2 | 3.0s | geral para close · crash-zoom | Crash-zoom da banda inteira até a mão subindo o braço da guitarra |\n| 25 | refrao 2 | 3.0s | geral · gimbal | Banda no entardecer, sol mais baixo, sombras duras, energia maior |\n| 26 | refrao 2 | 3.0s | médio · gimbal orbital | Órbita ao redor do vocalista, cabeça para trás, garganta tensionada, contraluz |\n| 27 | refrao 2 | 3.0s | geral · whip pan travelling | Moto em velocidade máxima, whip pan acompanhando a passagem |\n| 28 | refrao 2 | 2.5s | médio · handheld | Baterista de cabeça baixa martelando o kit, cabelo chicoteando, baquetas borradas |\n| 29 | refrao 2 | 3.0s | close · handheld | Dedos subindo o braço da guitarra, só mão e braço no quadro |\n| 30 | refrao 2 | 2.5s | geral · drone | Curva em S da rodovia vista de cima, moto deitando na curva |\n| 31 | refrao 2 | 2.5s | close · estático slowmo | Prato explodindo em slowmo, só prato e baqueta |\n| 32 | refrao 2 | 2.5s | médio · estático contraluz | Guitarrista e baixista costas com costas, silhueta contra parede âmbar |\n| 33 | ponte-solo | 7.0s | médio · dolly-in contra-plongée | Solo de guitarra: guitarrista sob um único facho quente, poeira girando |\n| 34 | ponte-solo | 5.0s | close · estático | Dedos torcendo a corda no bend, vibrato, só mão e escala |\n| 35 | ponte-solo | 6.0s | geral · estático | Fim do dia: moto parada num mirante, silhueta do motoqueiro olhando o vale escurecer |\n| 36 | ponte-solo | 4.0s | médio · handheld | Organista debruçado nas teclas, balançando, contraluz quente |\n| 37 | refrao final | 3.0s | geral · crash-zoom | Noite: crash-zoom na banda iluminada pelos faróis da moto |\n| 38 | refrao final | 3.0s | close · estático | Vocalista dos olhos para cima, suor, veia no pescoço, braço erguido |\n| 39 | refrao final | 3.0s | geral · travelling frontal | Moto na noite, farol rasgando a escuridão da estrada |\n| 40 | refrao final | 3.0s | close · estático | Ponteiro do velocímetro subindo, só o mostrador no quadro |\n| 41 | refrao final | 3.0s | médio · gimbal travelling | Câmera atravessa correndo entre os músicos em plena batida |\n| 42 | refrao final | 2.5s | close · travelling traseiro | NÚCLEO (161s): nuca do motoqueiro, cabelo chicoteando no vento, contraluz do farol de trás |\n| 43 | refrao final | 2.5s | geral · whip pan | NÚCLEO: whip pan violento da banda para a moto riscando o quadro na noite |\n| 44 | refrao final | 2.5s | geral · contra-plongée slowmo | MELHOR PLANO / centro do NÚCLEO: baixista e guitarrista saltando juntos no tempo forte, pico de slowmo |\n| 45 | refrao final | 2.5s | contra-plongée · estático | NÚCLEO: punhos da banda erguidos em silhueta contra os faróis no tempo forte |\n| 46 | refrao final | 2.5s | geral · drone travelling | NÚCLEO (fecha em 173s): drone acompanha a moto rumo às luzes de uma cidade no horizonte |\n| 47 | refrao final | 6.5s | médio · dolly-out | Última nota, respiro depois do pico: vocalista se solta do microfone, braços abertos, peito arfando, halo âmbar |\n| 48 | outro | 5.0s | close · estático | Motor desligado esfriando, estalos, calor subindo dos canos |\n| 49 | outro | 3.0s | médio · estático | Silhueta do motoqueiro descendo da moto no mirante, estrelas ao fundo |\n| 50 | outro | 7.0s | geral · estático | Plano final segurado: moto no mirante sob as estrelas, lanterna vermelha apagando |\n\n**Prompts (EN):**\n\n1. Low drone shot pushing forward over an empty two-lane desert highway at dawn, heat shimmer on the asphalt, telephone poles rushing past, late 1960s film look, heavy Kodachrome grain, warm rust-and-amber palette, cinematic 16:9\n2. Extreme close-up of a vintage motorcycle engine roaring to life, framed so tightly that only the chrome cylinders and exhaust pipe are visible, vibration blur, first sunlight flaring on metal, 1960s Kodachrome film grain, warm amber palette, cinematic 16:9\n3. Low side tracking shot of a rider in a worn leather jacket cruising a vintage motorcycle down an open desert highway, wheels motion-blurred, morning sun raking across the plain, late 1960s film look, heavy grain, rust red and amber palette, cinematic 16:9\n4. Tight close-up of a leather-gloved hand rolling a motorcycle throttle, framed so tightly that only the hand and chrome handlebar are visible, sunlight sparking off the mirror, 1960s Kodachrome grain, warm amber tones, cinematic 16:9\n5. Handheld medium shot of a raspy rock frontman in a sun-bleached garage, head tilted back, eyes shut tight, throat and neck tensed, one fist clenched around the microphone stand, band silhouettes and amp stacks behind him in dusty backlight, late 1960s film look, heavy grain, amber palette, cinematic 16:9\n6. Point-of-view travelling shot from a motorcycle devouring a straight desert highway, telephone poles and mile markers whipping past, mountains hazy on the horizon, late 1960s Kodachrome film look, heavy grain, rust and slate-blue palette, cinematic 16:9\n7. Dolly-in close-up of drumsticks striking a snare drum, framed so tightly that only the sticks and drumhead are visible, dust jumping off the skin with each hit, warm garage light, 1960s film grain, amber palette, cinematic 16:9\n8. Static close-up of a spinning vintage motorcycle wheel, sunlight strobing through the chrome spokes, asphalt blurring beneath, late 1960s Kodachrome grain, warm rust palette, cinematic 16:9\n9. Fast crash-zoom from a wide empty desert highway to a vintage motorcycle roaring toward camera through heat shimmer, dust kicking up, late 1960s film look, heavy grain, amber and rust palette, cinematic 16:9\n10. Gimbal wide shot of a four-piece rock band playing hard in a garage doorway at golden hour, dust clouds glowing in amber backlight, amp stacks and a vintage organ visible, late 1960s film look, heavy Kodachrome grain, rust palette, cinematic 16:9\n11. Low-angle handheld medium shot of a guitarist swinging his arm in a full circle over an electric guitar, hair flying, dust and amber backlight, amp glow behind, late 1960s film grain, warm palette, cinematic 16:9\n12. Ground-level travelling shot of a vintage motorcycle blasting past camera on an open highway, brief speed-ramp as it crosses frame, dust and grit spraying, sun flare, late 1960s Kodachrome grain, rust and amber palette, cinematic 16:9\n13. Static extreme close-up of the frontman framed from the eyes up, brow furrowed, sweat glistening, backlit by amber light with dust in the air, microphone grille rising into the bottom of frame, late 1960s film grain, warm palette, cinematic 16:9\n14. Handheld close-up of a hand shaking a tambourine hard on the beat, framed so tightly that only the hand and tambourine are visible, jingles blurring, dust flying in amber backlight, 1960s film grain, warm palette, cinematic 16:9\n15. Drone shot rising above an open desert highway revealing a lone motorcycle small below, long golden shadows stretching across the plain, late 1960s Kodachrome film look, heavy grain, amber and slate-blue palette, cinematic 16:9\n16. Tight close-up of fingers slamming chords on vintage organ keys, framed so tightly that only the fingers and keyboard are visible, keys trembling, warm garage light, 1960s film grain, amber palette, cinematic 16:9\n17. Handheld medium shot of a bassist rocking hard with the groove, hair whipping, amber backlight cutting through dust clouds, amp glow behind, late 1960s film grain, rust palette, cinematic 16:9\n18. Static wide shot of a dusty roadside stop: a vintage motorcycle leaning by an old unbranded fuel pump, the rider sitting on the ground in the shade drinking from a canteen, heat haze, midday desert light, late 1960s Kodachrome film look, heavy grain, cream and rust palette, cinematic 16:9\n19. Overhead close-up of a creased unmarked road map spread on a chrome motorcycle tank, a pencil line tracing a route west, framed so tightly that only the map and tank are visible, harsh sun, 1960s film grain, cream and amber palette, cinematic 16:9\n20. Side travelling shot of the motorcycle carving through a red rock canyon, alternating bars of shadow and golden light strobing across rider and road, late 1960s Kodachrome grain, rust palette, cinematic 16:9\n21. Travelling profile close-up of the rider against a rushing blur of desert landscape, wind tearing through his hair, jaw set, golden light on his face, late 1960s film look, heavy grain, amber palette, cinematic 16:9\n22. Slow dolly-in medium shot of the frontman at the mic stand, shoulders rising on a deep breath, fist tightening around the stand, eyes squeezed shut, veins standing on his neck, amber backlight swelling behind him, late 1960s film grain, warm palette, cinematic 16:9\n23. Static close-up of a leather boot stomping wooden floorboards in rhythm, framed so tightly that only the boot and boards are visible, dust jumping with each stomp in a shaft of warm light, 1960s film grain, amber palette, cinematic 16:9\n24. Fast crash-zoom from a wide shot of the band mid-groove to a tight close-up of a hand sliding up a guitar neck, framed so only the hand and fretboard are visible, dust and amber light, late 1960s film grain, warm palette, cinematic 16:9\n25. Gimbal wide shot of the band hammering the chorus at dusk, low sun blasting hard shadows across the garage lot, dust storm of golden particles, drummer mid-fill, late 1960s Kodachrome grain, rust and amber palette, cinematic 16:9\n26. Gimbal orbiting medium shot around the frontman, head thrown back, throat and neck muscles taut, chin to the sky, both hands gripping the mic stand, blinding amber backlight wheeling behind him, late 1960s film grain, warm palette, cinematic 16:9\n27. Whip pan following the motorcycle at full speed across frame on the dusk highway, landscape smearing into streaks of rust and amber, engine dust glowing, late 1960s Kodachrome grain, cinematic 16:9\n28. Handheld medium shot of a drummer head down hammering the kit, hair whipping with each hit, sticks a blur over the toms, dusk backlight cutting through dust, late 1960s film grain, rust and amber palette, cinematic 16:9\n29. Handheld close-up of fingers racing up a guitar fretboard, framed so tightly that only the hand and neck are visible, strings blurring, sweat drop hitting the wood, warm dusk light, 1960s film grain, amber palette, cinematic 16:9\n30. High drone shot of an S-curve mountain highway at sunset, the motorcycle leaning hard through the bends, long shadow chasing it, late 1960s Kodachrome film look, heavy grain, rust and slate-blue palette, cinematic 16:9\n31. Slow-motion static close-up of a drumstick smashing a crash cymbal, framed so tightly that only the stick and cymbal are visible, golden light spraying off the shivering metal, dust suspended, 1960s film grain, amber palette, cinematic 16:9\n32. Static medium shot of the guitarist and bassist playing back to back, silhouetted against a glowing amber wall of dusk light, dust haze around them, late 1960s film grain, warm palette, cinematic 16:9\n33. Low-angle dolly-in on the guitarist ripping a solo under a single warm spotlight in the darkened garage, dust swirling in the beam, head bowed over the instrument, sparks of light off the strings, late 1960s film grain, amber on black palette, cinematic 16:9\n34. Extreme close-up of fingers bending a guitar string with wide vibrato, framed so tightly that only the hand and fretboard are visible, string shivering, warm spotlight edge, 1960s film grain, amber palette, cinematic 16:9\n35. Static wide shot of the motorcycle parked on a ridge overlook at last light, the rider a small silhouette standing beside it watching the valley turn blue, first stars appearing, late 1960s Kodachrome grain, slate-blue and deep black palette, cinematic 16:9\n36. Handheld medium shot of the organ player leaning hard into the keys, swaying with the swell, silhouetted rim of warm light on his shoulders, dust in the beam, late 1960s film grain, amber on black palette, cinematic 16:9\n37. Night crash-zoom into the full band playing flat out, lit only by motorcycle headlight beams cutting through dust like stage lights, hard shadows thrown on the garage wall, late 1960s film grain, amber on black palette, cinematic 16:9\n38. Static close-up of the frontman framed from the eyes up, sweat streaming, one arm thrust high into the light, veins standing on his temple, headlight glare blooming behind, late 1960s film grain, amber on black palette, cinematic 16:9\n39. Front travelling shot of the motorcycle tearing down the night highway, single headlight beam carving a tunnel through the dark, insects sparking in the light, late 1960s Kodachrome grain, amber on black palette, cinematic 16:9\n40. Extreme close-up of a vintage speedometer needle climbing, framed so tightly that only the glowing gauge face is visible, soft warm dial light trembling with the engine, 1960s film grain, amber on black palette, cinematic 16:9\n41. Fast gimbal travelling shot rushing between the band members mid-chorus, instruments and dust streaking past, headlight beams strobing across bodies, late 1960s film grain, amber on black palette, cinematic 16:9\n42. Close travelling shot from behind the rider, hair whipping violently in the wind, backlit by a following headlight, night landscape streaking past, late 1960s film grain, amber on black palette, cinematic 16:9\n43. Violent night whip pan from the band mid-groove to the motorcycle streaking across frame, headlight beams smearing into golden streaks through dust, late 1960s film grain, amber on black palette, cinematic 16:9\n44. Low-angle slow-motion shot of the bassist and guitarist leaping in sync on the downbeat, boots leaving the ground, dust exploding up through the headlight beams, late 1960s film grain, amber on black palette, cinematic 16:9\n45. Low-angle static shot of raised fists silhouetted against blinding motorcycle headlight glare on the downbeat, dust bursting through the beams, late 1960s film grain, amber on black palette, cinematic 16:9\n46. Drone travelling shot following the motorcycle down the night highway toward a distant glow of town lights on the horizon, headlight thread of gold on black asphalt, late 1960s Kodachrome grain, amber and deep black palette, cinematic 16:9\n47. Dolly-out medium shot of the frontman falling back from the mic stand on the final hit, arms flung wide, chest heaving, eyes closed, a halo of amber headlight haze around him, dust settling, late 1960s film grain, amber on black palette, cinematic 16:9\n48. Static close-up of the motorcycle engine cooling in the dark, framed so tightly that only the ticking chrome pipes are visible, heat shimmer rising, faint amber glow from a distant light, 1960s film grain, amber on black palette, cinematic 16:9\n49. Static medium shot of the rider's dark silhouette swinging off the parked motorcycle at the ridge overlook, stars filling the sky behind, faint amber glow on the chrome, late 1960s film grain, deep black and slate-blue palette, cinematic 16:9\n50. Long static wide shot of the motorcycle parked at the ridge overlook under a field of stars, the small red taillight glowing then slowly fading to black, valley lights twinkling far below, late 1960s Kodachrome grain, deep black and slate-blue palette, cinematic 16:9\n\n## Publicação (YouTube)\n\n- **Título:** Miles to Burn\n- **Tags:** late 1960s hard rock, rebelde, acelerado, solar e empoeirado, de estrada aberta, punchy acoustic drum kit, driving melodic bassline\n\n**Descrição:**\n\nUma música sobre encher o tanque e não olhar para trás. Hard rock cru no espírito do fim dos anos 60: riff de guitarra com overdrive de verdade, bateria acústica socando, baixo que empurra a estrada e um órgão sujo crescendo por baixo dos refrões. A voz é masculina, rasgada e rebelde — verso magro e direto, refrão aberto para cantar junto.\n\nA letra acompanha alguém que bate a porta num domingo e sai pela rodovia com um mapa riscado a lápis e nenhuma promessa. O refrão resume tudo em uma frase: ainda há milhas para queimar, e a vez é nossa.\n\nNo clipe, a estrada e a banda dividem a tela. De um lado, uma moto vintage devorando um deserto em luz de fim de tarde — cromados, calor tremendo no asfalto, canyons e curvas. Do outro, a banda tocando num galpão empoeirado, primeiro sob o sol dourado e, no fim, iluminada só pelos faróis da própria moto. Tudo com grão de filme antigo e a paleta ferrugem e âmbar de um disco daquela época.\n\nA jornada termina como toda boa viagem: motor esfriando num mirante, estrelas aparecendo e uma lanterna vermelha se apagando devagar no escuro.\n\n## Disponibilidade dos provedores\n\n- **agnes:** ok\n- **fal:** ok\n- **inemaimg:** ok\n- **kie:** ok\n- **kling:** kling: indisponível — CLI oficial não instalado (`npm i -g @klingai/cli-global`)",
+   "prompts": {
+    "estilo": "Energetic late 1960s hard rock, 146 BPM, E major. Raw overdriven electric guitar riffs with bluesy double-stops, punchy live acoustic drums with driving eighth-note hi-hats and hard snare backbeat, melodic driving bassline locked to the kick, gritty overdriven vintage electric organ chords swelling under the choruses. Rebellious raspy male lead vocal with constant grit, short bluesy shouts and ad-libs, gang backing vocals on the anthemic sing-along chorus. Fast open-highway road trip energy: lean mean verses, rising pre-chorus, explosive chorus. Vintage analog production, warm tape saturation, live room drum sound, slightly gritty master, tambourine on choruses.",
+    "imagem": "album cover, wide symbolic landscape of an endless two-lane desert highway at burning sunset, a lone vintage motorcycle parked on the gravel shoulder, chrome tank and exhaust catching the last amber light, heat shimmer rising off the asphalt, telephone poles vanishing to the horizon, late 1960s film photography look, heavy Kodachrome grain, warm palette of rust red #B24C3B, amber #A5733A, cream #E8E6E3, deep black #1D1919, cinematic lighting, large negative space in the sky for a title, 1:1",
+    "negativo": "text, letters, typography, words, watermark, logo, people in foreground, faces, modern cars, readable road signs, clean digital look",
+    "conceito": "Capa SEM pessoa — escolha deliberada de olhar: quem olha é a estrada. Uma moto vintage sozinha parada no acostamento de uma rodovia deserta de duas pistas, cromados pegando a última luz âmbar do pôr do sol, calor tremendo no asfalto. É a promessa da música inteira num quadro: o tanque cheio e o horizonte aberto. Look de impresso de disco dos anos 60, grão Kodachrome pesado, paleta ferrugem e âmbar da referência medida. Céu vazio no topo recebe o título.",
+    "tagline": "o asfalto chama e o motor responde",
+    "shots": [
+     {
+      "n": 1,
+      "secao": "intro",
+      "camera": "geral · drone travelling frontal",
+      "prompt": "Low drone shot pushing forward over an empty two-lane desert highway at dawn, heat shimmer on the asphalt, telephone poles rushing past, late 1960s film look, heavy Kodachrome grain, warm rust-and-amber palette, cinematic 16:9",
+      "alt": "Low drone shot gliding forward over an empty desert road at dawn, long shadows and warm haze on the horizon, vintage film grain, amber and rust tones, cinematic 16:9"
+     },
+     {
+      "n": 2,
+      "secao": "intro",
+      "camera": "close · estático",
+      "prompt": "Extreme close-up of a vintage motorcycle engine roaring to life, framed so tightly that only the chrome cylinders and exhaust pipe are visible, vibration blur, first sunlight flaring on metal, 1960s Kodachrome film grain, warm amber palette, cinematic 16:9",
+      "alt": "Extreme close-up of chrome exhaust pipes trembling with heat shimmer and a puff of smoke, morning light flaring on the metal, vintage film grain, warm amber tones, cinematic 16:9"
+     },
+     {
+      "n": 3,
+      "secao": "verso 1",
+      "camera": "geral · travelling lateral",
+      "prompt": "Low side tracking shot of a rider in a worn leather jacket cruising a vintage motorcycle down an open desert highway, wheels motion-blurred, morning sun raking across the plain, late 1960s film look, heavy grain, rust red and amber palette, cinematic 16:9",
+      "alt": "Low side tracking shot of a distant motorcycle silhouette gliding along a desert highway, dust trail glowing in raking morning light, rider unrecognizable, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 4,
+      "secao": "verso 1",
+      "camera": "close · estático",
+      "prompt": "Tight close-up of a leather-gloved hand rolling a motorcycle throttle, framed so tightly that only the hand and chrome handlebar are visible, sunlight sparking off the mirror, 1960s Kodachrome grain, warm amber tones, cinematic 16:9",
+      "alt": "Tight close-up of a chrome handlebar and round mirror reflecting the moving road, sun flare drifting across the glass, no people, vintage film grain, warm amber tones, cinematic 16:9"
+     },
+     {
+      "n": 5,
+      "secao": "verso 1",
+      "camera": "médio · handheld",
+      "prompt": "Handheld medium shot of a raspy rock frontman in a sun-bleached garage, head tilted back, eyes shut tight, throat and neck tensed, one fist clenched around the microphone stand, band silhouettes and amp stacks behind him in dusty backlight, late 1960s film look, heavy grain, amber palette, cinematic 16:9",
+      "alt": "Handheld medium shot of a backlit human silhouette standing at a microphone stand inside a dusty garage, features unreadable, shafts of warm light through the door, amp shapes in shadow, vintage film grain, amber palette, cinematic 16:9"
+     },
+     {
+      "n": 6,
+      "secao": "verso 1",
+      "camera": "geral · travelling frontal POV",
+      "prompt": "Point-of-view travelling shot from a motorcycle devouring a straight desert highway, telephone poles and mile markers whipping past, mountains hazy on the horizon, late 1960s Kodachrome film look, heavy grain, rust and slate-blue palette, cinematic 16:9",
+      "alt": "Point-of-view travelling shot low over a desert highway centerline, dashes of paint streaming past, hazy mountains ahead, no people, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 7,
+      "secao": "pre-refrao 1",
+      "camera": "close · dolly-in",
+      "prompt": "Dolly-in close-up of drumsticks striking a snare drum, framed so tightly that only the sticks and drumhead are visible, dust jumping off the skin with each hit, warm garage light, 1960s film grain, amber palette, cinematic 16:9",
+      "alt": "Dolly-in close-up of dust particles bursting off a vibrating speaker cone in rhythm, warm side light, no people, vintage film grain, amber palette, cinematic 16:9"
+     },
+     {
+      "n": 8,
+      "secao": "pre-refrao 1",
+      "camera": "close · estático",
+      "prompt": "Static close-up of a spinning vintage motorcycle wheel, sunlight strobing through the chrome spokes, asphalt blurring beneath, late 1960s Kodachrome grain, warm rust palette, cinematic 16:9",
+      "alt": "Static close-up of the shadow of a spinning wheel rippling across sunlit asphalt, spokes flickering in the shadow, no people, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 9,
+      "secao": "pre-refrao 1",
+      "camera": "geral para médio · crash-zoom",
+      "prompt": "Fast crash-zoom from a wide empty desert highway to a vintage motorcycle roaring toward camera through heat shimmer, dust kicking up, late 1960s film look, heavy grain, amber and rust palette, cinematic 16:9",
+      "alt": "Fast crash-zoom from a wide empty highway to the shimmering vanishing point of the road, heat haze bending the horizon, no people, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 10,
+      "secao": "refrao 1",
+      "camera": "geral · gimbal",
+      "prompt": "Gimbal wide shot of a four-piece rock band playing hard in a garage doorway at golden hour, dust clouds glowing in amber backlight, amp stacks and a vintage organ visible, late 1960s film look, heavy Kodachrome grain, rust palette, cinematic 16:9",
+      "alt": "Gimbal wide shot of four backlit silhouettes with instruments inside a glowing garage doorway, golden dust haze, figures as dark shapes with no readable faces, vintage film grain, amber palette, cinematic 16:9"
+     },
+     {
+      "n": 11,
+      "secao": "refrao 1",
+      "camera": "médio · contra-plongée handheld",
+      "prompt": "Low-angle handheld medium shot of a guitarist swinging his arm in a full circle over an electric guitar, hair flying, dust and amber backlight, amp glow behind, late 1960s film grain, warm palette, cinematic 16:9",
+      "alt": "Low-angle close-up of an electric guitar neck and vibrating strings cropped by the frame edge, amber rim light and dust haze, no people, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 12,
+      "secao": "refrao 1",
+      "camera": "geral · travelling com speedramp",
+      "prompt": "Ground-level travelling shot of a vintage motorcycle blasting past camera on an open highway, brief speed-ramp as it crosses frame, dust and grit spraying, sun flare, late 1960s Kodachrome grain, rust and amber palette, cinematic 16:9",
+      "alt": "Ground-level travelling shot of asphalt and painted lines rushing past in a blur with a brief speed-ramp, dust drifting through sun flare, no people, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 13,
+      "secao": "refrao 1",
+      "camera": "close · estático",
+      "prompt": "Static extreme close-up of the frontman framed from the eyes up, brow furrowed, sweat glistening, backlit by amber light with dust in the air, microphone grille rising into the bottom of frame, late 1960s film grain, warm palette, cinematic 16:9",
+      "alt": "Static close-up of a microphone stand silhouetted against a blown-out amber light source, dust motes drifting, no people, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 14,
+      "secao": "refrao 1",
+      "camera": "close · handheld",
+      "prompt": "Handheld close-up of a hand shaking a tambourine hard on the beat, framed so tightly that only the hand and tambourine are visible, jingles blurring, dust flying in amber backlight, 1960s film grain, warm palette, cinematic 16:9",
+      "alt": "Handheld close-up of a tambourine hanging from a mic stand, jingles trembling and flashing in amber backlight, no people, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 15,
+      "secao": "refrao 1",
+      "camera": "geral · drone subindo",
+      "prompt": "Drone shot rising above an open desert highway revealing a lone motorcycle small below, long golden shadows stretching across the plain, late 1960s Kodachrome film look, heavy grain, amber and slate-blue palette, cinematic 16:9",
+      "alt": "Drone shot rising over an empty desert highway, long golden shadows of telephone poles striping the road, no people, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 16,
+      "secao": "refrao 1",
+      "camera": "close · estático",
+      "prompt": "Tight close-up of fingers slamming chords on vintage organ keys, framed so tightly that only the fingers and keyboard are visible, keys trembling, warm garage light, 1960s film grain, amber palette, cinematic 16:9",
+      "alt": "Tight close-up of a rotating speaker spinning inside a worn wooden organ cabinet, warm light through the grille, no people, vintage film grain, amber palette, cinematic 16:9"
+     },
+     {
+      "n": 17,
+      "secao": "refrao 1",
+      "camera": "médio · handheld",
+      "prompt": "Handheld medium shot of a bassist rocking hard with the groove, hair whipping, amber backlight cutting through dust clouds, amp glow behind, late 1960s film grain, rust palette, cinematic 16:9",
+      "alt": "Handheld medium shot of a bass guitar body cropped by the frame, strings vibrating, amber rim light through dust, no people, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 18,
+      "secao": "verso 2",
+      "camera": "geral · estático",
+      "prompt": "Static wide shot of a dusty roadside stop: a vintage motorcycle leaning by an old unbranded fuel pump, the rider sitting on the ground in the shade drinking from a canteen, heat haze, midday desert light, late 1960s Kodachrome film look, heavy grain, cream and rust palette, cinematic 16:9",
+      "alt": "Static wide shot of an old weathered fuel pump and a resting vintage motorcycle casting long shadows at a deserted roadside stop, heat haze, no people, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 19,
+      "secao": "verso 2",
+      "camera": "close · plongée estático",
+      "prompt": "Overhead close-up of a creased unmarked road map spread on a chrome motorcycle tank, a pencil line tracing a route west, framed so tightly that only the map and tank are visible, harsh sun, 1960s film grain, cream and amber palette, cinematic 16:9",
+      "alt": "Overhead close-up of wind lifting the corners of a creased blank map lying on a leather motorcycle seat, harsh sunlight, no people, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 20,
+      "secao": "verso 2",
+      "camera": "geral · travelling lateral",
+      "prompt": "Side travelling shot of the motorcycle carving through a red rock canyon, alternating bars of shadow and golden light strobing across rider and road, late 1960s Kodachrome grain, rust palette, cinematic 16:9",
+      "alt": "Side travelling shot along an empty canyon road, bars of shadow and golden light strobing across the asphalt, red rock walls towering, no people, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 21,
+      "secao": "verso 2",
+      "camera": "close · perfil travelling",
+      "prompt": "Travelling profile close-up of the rider against a rushing blur of desert landscape, wind tearing through his hair, jaw set, golden light on his face, late 1960s film look, heavy grain, amber palette, cinematic 16:9",
+      "alt": "Travelling close-up of a round chrome mirror with a dark unreadable silhouette reflected against rushing golden landscape blur, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 22,
+      "secao": "pre-refrao 2",
+      "camera": "médio · dolly-in",
+      "prompt": "Slow dolly-in medium shot of the frontman at the mic stand, shoulders rising on a deep breath, fist tightening around the stand, eyes squeezed shut, veins standing on his neck, amber backlight swelling behind him, late 1960s film grain, warm palette, cinematic 16:9",
+      "alt": "Slow dolly-in on a lone microphone and stand in drifting dust, the amber backlight behind it swelling brighter, no people, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 23,
+      "secao": "pre-refrao 2",
+      "camera": "close · estático",
+      "prompt": "Static close-up of a leather boot stomping wooden floorboards in rhythm, framed so tightly that only the boot and boards are visible, dust jumping with each stomp in a shaft of warm light, 1960s film grain, amber palette, cinematic 16:9",
+      "alt": "Static close-up of dust bursting up from old floorboards in rhythmic pulses inside a shaft of warm light, no people, vintage film grain, amber palette, cinematic 16:9"
+     },
+     {
+      "n": 24,
+      "secao": "pre-refrao 2",
+      "camera": "geral para close · crash-zoom",
+      "prompt": "Fast crash-zoom from a wide shot of the band mid-groove to a tight close-up of a hand sliding up a guitar neck, framed so only the hand and fretboard are visible, dust and amber light, late 1960s film grain, warm palette, cinematic 16:9",
+      "alt": "Fast crash-zoom from a hazy backlit garage interior to the glowing vacuum tubes of a guitar amplifier, warm orange glow, no people, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 25,
+      "secao": "refrao 2",
+      "camera": "geral · gimbal",
+      "prompt": "Gimbal wide shot of the band hammering the chorus at dusk, low sun blasting hard shadows across the garage lot, dust storm of golden particles, drummer mid-fill, late 1960s Kodachrome grain, rust and amber palette, cinematic 16:9",
+      "alt": "Gimbal wide shot of four dark silhouettes with instruments against a huge low sun, hard shadows raking a dusty lot, no readable faces, vintage film grain, amber palette, cinematic 16:9"
+     },
+     {
+      "n": 26,
+      "secao": "refrao 2",
+      "camera": "médio · gimbal orbital",
+      "prompt": "Gimbal orbiting medium shot around the frontman, head thrown back, throat and neck muscles taut, chin to the sky, both hands gripping the mic stand, blinding amber backlight wheeling behind him, late 1960s film grain, warm palette, cinematic 16:9",
+      "alt": "Gimbal orbiting shot around a lone microphone stand in a cone of dusty amber light, the light source wheeling behind it, no people, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 27,
+      "secao": "refrao 2",
+      "camera": "geral · whip pan travelling",
+      "prompt": "Whip pan following the motorcycle at full speed across frame on the dusk highway, landscape smearing into streaks of rust and amber, engine dust glowing, late 1960s Kodachrome grain, cinematic 16:9",
+      "alt": "Whip pan across a dusk landscape smearing into streaks of rust and amber light, dust glowing in the last sun, no people, vintage film grain, cinematic 16:9"
+     },
+     {
+      "n": 28,
+      "secao": "refrao 2",
+      "camera": "médio · handheld",
+      "prompt": "Handheld medium shot of a drummer head down hammering the kit, hair whipping with each hit, sticks a blur over the toms, dusk backlight cutting through dust, late 1960s film grain, rust and amber palette, cinematic 16:9",
+      "alt": "Handheld close-up of a bass drum head vibrating with each impact, dust pulsing off the skin in warm dusk light, no people, vintage film grain, amber palette, cinematic 16:9"
+     },
+     {
+      "n": 29,
+      "secao": "refrao 2",
+      "camera": "close · handheld",
+      "prompt": "Handheld close-up of fingers racing up a guitar fretboard, framed so tightly that only the hand and neck are visible, strings blurring, sweat drop hitting the wood, warm dusk light, 1960s film grain, amber palette, cinematic 16:9",
+      "alt": "Macro close-up of guitar strings vibrating in warm dusk light, cropped hard by the frame edge, no people, vintage film grain, amber palette, cinematic 16:9"
+     },
+     {
+      "n": 30,
+      "secao": "refrao 2",
+      "camera": "geral · drone",
+      "prompt": "High drone shot of an S-curve mountain highway at sunset, the motorcycle leaning hard through the bends, long shadow chasing it, late 1960s Kodachrome film look, heavy grain, rust and slate-blue palette, cinematic 16:9",
+      "alt": "High drone shot of an empty S-curve mountain road at sunset, the last light flaring off the asphalt bends, no people, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 31,
+      "secao": "refrao 2",
+      "camera": "close · estático slowmo",
+      "prompt": "Slow-motion static close-up of a drumstick smashing a crash cymbal, framed so tightly that only the stick and cymbal are visible, golden light spraying off the shivering metal, dust suspended, 1960s film grain, amber palette, cinematic 16:9",
+      "alt": "Slow-motion close-up of golden light rippling off the trembling edge of a brass cymbal, dust suspended in the beam, no people, vintage film grain, amber palette, cinematic 16:9"
+     },
+     {
+      "n": 32,
+      "secao": "refrao 2",
+      "camera": "médio · estático contraluz",
+      "prompt": "Static medium shot of the guitarist and bassist playing back to back, silhouetted against a glowing amber wall of dusk light, dust haze around them, late 1960s film grain, warm palette, cinematic 16:9",
+      "alt": "Static medium shot of two electric guitars leaning back to back against an amp wall, glowing amber dusk light and dust haze, no people, vintage film grain, warm palette, cinematic 16:9"
+     },
+     {
+      "n": 33,
+      "secao": "ponte-solo",
+      "camera": "médio · dolly-in contra-plongée",
+      "prompt": "Low-angle dolly-in on the guitarist ripping a solo under a single warm spotlight in the darkened garage, dust swirling in the beam, head bowed over the instrument, sparks of light off the strings, late 1960s film grain, amber on black palette, cinematic 16:9",
+      "alt": "Low-angle dolly-in on a glowing amplifier stack in a dark garage, smoke drifting through a single warm spotlight beam, no people, vintage film grain, amber on black palette, cinematic 16:9"
+     },
+     {
+      "n": 34,
+      "secao": "ponte-solo",
+      "camera": "close · estático",
+      "prompt": "Extreme close-up of fingers bending a guitar string with wide vibrato, framed so tightly that only the hand and fretboard are visible, string shivering, warm spotlight edge, 1960s film grain, amber palette, cinematic 16:9",
+      "alt": "Extreme macro of a single guitar string vibrating in a warm spotlight edge, bokeh sparks behind, no people, vintage film grain, amber palette, cinematic 16:9"
+     },
+     {
+      "n": 35,
+      "secao": "ponte-solo",
+      "camera": "geral · estático",
+      "prompt": "Static wide shot of the motorcycle parked on a ridge overlook at last light, the rider a small silhouette standing beside it watching the valley turn blue, first stars appearing, late 1960s Kodachrome grain, slate-blue and deep black palette, cinematic 16:9",
+      "alt": "Static wide shot of a lone motorcycle parked on a ridge overlook at last light, valley turning blue below, first stars appearing, no people, vintage film grain, slate-blue palette, cinematic 16:9"
+     },
+     {
+      "n": 36,
+      "secao": "ponte-solo",
+      "camera": "médio · handheld",
+      "prompt": "Handheld medium shot of the organ player leaning hard into the keys, swaying with the swell, silhouetted rim of warm light on his shoulders, dust in the beam, late 1960s film grain, amber on black palette, cinematic 16:9",
+      "alt": "Handheld close-up of a rotating speaker spinning faster inside its wooden cabinet, warm light pulsing through the grille slats, no people, vintage film grain, amber palette, cinematic 16:9"
+     },
+     {
+      "n": 37,
+      "secao": "refrao final",
+      "camera": "geral · crash-zoom",
+      "prompt": "Night crash-zoom into the full band playing flat out, lit only by motorcycle headlight beams cutting through dust like stage lights, hard shadows thrown on the garage wall, late 1960s film grain, amber on black palette, cinematic 16:9",
+      "alt": "Night crash-zoom into headlight beams cutting through thick dust in a dark lot, hard light streaks on a corrugated wall, no people, vintage film grain, amber on black palette, cinematic 16:9"
+     },
+     {
+      "n": 38,
+      "secao": "refrao final",
+      "camera": "close · estático",
+      "prompt": "Static close-up of the frontman framed from the eyes up, sweat streaming, one arm thrust high into the light, veins standing on his temple, headlight glare blooming behind, late 1960s film grain, amber on black palette, cinematic 16:9",
+      "alt": "Static shot of a single raised arm in silhouette against blooming headlight glare and dust, no face visible, vintage film grain, amber on black palette, cinematic 16:9"
+     },
+     {
+      "n": 39,
+      "secao": "refrao final",
+      "camera": "geral · travelling frontal",
+      "prompt": "Front travelling shot of the motorcycle tearing down the night highway, single headlight beam carving a tunnel through the dark, insects sparking in the light, late 1960s Kodachrome grain, amber on black palette, cinematic 16:9",
+      "alt": "Front travelling shot down a night highway lit only by a single moving beam of light carving through darkness, no people, vintage film grain, amber on black palette, cinematic 16:9"
+     },
+     {
+      "n": 40,
+      "secao": "refrao final",
+      "camera": "close · estático",
+      "prompt": "Extreme close-up of a vintage speedometer needle climbing, framed so tightly that only the glowing gauge face is visible, soft warm dial light trembling with the engine, 1960s film grain, amber on black palette, cinematic 16:9",
+      "alt": "Extreme close-up of a warm glowing round gauge light trembling in darkness, needle a blur of motion, no people, vintage film grain, amber on black palette, cinematic 16:9"
+     },
+     {
+      "n": 41,
+      "secao": "refrao final",
+      "camera": "médio · gimbal travelling",
+      "prompt": "Fast gimbal travelling shot rushing between the band members mid-chorus, instruments and dust streaking past, headlight beams strobing across bodies, late 1960s film grain, amber on black palette, cinematic 16:9",
+      "alt": "Fast gimbal travelling shot rushing through backlit dust and dark instrument silhouettes, beams of light strobing past, no readable figures, vintage film grain, amber on black palette, cinematic 16:9"
+     },
+     {
+      "n": 42,
+      "secao": "refrao final",
+      "camera": "close · travelling traseiro",
+      "prompt": "Close travelling shot from behind the rider, hair whipping violently in the wind, backlit by a following headlight, night landscape streaking past, late 1960s film grain, amber on black palette, cinematic 16:9",
+      "alt": "Close travelling shot of dry roadside grass whipping in the slipstream wind, backlit by a passing beam of light, no people, vintage film grain, amber on black palette, cinematic 16:9"
+     },
+     {
+      "n": 43,
+      "secao": "refrao final",
+      "camera": "geral · whip pan",
+      "prompt": "Violent night whip pan from the band mid-groove to the motorcycle streaking across frame, headlight beams smearing into golden streaks through dust, late 1960s film grain, amber on black palette, cinematic 16:9",
+      "alt": "Violent night whip pan across golden light streaks and thick dust smearing into abstraction, no people, vintage film grain, amber on black palette, cinematic 16:9"
+     },
+     {
+      "n": 44,
+      "secao": "refrao final",
+      "camera": "geral · contra-plongée slowmo",
+      "prompt": "Low-angle slow-motion shot of the bassist and guitarist leaping in sync on the downbeat, boots leaving the ground, dust exploding up through the headlight beams, late 1960s film grain, amber on black palette, cinematic 16:9",
+      "alt": "Low-angle slow-motion shot of dust exploding upward through crossing beams of warm light at a heavy impact, no people, vintage film grain, amber on black palette, cinematic 16:9"
+     },
+     {
+      "n": 45,
+      "secao": "refrao final",
+      "camera": "contra-plongée · estático",
+      "prompt": "Low-angle static shot of raised fists silhouetted against blinding motorcycle headlight glare on the downbeat, dust bursting through the beams, late 1960s film grain, amber on black palette, cinematic 16:9",
+      "alt": "Low-angle static shot of microphone stands and guitar necks silhouetted against blinding headlight glare, dust drifting through the beams, no people, vintage film grain, amber on black palette, cinematic 16:9"
+     },
+     {
+      "n": 46,
+      "secao": "refrao final",
+      "camera": "geral · drone travelling",
+      "prompt": "Drone travelling shot following the motorcycle down the night highway toward a distant glow of town lights on the horizon, headlight thread of gold on black asphalt, late 1960s Kodachrome grain, amber and deep black palette, cinematic 16:9",
+      "alt": "Drone travelling shot down an empty night highway toward a distant glow of town lights, a single thread of gold light on black asphalt, no people, vintage film grain, amber palette, cinematic 16:9"
+     },
+     {
+      "n": 47,
+      "secao": "refrao final",
+      "camera": "médio · dolly-out",
+      "prompt": "Dolly-out medium shot of the frontman falling back from the mic stand on the final hit, arms flung wide, chest heaving, eyes closed, a halo of amber headlight haze around him, dust settling, late 1960s film grain, amber on black palette, cinematic 16:9",
+      "alt": "Dolly-out shot of a lone microphone stand in a halo of amber haze as dust slowly settles around it, no people, vintage film grain, amber on black palette, cinematic 16:9"
+     },
+     {
+      "n": 48,
+      "secao": "outro",
+      "camera": "close · estático",
+      "prompt": "Static close-up of the motorcycle engine cooling in the dark, framed so tightly that only the ticking chrome pipes are visible, heat shimmer rising, faint amber glow from a distant light, 1960s film grain, amber on black palette, cinematic 16:9",
+      "alt": "Static close-up of heat shimmer rising off dark chrome pipes under a faint distant amber glow, no people, vintage film grain, amber on black palette, cinematic 16:9"
+     },
+     {
+      "n": 49,
+      "secao": "outro",
+      "camera": "médio · estático",
+      "prompt": "Static medium shot of the rider's dark silhouette swinging off the parked motorcycle at the ridge overlook, stars filling the sky behind, faint amber glow on the chrome, late 1960s film grain, deep black and slate-blue palette, cinematic 16:9",
+      "alt": "Static medium shot of a helmet resting on the leather seat of a parked motorcycle under a field of stars, faint amber glow on the chrome, no people, vintage film grain, slate-blue palette, cinematic 16:9"
+     },
+     {
+      "n": 50,
+      "secao": "outro",
+      "camera": "geral · estático",
+      "prompt": "Long static wide shot of the motorcycle parked at the ridge overlook under a field of stars, the small red taillight glowing then slowly fading to black, valley lights twinkling far below, late 1960s Kodachrome grain, deep black and slate-blue palette, cinematic 16:9",
+      "alt": "Long static wide shot of an empty overlook road under a field of stars, a single small red glow fading to black in the distance, no people, vintage film grain, deep black and slate-blue palette, cinematic 16:9"
+     }
+    ]
+   },
+   "nuvem": "subindo",
+   "likes": 0,
+   "docs": []
+  },
+  {
+   "fonte": "musicavideo",
    "slug": "classic-1980s-arena-rock-anthem-119-bpm",
    "mvd": "MVD#167",
    "titulo": "Alive Tonight",
@@ -501,7 +955,7 @@
      }
     ]
    },
-   "nuvem": "subindo",
+   "nuvem": "publicado",
    "likes": 0,
    "docs": []
   },
