@@ -4,6 +4,424 @@
  "musicavideo": [
   {
    "fonte": "musicavideo",
+   "slug": "faixa-pronta-mvd-132-1",
+   "mvd": "MVD#158",
+   "titulo": "Segunda Chance",
+   "quando": "2026-09-01T06:03:01-03:00",
+   "atualizado": "2026-09-08T09:37:56-03:00",
+   "origem": "sertanejo-sofrencia-pop-live-stadiumcan",
+   "origem_mvd": "MVD#132",
+   "solicitacao": "--faixa-pronta MVD#132:1",
+   "genero": "sertanejo romântico / agronejo pop / sofrência stadium live",
+   "bpm": 127,
+   "tom": "Mi maior",
+   "estados": {
+    "musica": "pronto",
+    "capa": "pronto",
+    "clipe": "pronto"
+   },
+   "motores": {
+    "musica": "kie:suno-v4.5",
+    "capa": "agnes:agnes-image-2.1-flash",
+    "clipe": "agnes:agnes-video-v2.0"
+   },
+   "custo": 0.0,
+   "tags": [
+    "emotivo",
+    "maduro",
+    "digno",
+    "crescente",
+    "catártico de arena"
+   ],
+   "capa": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/faixa-pronta-mvd-132-1/capa.png",
+   "thumb": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/faixa-pronta-mvd-132-1/capa-thumb.jpg",
+   "capas": [
+    {
+     "url": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/faixa-pronta-mvd-132-1/capa.png",
+     "rotulo": "quadrada 1:1"
+    },
+    {
+     "url": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/faixa-pronta-mvd-132-1/publicacao/capa-yt.jpg",
+     "rotulo": "YouTube 16:9"
+    }
+   ],
+   "clipe": null,
+   "faixa": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/faixa-pronta-mvd-132-1/faixa-1.mp3",
+   "faixas": [
+    {
+     "url": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/faixa-pronta-mvd-132-1/faixa-1.mp3",
+     "nome": "faixa-1.mp3",
+     "n": "1",
+     "aprovada": true,
+     "thumb": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/faixa-pronta-mvd-132-1/capa-thumb.jpg",
+     "likes": 0,
+     "capa": null,
+     "clipe": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/faixa-pronta-mvd-132-1/clipe-1.mp4",
+     "nuvem": "publicado"
+    }
+   ],
+   "versoes": [
+    {
+     "n": "1",
+     "clipe": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/faixa-pronta-mvd-132-1/clipe-1.mp4",
+     "faixa": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/faixa-pronta-mvd-132-1/faixa-1.mp3",
+     "aprovada": true,
+     "nuvem": "publicado"
+    }
+   ],
+   "bytes": 337663663,
+   "doc": "# Segunda Chance\n\n**slug:** `faixa-pronta-mvd-132-1`  ·  **solicitação:** --faixa-pronta MVD#132:1\n\n**música de:** MVD#132 — Segunda Chance (sertanejo-sofrencia-pop-live-stadiumcan), faixa 1\n\n| parte | estado | arquivo | motor | custo (US$) |\n|---|---|---|---|---|\n| Faixa | pronto | faixa-1.mp3 | kie:suno-v4.5 | 0.0000 |\n| Capa | pronto | capa.png | agnes:agnes-image-2.1-flash | 0.0000 |\n| Clipe | pronto | clipe.mp4 | agnes:agnes-video-v2.0 | 0.0000 |\n\n**Custo total gasto:** US$ 0.0000\n\n**Pasta:** `/home/nmaldaner/projetos/output/musicavideo/faixa-pronta-mvd-132-1`\n\n✅ Pacote completo.\n\n────────────────────────────────────────────────────────────\n\n# Segunda Chance\n\n\n\n**slug:** `faixa-pronta-mvd-132-1`  ·  **criado:** 2026-09-01T06:03:01-03:00\n\n**solicitação:** --faixa-pronta MVD#132:1\n\n**estilo de referência:** None  ·  **pesquisa:** não\n\n\n\n## Música — `kie:suno-v4.5`\n\n- **Gênero:** sertanejo romântico / agronejo pop / sofrência stadium live  ·  **BPM:** 127  ·  **Tom:** Mi maior\n- **Mood:** emotivo, maduro, digno, crescente, catártico de arena\n- **Instrumentação:** piano acústico emocional, violão de aço, baixo elétrico melódico, bateria ao vivo grande e profunda, sanfona expressiva, guitarra elétrica ambiente, pads cinematográficos discretos, backing vocals femininos, coro de público de estádio\n- **Voz:** \"feminina brasileira, quente, poderosa, levemente rouca e muito expressiva; versos íntimos quase conversados, refrão aberto em voz de peito, último refrão catártico com quebras emocionais controladas\"\n- **Params:** `{\"duracao_s\": 204, \"instrumental\": false}`\n\n**Prompt de estilo (EN, vai pro Suno):**\n\n> Emotional contemporary Brazilian female country-pop / stadium live heartbreak anthem, 127 BPM, E major. Opens immediately with intimate acoustic piano and a vulnerable slightly raspy female vocal delivering a memorable emotional hook line in the first five seconds. Steel-string acoustic guitar, melodic electric bass, expressive accordion fills, atmospheric clean electric guitar, very subtle cinematic synth pads, live drums that grow bigger every section. Conversational intimate verses, rising pre-choruses, huge open chest-voice sing-along choruses with female harmonies and controlled emotional vocal cracks. Bridge strips down to voice and piano in near silence, then explodes into a massive final stadium chorus with thousands of people chanting the central hook, applause, crowd roar and cathartic live concert energy. Production starts close and intimate and progressively opens the stereo field: bright centered lead vocal, crystalline piano, warm low end, stadium-scale drums in the final chorus. Modern polished 2026 live production, sophisticated, grand, emotional. No EDM drop, no trap beat, no heavy autotune, no revenge tone. Lyrics in pt-BR\n\n**Estrutura:** intro (6s) · verso 1 (28s) · pré-refrão 1 (13s) · refrão 1 (29s) · verso 2 (30s) · pré-refrão 2 (15s) · refrão 2 (30s) · ponte (19s) · refrão final (29s) · final (5s)\n\n**Letra** (origem: `gerada`, pt-BR):\n\n```\n[Intro]\nSegunda chance não tem terceira vez\n\n[Verso 1]\nEu vi a mensagem e fingi que não vi\nVocê jurou de novo, eu quis acreditar\nGuardei o meu orgulho, abri a porta de casa\nAchei que amor bastava pra te segurar\n\n[Pré-refrão]\nMas o mesmo perfume voltou na tua roupa\nA mesma desculpa, o mesmo olhar no chão\nEu já sei de cor o fim dessa história\n\n[Refrão]\nTe dei a volta, te dei a fé\nVocê fez tudo outra vez\nEu ainda te amo, e é por isso que eu sei\nSegunda chance não tem terceira vez\n\n[Verso 2]\nNão vou fingir que não dói te deixar\nDói mais ficar e me ver diminuir\nEu não te odeio, eu só aprendi\nQue quem esquece a queda torna a cair\n\n[Pré-refrão]\nO mesmo perfume, a mesma desculpa\nO mesmo \"eu mudo\" que nunca mudou\nDessa vez a porta fecha por dentro\n\n[Refrão]\nTe dei a volta, te dei a fé\nVocê fez tudo outra vez\nEu ainda te amo, e é por isso que eu sei\nSegunda chance não tem terceira vez\n\n[Ponte]\nNão me peça pra esquecer\nÉ a lembrança que me impede de voltar\nEu perdoo você\nMas não me perdoo se eu ficar\n\n[Refrão final]\nTe dei a volta, te dei a fé\nVocê fez tudo outra vez\nEu ainda te amo, e é por isso que eu sei\nSegunda chance não tem terceira vez\n\n[Final]\nSegunda chance não tem terceira vez\n```\n\n## Capa — `agnes:agnes-image-2.1-flash`\n\n- **Template:** retrato-centralizado  ·  **Paleta:** #0b0d1b, #d4af37, #ffb703, #2b7fff, #f5f0e6\n- **Params:** `{\"tamanho\": \"1024x1024\"}`\n\n**Conceito:** Olhar escolhido: PERFIL, olhos para fora do quadro — a capa anterior do acervo (MVD#159) era olhar direto na lente e a anterior a ela (MVD#157) era de costas; esta usa a terceira pose. Ela está no corredor escuro que leva ao palco, vista de perfil no centro do quadro, queixo firme, olhando para o clarão dourado da arena fora do quadro à direita: a decisão já foi tomada e ela caminha para a própria vida, não para ele. Elegância madura, lágrima seca, dignidade sem vitimismo. Azul-noite frio no corredor, ouro quente vindo do palco, faixa inferior limpa para o título composto por código.\n\n**Prompt (EN):**\n\n> square 1:1 cinematic photograph, centered dramatic profile portrait of an elegant Brazilian woman in her late twenties with long dark wavy hair, wearing a shimmering midnight-blue stage dress, standing in a dark backstage corridor, her face in calm dignified profile gazing toward a warm golden blaze of stadium light pouring in from off-frame right, cool blue haze behind her, rim of gold light tracing her jaw and hair, shallow depth of field, midnight blue and warm gold palette, clean empty darker space across the bottom for a bold title, photorealistic, sophisticated, emotional\n\n**Negativo:** text, letters, typography, words, lyrics, watermark, logo, microphone in front of face, open mouth, extra limbs, deformed hands, cartoon, illustration\n\n## Clipe — `agnes:agnes-video-v2.0`\n\n- **Template:** performance  ·  **Sincronia:** 48 shots em 204s ≈ 14,1 cortes/min na média, com distribuição desigual de propósito: refrões picados a ~19-23 cortes/min (planos de 2,5-3,5s, corte seco no beat), ancorados nos 22,3 cortes/min medidos em 2-1m-views-77k-reactions-ravenstrikex-mummy-wake — a mais lenta das três referências medidas e a única compatível com um show ao vivo de arena a 127 BPM (as outras duas, 29,3 e 35,5 cortes/min, são EDM de festival). Versos respiram com planos de 7-8s, intro segura 6s num único dolly-in e a ponte quase silenciosa segura os dois planos mais longos (10s e 9s) antes da explosão. Da montagem medida uso só o que apareceu: corte seco no beat, slow-motion nos planos de multidão e confete (mummy-wake e olympus usam slowmo/speedramp), e a entrada do refrão final em whiteout flash a partir do blackout da ponte, transição medida em 274k-views-12k-reactions-ravenstrikex-olympus-ra-3. Nada de crossfade ou recurso não medido.\n- **Params:** `{\"resolucao\": \"1312x736\"}`\n- **Shots:** 48  ·  **Duração total:** 204.0s\n\n| # | seção | dur | câmera | descrição |\n|---|---|---|---|---|\n| 1 | intro | 6s | plano geral, dolly-in lento | Arena às escuras, um único spot quente sobre o piano de cauda no palco vazio, névoa parada. |\n| 2 | verso 1 | 8s | médio, dolly-in lento | A cantora sentada num banco na beira do spot, cabeça baixa, mãos unidas no colo, vulnerável. |\n| 3 | verso 1 | 7s | plano geral, steadicam | Inserto narrativo: corredor de apartamento à meia-luz, porta de casa entreaberta com luz quente vazando — a porta que ela abriu de novo. |\n| 4 | verso 1 | 7s | close, estático | Inserto: um celular virado para baixo numa mesa de madeira, close tão fechado que só o aparelho e duas mãos apoiadas aparecem. |\n| 5 | verso 1 | 6s | médio, steadicam | Perfil da cantora contra a névoa azul, olhos fechados, queixo baixo, spot atrás dela. |\n| 6 | pré-refrão 1 | 5s | close, dolly-in lento | Inserto: paletó masculino jogado numa cadeira sob luz de abajur, névoa fina subindo como perfume no ar. |\n| 7 | pré-refrão 1 | 4s | médio, travelling | Ela se levanta do banco; atrás, silhuetas da banda acendem uma a uma em contraluz. |\n| 8 | pré-refrão 1 | 4s | plano geral, pan | As luzes da arena varrem e acendem; mar de luzes de celular começa a ondular na plateia. |\n| 9 | refrão 1 | 4s | plano geral, drone | Aéreo sobre a arena explodindo em ouro no primeiro refrão. |\n| 10 | refrão 1 | 3s | médio, gimbal orbital | Órbita na cantora de braços abertos, cabeça jogada para trás, contraluz dourada. |\n| 11 | refrão 1 | 3s | plano geral, estático | Multidão pulando em bloco sob luz dourada, braços para cima. |\n| 12 | refrão 1 | 3s | close, estático | Close tão fechado que só o punho fechado no pé do microfone aparece, luz dourada por trás. |\n| 13 | refrão 1 | 3s | médio, travelling | Travelling ao longo da grade: mãos da primeira fila esticadas para o palco. |\n| 14 | refrão 1 | 3s | médio, contra-plongée estático | Silhueta do sanfoneiro em contraluz, fole esticado, feixes dourados atravessando. |\n| 15 | refrão 1 | 3s | médio, dolly-in | A cantora de olhos apertados, cabeça inclinada para trás, garganta tensionada, spot duro por trás. |\n| 16 | refrão 1 | 3s | plano geral, pan rápido | Palco inteiro: baterista de braços erguidos cravando os pratos, flash de luz no impacto. |\n| 17 | refrão 1 | 4s | plano geral, orbital | Órbita larga: ela no centro do palco diante do mar de luzinhas, fim do primeiro refrão. |\n| 18 | verso 2 | 8s | médio, steadicam | Ela caminha devagar pela passarela, banho de luz azul, arena contida atrás. |\n| 19 | verso 2 | 8s | plano geral, estático | Inserto narrativo: chuva escorrendo numa janela à noite, bokeh da cidade ao fundo. |\n| 20 | verso 2 | 7s | close, estático | Close de perfil tão fechado que só um olho fechado e a maçã do rosto aparecem, trilho de lágrima na luz fria. |\n| 21 | verso 2 | 7s | médio, contra-plongée travelling | Ela no fim da passarela, plano médio de baixo, violonista desfocado ao fundo, luz azul e âmbar. |\n| 22 | pré-refrão 2 | 5s | close, dolly-out lento | Inserto: mala de viagem pronta junto à porta de casa, metade na luz quente do abajur, metade no azul da janela. |\n| 23 | pré-refrão 2 | 5s | médio, dolly-in | Ela para no centro do palco, ombros subindo na respiração funda, luzes escalando atrás. |\n| 24 | pré-refrão 2 | 5s | plano geral, travelling | Travelling pela frente do palco: banda inteira acesa, canhões inclinando para a plateia. |\n| 25 | refrão 2 | 3.5s | plano geral, drone | Drone recuando por cima do estádio no segundo refrão, feixes dourados abrindo em leque. |\n| 26 | refrão 2 | 3s | médio, gimbal | Ela varre o braço estendido sobre a plateia, cabelo voando, ouro por trás. |\n| 27 | refrão 2 | 3s | plano geral, estático | Plateia de braços balançando em uníssono da esquerda para a direita, luzes de celular. |\n| 28 | refrão 2 | 3s | close, estático | Close tão fechado que só o fole da sanfona esticado aparece, luz do palco vazando pelas dobras. |\n| 29 | refrão 2 | 3s | médio, orbital | Órbita rápida nela, vestido girando, contraluz dourada estourada. |\n| 30 | refrão 2 | 3s | plano geral, estático lateral | Da coxia: silhuetas da banda inteira, batida grande, flash branco no impacto do bumbo. |\n| 31 | refrão 2 | 3s | médio, travelling | Primeira fila em slow motion: mãos, luzes de celular, cabelos voando. |\n| 32 | refrão 2 | 2.5s | close, estático | Close tão fechado que só o salto da bota cravando no palco no beat aparece. |\n| 33 | refrão 2 | 3s | médio, dolly-in | Punho no peito, olhos apertados, cabeça para trás — a frase-título cravada no corpo. |\n| 34 | refrão 2 | 3s | plano geral, drone top-down | Zenital do palco: estrela de feixes de luz com ela no centro, fim do refrão 2. |\n| 35 | ponte | 10s | médio, dolly-in muito lento | Arena apagada de golpe; só ela sentada na beira do palco junto ao piano, spot quente único, poeira na luz — voz e piano quase sozinhos. |\n| 36 | ponte | 9s | close, estático | Inserto narrativo: a porta de casa fechando devagar por dentro, a faixa de luz quente estreitando até apagar — 'dessa vez a porta fecha por dentro'. |\n| 37 | refrão final | 3s | plano geral, estático | Do blackout, whiteout flash: a arena inteira explode em ouro no refrão final. |\n| 38 | refrão final | 2.5s | médio, gimbal | Ela de braços abertos, cabeça jogada para trás, engolida pela contraluz dourada. |\n| 39 | refrão final | 2.5s | plano geral, estático | Multidão saltando em slow motion, milhares de luzes, maré humana. |\n| 40 | refrão final | 2.5s | close, estático | Close tão fechado que só as baquetas estourando no prato aparecem, spray de luz. |\n| 41 | refrão final | 2.5s | médio, travelling | Ela corre pela passarela, vestido esvoaçando, feixes cruzando. |\n| 42 | refrão final | 2.5s | plano geral, drone orbital | Drone orbitando a tigela do estádio, feixes varrendo o céu. |\n| 43 | refrão final | 2.5s | close, dolly-in | Inserto de desfecho: um anel fino deixado sobre a tampa do piano, bokeh dourado da festa ao fundo. |\n| 44 | refrão final | 2.5s | médio, estático | Ela de frente para a plateia, punho erguido, primeiros confetes dourados caindo em slow motion. |\n| 45 | refrão final | 3s | plano geral, estático | Nevasca de confete dourado sobre a multidão, feixes atravessando. |\n| 46 | refrão final | 2.5s | médio, orbital lento | Órbita lenta nela sob o confete, olhos fechados, lágrima brilhando, meio sorriso de alívio. |\n| 47 | refrão final | 3s | plano geral, drone recuando | Drone recua revelando o estádio inteiro brilhando sob o confete — clímax visual. |\n| 48 | final | 5s | médio, dolly-out lento | As luzes morrem para um único spot; ela sozinha, queixo erguido, respirando; o spot apaga e fica só a névoa. |\n\n**Prompts (EN):**\n\n1. slow cinematic dolly-in through a dark empty stadium toward a grand piano alone on a wide stage under a single warm spotlight, haze hanging in the beam, thousands of faint phone lights in the black stands, quiet and expectant, photorealistic, 16:9\n2. slow dolly-in on an elegant Brazilian woman in her late twenties with long dark wavy hair in a shimmering midnight-blue stage dress, seated on a stool at the edge of a warm spotlight on a dark stage, head bowed, hands clasped in her lap, intimate and vulnerable, cool blue haze around the pool of light, photorealistic, 16:9\n3. slow steadicam drift down a dim apartment hallway at night toward a front door standing ajar, warm lamplight spilling through the gap onto the wooden floor, coats on a rack, quiet domestic stillness, cinematic low light, photorealistic, 16:9\n4. static close-up framed so tightly that only a phone lying face-down on a wooden table and two resting hands beside it are visible, warm lamplight, a cold blue glow pulsing faintly from under the phone, shallow depth of field, tense stillness, photorealistic, 16:9\n5. medium profile shot of the woman in the midnight-blue dress standing on the dark stage, eyes closed, chin low, backlit by a soft spotlight through blue haze, gold rim light on her hair, restrained emotion, photorealistic, 16:9\n6. slow dolly-in on a man's suit jacket draped over a chair in warm lamplight in a dark room, thin wisps of haze curling above the fabric like lingering perfume, moody domestic night scene, shallow depth of field, photorealistic, 16:9\n7. tracking shot of the woman in the midnight-blue dress rising from the stool on the dark stage, band member silhouettes lighting up one by one behind her in warm backlight, drum kit and accordion silhouettes emerging, energy building, photorealistic, 16:9\n8. wide panning shot of stadium lights sweeping on across a packed arena at night, an ocean of phone lights rippling through the dark crowd, warm gold beams cutting blue haze, anticipation swelling, photorealistic, 16:9\n9. aerial drone shot over a packed stadium bursting into warm gold light, beams fanning from the stage across a sea of raised arms and phone lights, night sky above, massive live show energy, photorealistic, 16:9\n10. orbiting gimbal shot around the woman in the shimmering midnight-blue dress at center stage, arms spread wide, head tilted back, eyes shut, drenched in golden backlight and haze, hair catching the light, cathartic energy, photorealistic, 16:9\n11. static wide shot of a stadium crowd jumping in unison under warm gold wash, thousands of raised arms and phone lights, slow motion, haze and lens flare, euphoric live energy, photorealistic, 16:9\n12. static close-up framed so tightly that only a clenched fist gripping a microphone stand pole is visible, knuckles tight, warm golden stage light flaring behind, haze, determination, shallow depth of field, photorealistic, 16:9\n13. fast lateral tracking shot along the front-row barrier, dozens of outstretched hands reaching toward the bright stage, gold light and haze washing over the crowd, phone lights sparkling, live concert energy, photorealistic, 16:9\n14. low-angle medium shot of an accordion player in full silhouette against blazing golden stage lights, bellows stretched wide, light beams cutting through haze around the instrument, dynamic live show, photorealistic, 16:9\n15. dolly-in on the woman in the midnight-blue dress, head tilted back, eyes squeezed shut, neck taut, one hand pressed to her chest, hard white spotlight from behind carving her outline in the haze, raw emotion, photorealistic, 16:9\n16. fast panning wide shot of the full stage, drummer with both arms raised smashing cymbals, burst of white light on the hit, band silhouettes, gold beams sweeping over the crowd, explosive live energy, photorealistic, 16:9\n17. wide orbiting shot of the woman in the midnight-blue dress standing at center stage before an ocean of phone lights stretching into the dark stadium, gold and blue beams crossing above, slow motion haze, grand and emotional, photorealistic, 16:9\n18. steadicam medium shot following the woman in the midnight-blue dress walking slowly along a catwalk into the crowd, cool blue wash, phone lights drifting like stars around her, subdued and reflective pace, photorealistic, 16:9\n19. static shot of rain streaking down a dark window pane at night, blurred city lights as warm and cold bokeh beyond the glass, drops merging and sliding, melancholic quiet interior mood, photorealistic, 16:9\n20. static close-up in profile framed so tightly that only one closed eye and the cheekbone are visible, a single tear track catching cool blue light, soft golden rim from behind, framed from the eyes up, quiet grief with dignity, shallow depth of field, photorealistic, 16:9\n21. low-angle tracking medium shot of the woman in the midnight-blue dress standing at the end of the catwalk, chin firm, gaze far over the crowd, an acoustic guitar player blurred on the stage behind, blue and amber cross light, composed strength, photorealistic, 16:9\n22. slow dolly-out from a packed leather suitcase standing by an apartment front door at night, half lit by warm lamplight and half by cold blue window light, keys resting on top, decisive stillness, photorealistic, 16:9\n23. dolly-in on the woman in the midnight-blue dress standing still at center stage, shoulders rising with a deep breath, fists loose at her sides, walls of light climbing brighter behind her through haze, storm about to break, photorealistic, 16:9\n24. sweeping tracking shot across the front of the stage, full band ignited in warm light, spotlight cannons tilting out over the roaring crowd, beams raking across thousands of phone lights, surging energy, photorealistic, 16:9\n25. aerial drone pull-back over the packed stadium at full blaze, gold beams fanning from the stage over a jumping crowd, phone lights like a galaxy, night sky above, huge celebratory scale, photorealistic, 16:9\n26. gimbal medium shot of the woman in the midnight-blue dress sweeping an outstretched arm over the crowd below the catwalk, hair flying, golden backlight flaring, commanding and generous energy, photorealistic, 16:9\n27. static wide shot of the stadium crowd swaying thousands of arms in unison from side to side, phone lights tracing arcs through the dark, warm gold wash from the stage, communal wave of motion, photorealistic, 16:9\n28. static close-up framed so tightly that only the stretched bellows of an accordion are visible, golden stage light leaking through the pleats, fingers blurred at the frame edge, haze, rhythmic live texture, photorealistic, 16:9\n29. fast orbiting shot around the woman in the midnight-blue dress spinning with the motion, dress fabric flaring, blown-out golden backlight and haze, joyful cathartic release, photorealistic, 16:9\n30. static wide shot from the stage wing, full band in silhouette against the bright arena, a white strobe flash bursting on the big drum hit, haze and cables in the foreground, raw live power, photorealistic, 16:9\n31. slow-motion tracking shot along the front row, hands reaching and waving, phone lights streaking, hair and confetti-free air full of haze and gold flare, pure fan euphoria, photorealistic, 16:9\n32. static close-up framed so tightly that only a boot heel stamping down on the glossy stage floor is visible, reflection of golden lights on the black surface, dust kicking in the beam, percussive impact, photorealistic, 16:9\n33. dolly-in medium shot of the woman in the midnight-blue dress with a fist pressed hard against her chest, head tilted back, eyes squeezed shut, jaw set, golden spotlights blazing behind her through haze, fierce conviction, photorealistic, 16:9\n34. top-down drone shot directly above the stage, light beams radiating outward like a star with the tiny figure at the center, catwalk cutting into the glowing crowd, geometric grandeur, photorealistic, 16:9\n35. very slow dolly-in on the woman in the midnight-blue dress seated at the edge of the darkened stage beside the grand piano, single warm spotlight, head bowed, hands resting open on her knees, dust motes floating in the beam, the vast arena black and silent around her, fragile intimacy, photorealistic, 16:9\n36. static shot inside a dark apartment of the front door slowly closing from within, the strip of warm hallway light narrowing on the wooden floor until it disappears, a hand resting on the lock at the frame edge, final and calm, photorealistic, 16:9\n37. wide shot as the entire stadium erupts from darkness into full golden blaze, every beam and screen igniting at once over a jumping crowd, shockwave of light through haze, maximum cathartic release, photorealistic, 16:9\n38. gimbal medium shot of the woman in the midnight-blue dress with arms flung wide and head thrown back, swallowed by golden backlight and haze, dress shimmering, total surrender to the moment, photorealistic, 16:9\n39. slow-motion wide shot of the stadium crowd leaping together, thousands of phone lights and raised arms, gold wash and haze rolling over the human tide, peak communal euphoria, photorealistic, 16:9\n40. static close-up framed so tightly that only drumsticks smashing into a crash cymbal are visible, spray of light and sweat droplets frozen in golden backlight, explosive percussion moment, photorealistic, 16:9\n41. tracking medium shot of the woman in the midnight-blue dress running along the catwalk over the crowd, dress streaming behind her, crossing beams and phone lights blurring past, unleashed joy and freedom, photorealistic, 16:9\n42. orbiting drone shot around the glowing stadium bowl at night, searchlight beams sweeping the sky, the stage a blazing gold heart at the center of a galaxy of lights, epic scale, photorealistic, 16:9\n43. slow dolly-in close-up framed so tightly that only a thin gold ring resting on the glossy black lid of the grand piano is visible, warm golden concert bokeh sparkling out of focus beyond, quiet symbol of release amid the celebration, photorealistic, 16:9\n44. slow-motion medium shot of the woman in the midnight-blue dress facing the vast crowd with one fist raised high, the first golden confetti drifting down around her through the beams, triumphant dignity, photorealistic, 16:9\n45. wide shot of a blizzard of golden confetti falling over the entire stadium crowd, beams of warm light cutting through the glittering storm, slow motion, phone lights twinkling beneath, overwhelming celebration, photorealistic, 16:9\n46. slow orbiting medium shot of the woman in the midnight-blue dress standing beneath falling golden confetti, eyes closed, a tear glinting on her cheek, a faint relieved smile, warm light halo through the glitter, bittersweet victory, photorealistic, 16:9\n47. drone pull-back revealing the whole glowing stadium under falling golden confetti, beams sweeping, a galaxy of phone lights around the blazing stage, night skyline beyond, grand final image, photorealistic, 16:9\n48. slow dolly-out as all stadium lights fade to a single warm spotlight on the woman in the midnight-blue dress standing alone, chin held high, shoulders settling with a deep breath, confetti settling around her, then the spotlight dims leaving only drifting haze, serene closure, photorealistic, 16:9\n\n## Publicação (YouTube)\n\n- **Título:** Segunda Chance\n- **Tags:** emotivo, maduro, digno, crescente, piano acustico emocional, violao de aco, baixo eletrico melodico\n\n**Descrição:**\n\nUma mulher deu a segunda chance — perdoou, abriu a porta de casa, quis acreditar. Quando o mesmo perfume voltou na mesma roupa, ela entendeu o que a lembrança já sabia: quem esquece a queda torna a cair. Esta é a história de uma despedida sem ódio, cantada por quem ainda ama e é exatamente por isso que vai embora.\n\nO som é sofrência de estádio: começa só piano e uma voz feminina quente e levemente rouca, quase conversando, e cresce seção a seção — violão de aço, sanfona, bateria ao vivo cada vez maior — até um refrão aberto feito para milhares de vozes cantarem juntas. Na ponte, tudo se recolhe para voz e piano em quase silêncio, antes da explosão final com coro de público, aplausos e catarse de arena.\n\nNo clipe, o palco conta a mesma história: a solidão de um spot único vira um mar dourado de luzes de celular, e entre os planos do show aparecem os rastros da decisão — a porta entreaberta, o celular virado para baixo, a mala pronta, a porta que dessa vez fecha por dentro e um anel deixado sobre o piano. No fim, confete dourado, uma lágrima e um meio sorriso: não é vingança, é alívio.\n\n## Disponibilidade dos provedores\n\n- **agnes:** ok\n- **fal:** ok\n- **inemaimg:** ok\n- **kie:** ok\n- **kling:** kling: indisponível — CLI oficial não instalado (`npm i -g @klingai/cli-global`)",
+   "prompts": {
+    "estilo": "Emotional contemporary Brazilian female country-pop / stadium live heartbreak anthem, 127 BPM, E major. Opens immediately with intimate acoustic piano and a vulnerable slightly raspy female vocal delivering a memorable emotional hook line in the first five seconds. Steel-string acoustic guitar, melodic electric bass, expressive accordion fills, atmospheric clean electric guitar, very subtle cinematic synth pads, live drums that grow bigger every section. Conversational intimate verses, rising pre-choruses, huge open chest-voice sing-along choruses with female harmonies and controlled emotional vocal cracks. Bridge strips down to voice and piano in near silence, then explodes into a massive final stadium chorus with thousands of people chanting the central hook, applause, crowd roar and cathartic live concert energy. Production starts close and intimate and progressively opens the stereo field: bright centered lead vocal, crystalline piano, warm low end, stadium-scale drums in the final chorus. Modern polished 2026 live production, sophisticated, grand, emotional. No EDM drop, no trap beat, no heavy autotune, no revenge tone. Lyrics in pt-BR",
+    "imagem": "square 1:1 cinematic photograph, centered dramatic profile portrait of an elegant Brazilian woman in her late twenties with long dark wavy hair, wearing a shimmering midnight-blue stage dress, standing in a dark backstage corridor, her face in calm dignified profile gazing toward a warm golden blaze of stadium light pouring in from off-frame right, cool blue haze behind her, rim of gold light tracing her jaw and hair, shallow depth of field, midnight blue and warm gold palette, clean empty darker space across the bottom for a bold title, photorealistic, sophisticated, emotional",
+    "negativo": "text, letters, typography, words, lyrics, watermark, logo, microphone in front of face, open mouth, extra limbs, deformed hands, cartoon, illustration",
+    "conceito": "Olhar escolhido: PERFIL, olhos para fora do quadro — a capa anterior do acervo (MVD#159) era olhar direto na lente e a anterior a ela (MVD#157) era de costas; esta usa a terceira pose. Ela está no corredor escuro que leva ao palco, vista de perfil no centro do quadro, queixo firme, olhando para o clarão dourado da arena fora do quadro à direita: a decisão já foi tomada e ela caminha para a própria vida, não para ele. Elegância madura, lágrima seca, dignidade sem vitimismo. Azul-noite frio no corredor, ouro quente vindo do palco, faixa inferior limpa para o título composto por código.",
+    "tagline": "quem esquece a queda torna a cair",
+    "shots": [
+     {
+      "n": 1,
+      "secao": "intro",
+      "camera": "plano geral, dolly-in lento",
+      "prompt": "slow cinematic dolly-in through a dark empty stadium toward a grand piano alone on a wide stage under a single warm spotlight, haze hanging in the beam, thousands of faint phone lights in the black stands, quiet and expectant, photorealistic, 16:9",
+      "alt": "slow dolly-in across a dark empty concert stage toward a grand piano under one warm spotlight, haze drifting through the light beam, distant scattered points of light in the darkness, photorealistic, 16:9"
+     },
+     {
+      "n": 2,
+      "secao": "verso 1",
+      "camera": "médio, dolly-in lento",
+      "prompt": "slow dolly-in on an elegant Brazilian woman in her late twenties with long dark wavy hair in a shimmering midnight-blue stage dress, seated on a stool at the edge of a warm spotlight on a dark stage, head bowed, hands clasped in her lap, intimate and vulnerable, cool blue haze around the pool of light, photorealistic, 16:9",
+      "alt": "slow dolly-in on the silhouette of a seated figure on a stool inside a warm pool of stage light surrounded by darkness, head bowed, cool blue haze drifting, intimate and quiet, photorealistic, 16:9"
+     },
+     {
+      "n": 3,
+      "secao": "verso 1",
+      "camera": "plano geral, steadicam",
+      "prompt": "slow steadicam drift down a dim apartment hallway at night toward a front door standing ajar, warm lamplight spilling through the gap onto the wooden floor, coats on a rack, quiet domestic stillness, cinematic low light, photorealistic, 16:9",
+      "alt": "slow drift down a dim empty hallway toward a door standing ajar, warm light spilling through the gap across a wooden floor, quiet and still, cinematic low light, photorealistic, 16:9"
+     },
+     {
+      "n": 4,
+      "secao": "verso 1",
+      "camera": "close, estático",
+      "prompt": "static close-up framed so tightly that only a phone lying face-down on a wooden table and two resting hands beside it are visible, warm lamplight, a cold blue glow pulsing faintly from under the phone, shallow depth of field, tense stillness, photorealistic, 16:9",
+      "alt": "static close-up framed so tightly that only a phone lying face-down on a wooden table is visible, warm lamplight, a faint cold blue glow pulsing from beneath it, shallow depth of field, photorealistic, 16:9"
+     },
+     {
+      "n": 5,
+      "secao": "verso 1",
+      "camera": "médio, steadicam",
+      "prompt": "medium profile shot of the woman in the midnight-blue dress standing on the dark stage, eyes closed, chin low, backlit by a soft spotlight through blue haze, gold rim light on her hair, restrained emotion, photorealistic, 16:9",
+      "alt": "medium shot of a backlit silhouette standing in blue stage haze, head lowered, a soft rim of gold light tracing the outline against darkness, restrained and quiet, photorealistic, 16:9"
+     },
+     {
+      "n": 6,
+      "secao": "pré-refrão 1",
+      "camera": "close, dolly-in lento",
+      "prompt": "slow dolly-in on a man's suit jacket draped over a chair in warm lamplight in a dark room, thin wisps of haze curling above the fabric like lingering perfume, moody domestic night scene, shallow depth of field, photorealistic, 16:9",
+      "alt": "slow dolly-in on an empty chair with a dark jacket draped over it in warm lamplight, thin haze drifting above it in a dark room, moody and still, photorealistic, 16:9"
+     },
+     {
+      "n": 7,
+      "secao": "pré-refrão 1",
+      "camera": "médio, travelling",
+      "prompt": "tracking shot of the woman in the midnight-blue dress rising from the stool on the dark stage, band member silhouettes lighting up one by one behind her in warm backlight, drum kit and accordion silhouettes emerging, energy building, photorealistic, 16:9",
+      "alt": "tracking shot across a dark stage as instrument silhouettes light up one by one in warm backlight, a standing figure in silhouette at the front, haze and rising light, photorealistic, 16:9"
+     },
+     {
+      "n": 8,
+      "secao": "pré-refrão 1",
+      "camera": "plano geral, pan",
+      "prompt": "wide panning shot of stadium lights sweeping on across a packed arena at night, an ocean of phone lights rippling through the dark crowd, warm gold beams cutting blue haze, anticipation swelling, photorealistic, 16:9",
+      "alt": "wide panning shot of gold light beams sweeping across a dark arena filled with thousands of tiny swaying lights, blue haze, rising anticipation, photorealistic, 16:9"
+     },
+     {
+      "n": 9,
+      "secao": "refrão 1",
+      "camera": "plano geral, drone",
+      "prompt": "aerial drone shot over a packed stadium bursting into warm gold light, beams fanning from the stage across a sea of raised arms and phone lights, night sky above, massive live show energy, photorealistic, 16:9",
+      "alt": "aerial drone shot over a bowl of golden light beams fanning outward across a dark arena speckled with thousands of small lights, night sky above, photorealistic, 16:9"
+     },
+     {
+      "n": 10,
+      "secao": "refrão 1",
+      "camera": "médio, gimbal orbital",
+      "prompt": "orbiting gimbal shot around the woman in the shimmering midnight-blue dress at center stage, arms spread wide, head tilted back, eyes shut, drenched in golden backlight and haze, hair catching the light, cathartic energy, photorealistic, 16:9",
+      "alt": "orbiting shot around a backlit silhouette with arms spread wide against a wall of golden stage light and haze, dress fabric catching rim light, triumphant energy, photorealistic, 16:9"
+     },
+     {
+      "n": 11,
+      "secao": "refrão 1",
+      "camera": "plano geral, estático",
+      "prompt": "static wide shot of a stadium crowd jumping in unison under warm gold wash, thousands of raised arms and phone lights, slow motion, haze and lens flare, euphoric live energy, photorealistic, 16:9",
+      "alt": "static wide shot of thousands of raised arms in silhouette against warm gold stage wash, phone lights sparkling, slow motion, haze, euphoric energy, photorealistic, 16:9"
+     },
+     {
+      "n": 12,
+      "secao": "refrão 1",
+      "camera": "close, estático",
+      "prompt": "static close-up framed so tightly that only a clenched fist gripping a microphone stand pole is visible, knuckles tight, warm golden stage light flaring behind, haze, determination, shallow depth of field, photorealistic, 16:9",
+      "alt": "static close-up framed so tightly that only a microphone stand pole is visible against flaring golden stage light and haze, shallow depth of field, photorealistic, 16:9"
+     },
+     {
+      "n": 13,
+      "secao": "refrão 1",
+      "camera": "médio, travelling",
+      "prompt": "fast lateral tracking shot along the front-row barrier, dozens of outstretched hands reaching toward the bright stage, gold light and haze washing over the crowd, phone lights sparkling, live concert energy, photorealistic, 16:9",
+      "alt": "fast lateral tracking shot along a barrier of outstretched hands in silhouette against bright golden stage light, sparkling small lights beyond, photorealistic, 16:9"
+     },
+     {
+      "n": 14,
+      "secao": "refrão 1",
+      "camera": "médio, contra-plongée estático",
+      "prompt": "low-angle medium shot of an accordion player in full silhouette against blazing golden stage lights, bellows stretched wide, light beams cutting through haze around the instrument, dynamic live show, photorealistic, 16:9",
+      "alt": "low-angle medium shot of an accordion held open in silhouette against blazing golden stage light, beams cutting through haze, dynamic energy, photorealistic, 16:9"
+     },
+     {
+      "n": 15,
+      "secao": "refrão 1",
+      "camera": "médio, dolly-in",
+      "prompt": "dolly-in on the woman in the midnight-blue dress, head tilted back, eyes squeezed shut, neck taut, one hand pressed to her chest, hard white spotlight from behind carving her outline in the haze, raw emotion, photorealistic, 16:9",
+      "alt": "dolly-in on a backlit silhouette with head tilted back and a hand pressed to the chest, hard white spotlight carving the outline in haze, raw emotion, photorealistic, 16:9"
+     },
+     {
+      "n": 16,
+      "secao": "refrão 1",
+      "camera": "plano geral, pan rápido",
+      "prompt": "fast panning wide shot of the full stage, drummer with both arms raised smashing cymbals, burst of white light on the hit, band silhouettes, gold beams sweeping over the crowd, explosive live energy, photorealistic, 16:9",
+      "alt": "fast panning wide shot of a stage where a burst of white light erupts behind a drum kit in silhouette, gold beams sweeping across haze, explosive energy, photorealistic, 16:9"
+     },
+     {
+      "n": 17,
+      "secao": "refrão 1",
+      "camera": "plano geral, orbital",
+      "prompt": "wide orbiting shot of the woman in the midnight-blue dress standing at center stage before an ocean of phone lights stretching into the dark stadium, gold and blue beams crossing above, slow motion haze, grand and emotional, photorealistic, 16:9",
+      "alt": "wide orbiting shot of a lone figure in silhouette at center stage before an ocean of tiny lights in a dark stadium, gold and blue beams crossing overhead, slow motion haze, photorealistic, 16:9"
+     },
+     {
+      "n": 18,
+      "secao": "verso 2",
+      "camera": "médio, steadicam",
+      "prompt": "steadicam medium shot following the woman in the midnight-blue dress walking slowly along a catwalk into the crowd, cool blue wash, phone lights drifting like stars around her, subdued and reflective pace, photorealistic, 16:9",
+      "alt": "steadicam shot moving slowly along an elevated catwalk bathed in cool blue light, tiny drifting lights on both sides like stars, a walking figure in distant silhouette, reflective mood, photorealistic, 16:9"
+     },
+     {
+      "n": 19,
+      "secao": "verso 2",
+      "camera": "plano geral, estático",
+      "prompt": "static shot of rain streaking down a dark window pane at night, blurred city lights as warm and cold bokeh beyond the glass, drops merging and sliding, melancholic quiet interior mood, photorealistic, 16:9",
+      "alt": "static shot of rain streaking down dark glass at night, soft blurred city bokeh beyond, drops sliding and merging, melancholic and quiet, photorealistic, 16:9"
+     },
+     {
+      "n": 20,
+      "secao": "verso 2",
+      "camera": "close, estático",
+      "prompt": "static close-up in profile framed so tightly that only one closed eye and the cheekbone are visible, a single tear track catching cool blue light, soft golden rim from behind, framed from the eyes up, quiet grief with dignity, shallow depth of field, photorealistic, 16:9",
+      "alt": "static close-up framed so tightly that only a single water drop sliding down dark glass is visible, catching cool blue light with a soft golden glow behind, quiet and dignified, shallow depth of field, photorealistic, 16:9"
+     },
+     {
+      "n": 21,
+      "secao": "verso 2",
+      "camera": "médio, contra-plongée travelling",
+      "prompt": "low-angle tracking medium shot of the woman in the midnight-blue dress standing at the end of the catwalk, chin firm, gaze far over the crowd, an acoustic guitar player blurred on the stage behind, blue and amber cross light, composed strength, photorealistic, 16:9",
+      "alt": "low-angle tracking shot of a standing figure in silhouette at the end of a catwalk over a sea of small lights, blue and amber cross light in haze, composed and still, photorealistic, 16:9"
+     },
+     {
+      "n": 22,
+      "secao": "pré-refrão 2",
+      "camera": "close, dolly-out lento",
+      "prompt": "slow dolly-out from a packed leather suitcase standing by an apartment front door at night, half lit by warm lamplight and half by cold blue window light, keys resting on top, decisive stillness, photorealistic, 16:9",
+      "alt": "slow dolly-out from a leather suitcase standing alone by a closed door, split between warm lamplight and cold blue light, quiet decisive mood, photorealistic, 16:9"
+     },
+     {
+      "n": 23,
+      "secao": "pré-refrão 2",
+      "camera": "médio, dolly-in",
+      "prompt": "dolly-in on the woman in the midnight-blue dress standing still at center stage, shoulders rising with a deep breath, fists loose at her sides, walls of light climbing brighter behind her through haze, storm about to break, photorealistic, 16:9",
+      "alt": "dolly-in on a still backlit silhouette at center stage as walls of golden light climb brighter behind it through haze, tension building, photorealistic, 16:9"
+     },
+     {
+      "n": 24,
+      "secao": "pré-refrão 2",
+      "camera": "plano geral, travelling",
+      "prompt": "sweeping tracking shot across the front of the stage, full band ignited in warm light, spotlight cannons tilting out over the roaring crowd, beams raking across thousands of phone lights, surging energy, photorealistic, 16:9",
+      "alt": "sweeping tracking shot across a stage of instrument silhouettes as spotlight cannons tilt outward over a dark arena of sparkling lights, surging energy, photorealistic, 16:9"
+     },
+     {
+      "n": 25,
+      "secao": "refrão 2",
+      "camera": "plano geral, drone",
+      "prompt": "aerial drone pull-back over the packed stadium at full blaze, gold beams fanning from the stage over a jumping crowd, phone lights like a galaxy, night sky above, huge celebratory scale, photorealistic, 16:9",
+      "alt": "aerial drone pull-back over an arena bowl of fanning golden beams and a galaxy of tiny lights below, night sky above, huge scale, photorealistic, 16:9"
+     },
+     {
+      "n": 26,
+      "secao": "refrão 2",
+      "camera": "médio, gimbal",
+      "prompt": "gimbal medium shot of the woman in the midnight-blue dress sweeping an outstretched arm over the crowd below the catwalk, hair flying, golden backlight flaring, commanding and generous energy, photorealistic, 16:9",
+      "alt": "gimbal medium shot of a backlit silhouette sweeping an outstretched arm over a sea of small lights, fabric and hair flying against golden flare, commanding energy, photorealistic, 16:9"
+     },
+     {
+      "n": 27,
+      "secao": "refrão 2",
+      "camera": "plano geral, estático",
+      "prompt": "static wide shot of the stadium crowd swaying thousands of arms in unison from side to side, phone lights tracing arcs through the dark, warm gold wash from the stage, communal wave of motion, photorealistic, 16:9",
+      "alt": "static wide shot of thousands of small lights tracing synchronized arcs through a dark arena under a warm gold wash, communal wave of motion, photorealistic, 16:9"
+     },
+     {
+      "n": 28,
+      "secao": "refrão 2",
+      "camera": "close, estático",
+      "prompt": "static close-up framed so tightly that only the stretched bellows of an accordion are visible, golden stage light leaking through the pleats, fingers blurred at the frame edge, haze, rhythmic live texture, photorealistic, 16:9",
+      "alt": "static close-up framed so tightly that only accordion bellows pleats are visible with golden light leaking through them, haze drifting, rhythmic texture, photorealistic, 16:9"
+     },
+     {
+      "n": 29,
+      "secao": "refrão 2",
+      "camera": "médio, orbital",
+      "prompt": "fast orbiting shot around the woman in the midnight-blue dress spinning with the motion, dress fabric flaring, blown-out golden backlight and haze, joyful cathartic release, photorealistic, 16:9",
+      "alt": "fast orbiting shot around a spinning silhouette with dress fabric flaring against blown-out golden backlight and haze, cathartic release, photorealistic, 16:9"
+     },
+     {
+      "n": 30,
+      "secao": "refrão 2",
+      "camera": "plano geral, estático lateral",
+      "prompt": "static wide shot from the stage wing, full band in silhouette against the bright arena, a white strobe flash bursting on the big drum hit, haze and cables in the foreground, raw live power, photorealistic, 16:9",
+      "alt": "static wide shot from a dark stage wing of instrument silhouettes against a bright arena, a white flash bursting through haze, raw live power, photorealistic, 16:9"
+     },
+     {
+      "n": 31,
+      "secao": "refrão 2",
+      "camera": "médio, travelling",
+      "prompt": "slow-motion tracking shot along the front row, hands reaching and waving, phone lights streaking, hair and confetti-free air full of haze and gold flare, pure fan euphoria, photorealistic, 16:9",
+      "alt": "slow-motion tracking shot along a row of reaching hands in silhouette under streaking small lights and gold flare, pure euphoria, photorealistic, 16:9"
+     },
+     {
+      "n": 32,
+      "secao": "refrão 2",
+      "camera": "close, estático",
+      "prompt": "static close-up framed so tightly that only a boot heel stamping down on the glossy stage floor is visible, reflection of golden lights on the black surface, dust kicking in the beam, percussive impact, photorealistic, 16:9",
+      "alt": "static close-up framed so tightly that only golden stage lights reflected on a glossy black stage floor are visible, dust drifting through the beam, percussive energy, photorealistic, 16:9"
+     },
+     {
+      "n": 33,
+      "secao": "refrão 2",
+      "camera": "médio, dolly-in",
+      "prompt": "dolly-in medium shot of the woman in the midnight-blue dress with a fist pressed hard against her chest, head tilted back, eyes squeezed shut, jaw set, golden spotlights blazing behind her through haze, fierce conviction, photorealistic, 16:9",
+      "alt": "dolly-in on a backlit silhouette with a raised fist pressed to the chest and head tilted back against blazing golden light and haze, fierce conviction, photorealistic, 16:9"
+     },
+     {
+      "n": 34,
+      "secao": "refrão 2",
+      "camera": "plano geral, drone top-down",
+      "prompt": "top-down drone shot directly above the stage, light beams radiating outward like a star with the tiny figure at the center, catwalk cutting into the glowing crowd, geometric grandeur, photorealistic, 16:9",
+      "alt": "top-down drone shot of light beams radiating outward like a star from the center of a stage, a catwalk line cutting into a field of glowing dots, geometric grandeur, photorealistic, 16:9"
+     },
+     {
+      "n": 35,
+      "secao": "ponte",
+      "camera": "médio, dolly-in muito lento",
+      "prompt": "very slow dolly-in on the woman in the midnight-blue dress seated at the edge of the darkened stage beside the grand piano, single warm spotlight, head bowed, hands resting open on her knees, dust motes floating in the beam, the vast arena black and silent around her, fragile intimacy, photorealistic, 16:9",
+      "alt": "very slow dolly-in on a lone seated silhouette at the edge of a dark stage beside a grand piano under one warm spotlight, dust motes floating in the beam, vast darkness all around, fragile intimacy, photorealistic, 16:9"
+     },
+     {
+      "n": 36,
+      "secao": "ponte",
+      "camera": "close, estático",
+      "prompt": "static shot inside a dark apartment of the front door slowly closing from within, the strip of warm hallway light narrowing on the wooden floor until it disappears, a hand resting on the lock at the frame edge, final and calm, photorealistic, 16:9",
+      "alt": "static shot of a strip of warm light on a dark wooden floor slowly narrowing as a door closes, until only darkness remains, final and calm, photorealistic, 16:9"
+     },
+     {
+      "n": 37,
+      "secao": "refrão final",
+      "camera": "plano geral, estático",
+      "prompt": "wide shot as the entire stadium erupts from darkness into full golden blaze, every beam and screen igniting at once over a jumping crowd, shockwave of light through haze, maximum cathartic release, photorealistic, 16:9",
+      "alt": "wide shot of a dark arena erupting into full golden light, beams igniting at once over a field of small lights, shockwave of brightness through haze, cathartic release, photorealistic, 16:9"
+     },
+     {
+      "n": 38,
+      "secao": "refrão final",
+      "camera": "médio, gimbal",
+      "prompt": "gimbal medium shot of the woman in the midnight-blue dress with arms flung wide and head thrown back, swallowed by golden backlight and haze, dress shimmering, total surrender to the moment, photorealistic, 16:9",
+      "alt": "gimbal medium shot of a silhouette with arms flung wide and head thrown back, engulfed in golden backlight and haze, total release, photorealistic, 16:9"
+     },
+     {
+      "n": 39,
+      "secao": "refrão final",
+      "camera": "plano geral, estático",
+      "prompt": "slow-motion wide shot of the stadium crowd leaping together, thousands of phone lights and raised arms, gold wash and haze rolling over the human tide, peak communal euphoria, photorealistic, 16:9",
+      "alt": "slow-motion wide shot of thousands of small lights and silhouetted arms leaping together under rolling gold light and haze, peak euphoria, photorealistic, 16:9"
+     },
+     {
+      "n": 40,
+      "secao": "refrão final",
+      "camera": "close, estático",
+      "prompt": "static close-up framed so tightly that only drumsticks smashing into a crash cymbal are visible, spray of light and sweat droplets frozen in golden backlight, explosive percussion moment, photorealistic, 16:9",
+      "alt": "static close-up framed so tightly that only a shimmering cymbal vibrating in golden backlight is visible, droplets of light frozen mid-air, explosive energy, photorealistic, 16:9"
+     },
+     {
+      "n": 41,
+      "secao": "refrão final",
+      "camera": "médio, travelling",
+      "prompt": "tracking medium shot of the woman in the midnight-blue dress running along the catwalk over the crowd, dress streaming behind her, crossing beams and phone lights blurring past, unleashed joy and freedom, photorealistic, 16:9",
+      "alt": "tracking shot of a running silhouette on a catwalk with fabric streaming behind, crossing light beams and blurred small lights rushing past, unleashed freedom, photorealistic, 16:9"
+     },
+     {
+      "n": 42,
+      "secao": "refrão final",
+      "camera": "plano geral, drone orbital",
+      "prompt": "orbiting drone shot around the glowing stadium bowl at night, searchlight beams sweeping the sky, the stage a blazing gold heart at the center of a galaxy of lights, epic scale, photorealistic, 16:9",
+      "alt": "orbiting drone shot around a glowing arena bowl at night, beams sweeping the sky above a gold center of light, epic scale, photorealistic, 16:9"
+     },
+     {
+      "n": 43,
+      "secao": "refrão final",
+      "camera": "close, dolly-in",
+      "prompt": "slow dolly-in close-up framed so tightly that only a thin gold ring resting on the glossy black lid of the grand piano is visible, warm golden concert bokeh sparkling out of focus beyond, quiet symbol of release amid the celebration, photorealistic, 16:9",
+      "alt": "slow dolly-in framed so tightly that only a thin gold ring on a glossy black piano lid is visible, warm golden bokeh sparkling beyond, quiet release, photorealistic, 16:9"
+     },
+     {
+      "n": 44,
+      "secao": "refrão final",
+      "camera": "médio, estático",
+      "prompt": "slow-motion medium shot of the woman in the midnight-blue dress facing the vast crowd with one fist raised high, the first golden confetti drifting down around her through the beams, triumphant dignity, photorealistic, 16:9",
+      "alt": "slow-motion medium shot of a silhouette facing a sea of lights with one fist raised, golden confetti beginning to drift down through the beams, triumphant dignity, photorealistic, 16:9"
+     },
+     {
+      "n": 45,
+      "secao": "refrão final",
+      "camera": "plano geral, estático",
+      "prompt": "wide shot of a blizzard of golden confetti falling over the entire stadium crowd, beams of warm light cutting through the glittering storm, slow motion, phone lights twinkling beneath, overwhelming celebration, photorealistic, 16:9",
+      "alt": "wide shot of golden confetti falling in slow motion through beams of warm light over a dark arena of twinkling lights, overwhelming celebration, photorealistic, 16:9"
+     },
+     {
+      "n": 46,
+      "secao": "refrão final",
+      "camera": "médio, orbital lento",
+      "prompt": "slow orbiting medium shot of the woman in the midnight-blue dress standing beneath falling golden confetti, eyes closed, a tear glinting on her cheek, a faint relieved smile, warm light halo through the glitter, bittersweet victory, photorealistic, 16:9",
+      "alt": "slow orbiting shot of golden confetti swirling around a still backlit silhouette, glitter catching a warm halo of light, bittersweet victory, photorealistic, 16:9"
+     },
+     {
+      "n": 47,
+      "secao": "refrão final",
+      "camera": "plano geral, drone recuando",
+      "prompt": "drone pull-back revealing the whole glowing stadium under falling golden confetti, beams sweeping, a galaxy of phone lights around the blazing stage, night skyline beyond, grand final image, photorealistic, 16:9",
+      "alt": "drone pull-back revealing an entire glowing arena under falling golden confetti, beams sweeping over a galaxy of small lights, night skyline beyond, grand finale, photorealistic, 16:9"
+     },
+     {
+      "n": 48,
+      "secao": "final",
+      "camera": "médio, dolly-out lento",
+      "prompt": "slow dolly-out as all stadium lights fade to a single warm spotlight on the woman in the midnight-blue dress standing alone, chin held high, shoulders settling with a deep breath, confetti settling around her, then the spotlight dims leaving only drifting haze, serene closure, photorealistic, 16:9",
+      "alt": "slow dolly-out as arena lights fade to one warm spotlight on a lone standing silhouette, confetti settling through the beam, the light dimming to drifting haze, serene closure, photorealistic, 16:9"
+     }
+    ]
+   },
+   "nuvem": "subindo",
+   "likes": 0,
+   "docs": []
+  },
+  {
+   "fonte": "musicavideo",
    "slug": "sertanejo-sofrencia-pop-live-stadiumcan",
    "mvd": "MVD#132",
    "titulo": "Segunda Chance",
@@ -459,7 +877,7 @@
      }
     ]
    },
-   "nuvem": "subindo",
+   "nuvem": "publicado",
    "likes": 0,
    "docs": []
   },
@@ -1707,412 +2125,6 @@
       "camera": "close, estático, fade",
       "prompt": "static close shot of a calm pool surface at night, a last shimmer of gold trembling over deep blue water, gentle ripples fading to stillness, slow fade to black",
       "alt": "static close shot of a last golden shimmer trembling over deep blue calm water at night, gentle ripples fading to stillness, slow fade to darkness, no people"
-     }
-    ]
-   },
-   "nuvem": "publicado",
-   "likes": 0,
-   "docs": []
-  },
-  {
-   "fonte": "musicavideo",
-   "slug": "faixa-pronta-mvd-132-1",
-   "mvd": "MVD#158",
-   "titulo": "Segunda Chance",
-   "quando": "2026-09-01T06:03:01-03:00",
-   "atualizado": "2026-09-01T10:13:52-03:00",
-   "origem": "sertanejo-sofrencia-pop-live-stadiumcan",
-   "origem_mvd": "MVD#132",
-   "solicitacao": "--faixa-pronta MVD#132:1",
-   "genero": "sertanejo romântico / agronejo pop / sofrência stadium live",
-   "bpm": 127,
-   "tom": "Mi maior",
-   "estados": {
-    "musica": "pronto",
-    "capa": "pronto",
-    "clipe": "gerando"
-   },
-   "motores": {
-    "musica": "kie:suno-v4.5",
-    "capa": "agnes:agnes-image-2.1-flash",
-    "clipe": "agnes:agnes-video-v2.0"
-   },
-   "custo": 0.0,
-   "tags": [
-    "emotivo",
-    "maduro",
-    "digno",
-    "crescente",
-    "catártico de arena"
-   ],
-   "capa": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/faixa-pronta-mvd-132-1/capa.png",
-   "thumb": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/faixa-pronta-mvd-132-1/capa-thumb.jpg",
-   "capas": [
-    {
-     "url": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/faixa-pronta-mvd-132-1/capa.png",
-     "rotulo": "quadrada 1:1"
-    }
-   ],
-   "clipe": null,
-   "faixa": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/faixa-pronta-mvd-132-1/faixa-1.mp3",
-   "faixas": [
-    {
-     "url": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/faixa-pronta-mvd-132-1/faixa-1.mp3",
-     "nome": "faixa-1.mp3",
-     "n": "1",
-     "aprovada": true,
-     "thumb": "https://huggingface.co/datasets/Inematds/musicavideo-acervo/resolve/main/faixa-pronta-mvd-132-1/capa-thumb.jpg",
-     "likes": 0,
-     "capa": null,
-     "clipe": null,
-     "nuvem": "publicado"
-    }
-   ],
-   "versoes": [],
-   "bytes": 31570118,
-   "doc": "# Segunda Chance\n\n\n\n**slug:** `faixa-pronta-mvd-132-1`  ·  **criado:** 2026-09-01T06:03:01-03:00\n\n**solicitação:** --faixa-pronta MVD#132:1\n\n**estilo de referência:** None  ·  **pesquisa:** não\n\n\n\n## Música — `kie:suno-v4.5`\n\n- **Gênero:** sertanejo romântico / agronejo pop / sofrência stadium live  ·  **BPM:** 127  ·  **Tom:** Mi maior\n- **Mood:** emotivo, maduro, digno, crescente, catártico de arena\n- **Instrumentação:** piano acústico emocional, violão de aço, baixo elétrico melódico, bateria ao vivo grande e profunda, sanfona expressiva, guitarra elétrica ambiente, pads cinematográficos discretos, backing vocals femininos, coro de público de estádio\n- **Voz:** \"feminina brasileira, quente, poderosa, levemente rouca e muito expressiva; versos íntimos quase conversados, refrão aberto em voz de peito, último refrão catártico com quebras emocionais controladas\"\n- **Params:** `{\"duracao_s\": 204, \"instrumental\": false}`\n\n**Prompt de estilo (EN, vai pro Suno):**\n\n> Emotional contemporary Brazilian female country-pop / stadium live heartbreak anthem, 127 BPM, E major. Opens immediately with intimate acoustic piano and a vulnerable slightly raspy female vocal delivering a memorable emotional hook line in the first five seconds. Steel-string acoustic guitar, melodic electric bass, expressive accordion fills, atmospheric clean electric guitar, very subtle cinematic synth pads, live drums that grow bigger every section. Conversational intimate verses, rising pre-choruses, huge open chest-voice sing-along choruses with female harmonies and controlled emotional vocal cracks. Bridge strips down to voice and piano in near silence, then explodes into a massive final stadium chorus with thousands of people chanting the central hook, applause, crowd roar and cathartic live concert energy. Production starts close and intimate and progressively opens the stereo field: bright centered lead vocal, crystalline piano, warm low end, stadium-scale drums in the final chorus. Modern polished 2026 live production, sophisticated, grand, emotional. No EDM drop, no trap beat, no heavy autotune, no revenge tone. Lyrics in pt-BR\n\n**Estrutura:** intro (6s) · verso 1 (28s) · pré-refrão 1 (13s) · refrão 1 (29s) · verso 2 (30s) · pré-refrão 2 (15s) · refrão 2 (30s) · ponte (19s) · refrão final (29s) · final (5s)\n\n**Letra** (origem: `gerada`, pt-BR):\n\n```\n[Intro]\nSegunda chance não tem terceira vez\n\n[Verso 1]\nEu vi a mensagem e fingi que não vi\nVocê jurou de novo, eu quis acreditar\nGuardei o meu orgulho, abri a porta de casa\nAchei que amor bastava pra te segurar\n\n[Pré-refrão]\nMas o mesmo perfume voltou na tua roupa\nA mesma desculpa, o mesmo olhar no chão\nEu já sei de cor o fim dessa história\n\n[Refrão]\nTe dei a volta, te dei a fé\nVocê fez tudo outra vez\nEu ainda te amo, e é por isso que eu sei\nSegunda chance não tem terceira vez\n\n[Verso 2]\nNão vou fingir que não dói te deixar\nDói mais ficar e me ver diminuir\nEu não te odeio, eu só aprendi\nQue quem esquece a queda torna a cair\n\n[Pré-refrão]\nO mesmo perfume, a mesma desculpa\nO mesmo \"eu mudo\" que nunca mudou\nDessa vez a porta fecha por dentro\n\n[Refrão]\nTe dei a volta, te dei a fé\nVocê fez tudo outra vez\nEu ainda te amo, e é por isso que eu sei\nSegunda chance não tem terceira vez\n\n[Ponte]\nNão me peça pra esquecer\nÉ a lembrança que me impede de voltar\nEu perdoo você\nMas não me perdoo se eu ficar\n\n[Refrão final]\nTe dei a volta, te dei a fé\nVocê fez tudo outra vez\nEu ainda te amo, e é por isso que eu sei\nSegunda chance não tem terceira vez\n\n[Final]\nSegunda chance não tem terceira vez\n```\n\n## Capa — `agnes:agnes-image-2.1-flash`\n\n- **Template:** retrato-centralizado  ·  **Paleta:** #0b0d1b, #d4af37, #ffb703, #2b7fff, #f5f0e6\n- **Params:** `{\"tamanho\": \"1024x1024\"}`\n\n**Conceito:** Olhar escolhido: PERFIL, olhos para fora do quadro — a capa anterior do acervo (MVD#159) era olhar direto na lente e a anterior a ela (MVD#157) era de costas; esta usa a terceira pose. Ela está no corredor escuro que leva ao palco, vista de perfil no centro do quadro, queixo firme, olhando para o clarão dourado da arena fora do quadro à direita: a decisão já foi tomada e ela caminha para a própria vida, não para ele. Elegância madura, lágrima seca, dignidade sem vitimismo. Azul-noite frio no corredor, ouro quente vindo do palco, faixa inferior limpa para o título composto por código.\n\n**Prompt (EN):**\n\n> square 1:1 cinematic photograph, centered dramatic profile portrait of an elegant Brazilian woman in her late twenties with long dark wavy hair, wearing a shimmering midnight-blue stage dress, standing in a dark backstage corridor, her face in calm dignified profile gazing toward a warm golden blaze of stadium light pouring in from off-frame right, cool blue haze behind her, rim of gold light tracing her jaw and hair, shallow depth of field, midnight blue and warm gold palette, clean empty darker space across the bottom for a bold title, photorealistic, sophisticated, emotional\n\n**Negativo:** text, letters, typography, words, lyrics, watermark, logo, microphone in front of face, open mouth, extra limbs, deformed hands, cartoon, illustration\n\n## Clipe — `agnes:agnes-video-v2.0`\n\n- **Template:** performance  ·  **Sincronia:** 48 shots em 204s ≈ 14,1 cortes/min na média, com distribuição desigual de propósito: refrões picados a ~19-23 cortes/min (planos de 2,5-3,5s, corte seco no beat), ancorados nos 22,3 cortes/min medidos em 2-1m-views-77k-reactions-ravenstrikex-mummy-wake — a mais lenta das três referências medidas e a única compatível com um show ao vivo de arena a 127 BPM (as outras duas, 29,3 e 35,5 cortes/min, são EDM de festival). Versos respiram com planos de 7-8s, intro segura 6s num único dolly-in e a ponte quase silenciosa segura os dois planos mais longos (10s e 9s) antes da explosão. Da montagem medida uso só o que apareceu: corte seco no beat, slow-motion nos planos de multidão e confete (mummy-wake e olympus usam slowmo/speedramp), e a entrada do refrão final em whiteout flash a partir do blackout da ponte, transição medida em 274k-views-12k-reactions-ravenstrikex-olympus-ra-3. Nada de crossfade ou recurso não medido.\n- **Params:** `{\"resolucao\": \"1312x736\"}`\n- **Shots:** 48  ·  **Duração total:** 204.0s\n\n| # | seção | dur | câmera | descrição |\n|---|---|---|---|---|\n| 1 | intro | 6s | plano geral, dolly-in lento | Arena às escuras, um único spot quente sobre o piano de cauda no palco vazio, névoa parada. |\n| 2 | verso 1 | 8s | médio, dolly-in lento | A cantora sentada num banco na beira do spot, cabeça baixa, mãos unidas no colo, vulnerável. |\n| 3 | verso 1 | 7s | plano geral, steadicam | Inserto narrativo: corredor de apartamento à meia-luz, porta de casa entreaberta com luz quente vazando — a porta que ela abriu de novo. |\n| 4 | verso 1 | 7s | close, estático | Inserto: um celular virado para baixo numa mesa de madeira, close tão fechado que só o aparelho e duas mãos apoiadas aparecem. |\n| 5 | verso 1 | 6s | médio, steadicam | Perfil da cantora contra a névoa azul, olhos fechados, queixo baixo, spot atrás dela. |\n| 6 | pré-refrão 1 | 5s | close, dolly-in lento | Inserto: paletó masculino jogado numa cadeira sob luz de abajur, névoa fina subindo como perfume no ar. |\n| 7 | pré-refrão 1 | 4s | médio, travelling | Ela se levanta do banco; atrás, silhuetas da banda acendem uma a uma em contraluz. |\n| 8 | pré-refrão 1 | 4s | plano geral, pan | As luzes da arena varrem e acendem; mar de luzes de celular começa a ondular na plateia. |\n| 9 | refrão 1 | 4s | plano geral, drone | Aéreo sobre a arena explodindo em ouro no primeiro refrão. |\n| 10 | refrão 1 | 3s | médio, gimbal orbital | Órbita na cantora de braços abertos, cabeça jogada para trás, contraluz dourada. |\n| 11 | refrão 1 | 3s | plano geral, estático | Multidão pulando em bloco sob luz dourada, braços para cima. |\n| 12 | refrão 1 | 3s | close, estático | Close tão fechado que só o punho fechado no pé do microfone aparece, luz dourada por trás. |\n| 13 | refrão 1 | 3s | médio, travelling | Travelling ao longo da grade: mãos da primeira fila esticadas para o palco. |\n| 14 | refrão 1 | 3s | médio, contra-plongée estático | Silhueta do sanfoneiro em contraluz, fole esticado, feixes dourados atravessando. |\n| 15 | refrão 1 | 3s | médio, dolly-in | A cantora de olhos apertados, cabeça inclinada para trás, garganta tensionada, spot duro por trás. |\n| 16 | refrão 1 | 3s | plano geral, pan rápido | Palco inteiro: baterista de braços erguidos cravando os pratos, flash de luz no impacto. |\n| 17 | refrão 1 | 4s | plano geral, orbital | Órbita larga: ela no centro do palco diante do mar de luzinhas, fim do primeiro refrão. |\n| 18 | verso 2 | 8s | médio, steadicam | Ela caminha devagar pela passarela, banho de luz azul, arena contida atrás. |\n| 19 | verso 2 | 8s | plano geral, estático | Inserto narrativo: chuva escorrendo numa janela à noite, bokeh da cidade ao fundo. |\n| 20 | verso 2 | 7s | close, estático | Close de perfil tão fechado que só um olho fechado e a maçã do rosto aparecem, trilho de lágrima na luz fria. |\n| 21 | verso 2 | 7s | médio, contra-plongée travelling | Ela no fim da passarela, plano médio de baixo, violonista desfocado ao fundo, luz azul e âmbar. |\n| 22 | pré-refrão 2 | 5s | close, dolly-out lento | Inserto: mala de viagem pronta junto à porta de casa, metade na luz quente do abajur, metade no azul da janela. |\n| 23 | pré-refrão 2 | 5s | médio, dolly-in | Ela para no centro do palco, ombros subindo na respiração funda, luzes escalando atrás. |\n| 24 | pré-refrão 2 | 5s | plano geral, travelling | Travelling pela frente do palco: banda inteira acesa, canhões inclinando para a plateia. |\n| 25 | refrão 2 | 3.5s | plano geral, drone | Drone recuando por cima do estádio no segundo refrão, feixes dourados abrindo em leque. |\n| 26 | refrão 2 | 3s | médio, gimbal | Ela varre o braço estendido sobre a plateia, cabelo voando, ouro por trás. |\n| 27 | refrão 2 | 3s | plano geral, estático | Plateia de braços balançando em uníssono da esquerda para a direita, luzes de celular. |\n| 28 | refrão 2 | 3s | close, estático | Close tão fechado que só o fole da sanfona esticado aparece, luz do palco vazando pelas dobras. |\n| 29 | refrão 2 | 3s | médio, orbital | Órbita rápida nela, vestido girando, contraluz dourada estourada. |\n| 30 | refrão 2 | 3s | plano geral, estático lateral | Da coxia: silhuetas da banda inteira, batida grande, flash branco no impacto do bumbo. |\n| 31 | refrão 2 | 3s | médio, travelling | Primeira fila em slow motion: mãos, luzes de celular, cabelos voando. |\n| 32 | refrão 2 | 2.5s | close, estático | Close tão fechado que só o salto da bota cravando no palco no beat aparece. |\n| 33 | refrão 2 | 3s | médio, dolly-in | Punho no peito, olhos apertados, cabeça para trás — a frase-título cravada no corpo. |\n| 34 | refrão 2 | 3s | plano geral, drone top-down | Zenital do palco: estrela de feixes de luz com ela no centro, fim do refrão 2. |\n| 35 | ponte | 10s | médio, dolly-in muito lento | Arena apagada de golpe; só ela sentada na beira do palco junto ao piano, spot quente único, poeira na luz — voz e piano quase sozinhos. |\n| 36 | ponte | 9s | close, estático | Inserto narrativo: a porta de casa fechando devagar por dentro, a faixa de luz quente estreitando até apagar — 'dessa vez a porta fecha por dentro'. |\n| 37 | refrão final | 3s | plano geral, estático | Do blackout, whiteout flash: a arena inteira explode em ouro no refrão final. |\n| 38 | refrão final | 2.5s | médio, gimbal | Ela de braços abertos, cabeça jogada para trás, engolida pela contraluz dourada. |\n| 39 | refrão final | 2.5s | plano geral, estático | Multidão saltando em slow motion, milhares de luzes, maré humana. |\n| 40 | refrão final | 2.5s | close, estático | Close tão fechado que só as baquetas estourando no prato aparecem, spray de luz. |\n| 41 | refrão final | 2.5s | médio, travelling | Ela corre pela passarela, vestido esvoaçando, feixes cruzando. |\n| 42 | refrão final | 2.5s | plano geral, drone orbital | Drone orbitando a tigela do estádio, feixes varrendo o céu. |\n| 43 | refrão final | 2.5s | close, dolly-in | Inserto de desfecho: um anel fino deixado sobre a tampa do piano, bokeh dourado da festa ao fundo. |\n| 44 | refrão final | 2.5s | médio, estático | Ela de frente para a plateia, punho erguido, primeiros confetes dourados caindo em slow motion. |\n| 45 | refrão final | 3s | plano geral, estático | Nevasca de confete dourado sobre a multidão, feixes atravessando. |\n| 46 | refrão final | 2.5s | médio, orbital lento | Órbita lenta nela sob o confete, olhos fechados, lágrima brilhando, meio sorriso de alívio. |\n| 47 | refrão final | 3s | plano geral, drone recuando | Drone recua revelando o estádio inteiro brilhando sob o confete — clímax visual. |\n| 48 | final | 5s | médio, dolly-out lento | As luzes morrem para um único spot; ela sozinha, queixo erguido, respirando; o spot apaga e fica só a névoa. |\n\n**Prompts (EN):**\n\n1. slow cinematic dolly-in through a dark empty stadium toward a grand piano alone on a wide stage under a single warm spotlight, haze hanging in the beam, thousands of faint phone lights in the black stands, quiet and expectant, photorealistic, 16:9\n2. slow dolly-in on an elegant Brazilian woman in her late twenties with long dark wavy hair in a shimmering midnight-blue stage dress, seated on a stool at the edge of a warm spotlight on a dark stage, head bowed, hands clasped in her lap, intimate and vulnerable, cool blue haze around the pool of light, photorealistic, 16:9\n3. slow steadicam drift down a dim apartment hallway at night toward a front door standing ajar, warm lamplight spilling through the gap onto the wooden floor, coats on a rack, quiet domestic stillness, cinematic low light, photorealistic, 16:9\n4. static close-up framed so tightly that only a phone lying face-down on a wooden table and two resting hands beside it are visible, warm lamplight, a cold blue glow pulsing faintly from under the phone, shallow depth of field, tense stillness, photorealistic, 16:9\n5. medium profile shot of the woman in the midnight-blue dress standing on the dark stage, eyes closed, chin low, backlit by a soft spotlight through blue haze, gold rim light on her hair, restrained emotion, photorealistic, 16:9\n6. slow dolly-in on a man's suit jacket draped over a chair in warm lamplight in a dark room, thin wisps of haze curling above the fabric like lingering perfume, moody domestic night scene, shallow depth of field, photorealistic, 16:9\n7. tracking shot of the woman in the midnight-blue dress rising from the stool on the dark stage, band member silhouettes lighting up one by one behind her in warm backlight, drum kit and accordion silhouettes emerging, energy building, photorealistic, 16:9\n8. wide panning shot of stadium lights sweeping on across a packed arena at night, an ocean of phone lights rippling through the dark crowd, warm gold beams cutting blue haze, anticipation swelling, photorealistic, 16:9\n9. aerial drone shot over a packed stadium bursting into warm gold light, beams fanning from the stage across a sea of raised arms and phone lights, night sky above, massive live show energy, photorealistic, 16:9\n10. orbiting gimbal shot around the woman in the shimmering midnight-blue dress at center stage, arms spread wide, head tilted back, eyes shut, drenched in golden backlight and haze, hair catching the light, cathartic energy, photorealistic, 16:9\n11. static wide shot of a stadium crowd jumping in unison under warm gold wash, thousands of raised arms and phone lights, slow motion, haze and lens flare, euphoric live energy, photorealistic, 16:9\n12. static close-up framed so tightly that only a clenched fist gripping a microphone stand pole is visible, knuckles tight, warm golden stage light flaring behind, haze, determination, shallow depth of field, photorealistic, 16:9\n13. fast lateral tracking shot along the front-row barrier, dozens of outstretched hands reaching toward the bright stage, gold light and haze washing over the crowd, phone lights sparkling, live concert energy, photorealistic, 16:9\n14. low-angle medium shot of an accordion player in full silhouette against blazing golden stage lights, bellows stretched wide, light beams cutting through haze around the instrument, dynamic live show, photorealistic, 16:9\n15. dolly-in on the woman in the midnight-blue dress, head tilted back, eyes squeezed shut, neck taut, one hand pressed to her chest, hard white spotlight from behind carving her outline in the haze, raw emotion, photorealistic, 16:9\n16. fast panning wide shot of the full stage, drummer with both arms raised smashing cymbals, burst of white light on the hit, band silhouettes, gold beams sweeping over the crowd, explosive live energy, photorealistic, 16:9\n17. wide orbiting shot of the woman in the midnight-blue dress standing at center stage before an ocean of phone lights stretching into the dark stadium, gold and blue beams crossing above, slow motion haze, grand and emotional, photorealistic, 16:9\n18. steadicam medium shot following the woman in the midnight-blue dress walking slowly along a catwalk into the crowd, cool blue wash, phone lights drifting like stars around her, subdued and reflective pace, photorealistic, 16:9\n19. static shot of rain streaking down a dark window pane at night, blurred city lights as warm and cold bokeh beyond the glass, drops merging and sliding, melancholic quiet interior mood, photorealistic, 16:9\n20. static close-up in profile framed so tightly that only one closed eye and the cheekbone are visible, a single tear track catching cool blue light, soft golden rim from behind, framed from the eyes up, quiet grief with dignity, shallow depth of field, photorealistic, 16:9\n21. low-angle tracking medium shot of the woman in the midnight-blue dress standing at the end of the catwalk, chin firm, gaze far over the crowd, an acoustic guitar player blurred on the stage behind, blue and amber cross light, composed strength, photorealistic, 16:9\n22. slow dolly-out from a packed leather suitcase standing by an apartment front door at night, half lit by warm lamplight and half by cold blue window light, keys resting on top, decisive stillness, photorealistic, 16:9\n23. dolly-in on the woman in the midnight-blue dress standing still at center stage, shoulders rising with a deep breath, fists loose at her sides, walls of light climbing brighter behind her through haze, storm about to break, photorealistic, 16:9\n24. sweeping tracking shot across the front of the stage, full band ignited in warm light, spotlight cannons tilting out over the roaring crowd, beams raking across thousands of phone lights, surging energy, photorealistic, 16:9\n25. aerial drone pull-back over the packed stadium at full blaze, gold beams fanning from the stage over a jumping crowd, phone lights like a galaxy, night sky above, huge celebratory scale, photorealistic, 16:9\n26. gimbal medium shot of the woman in the midnight-blue dress sweeping an outstretched arm over the crowd below the catwalk, hair flying, golden backlight flaring, commanding and generous energy, photorealistic, 16:9\n27. static wide shot of the stadium crowd swaying thousands of arms in unison from side to side, phone lights tracing arcs through the dark, warm gold wash from the stage, communal wave of motion, photorealistic, 16:9\n28. static close-up framed so tightly that only the stretched bellows of an accordion are visible, golden stage light leaking through the pleats, fingers blurred at the frame edge, haze, rhythmic live texture, photorealistic, 16:9\n29. fast orbiting shot around the woman in the midnight-blue dress spinning with the motion, dress fabric flaring, blown-out golden backlight and haze, joyful cathartic release, photorealistic, 16:9\n30. static wide shot from the stage wing, full band in silhouette against the bright arena, a white strobe flash bursting on the big drum hit, haze and cables in the foreground, raw live power, photorealistic, 16:9\n31. slow-motion tracking shot along the front row, hands reaching and waving, phone lights streaking, hair and confetti-free air full of haze and gold flare, pure fan euphoria, photorealistic, 16:9\n32. static close-up framed so tightly that only a boot heel stamping down on the glossy stage floor is visible, reflection of golden lights on the black surface, dust kicking in the beam, percussive impact, photorealistic, 16:9\n33. dolly-in medium shot of the woman in the midnight-blue dress with a fist pressed hard against her chest, head tilted back, eyes squeezed shut, jaw set, golden spotlights blazing behind her through haze, fierce conviction, photorealistic, 16:9\n34. top-down drone shot directly above the stage, light beams radiating outward like a star with the tiny figure at the center, catwalk cutting into the glowing crowd, geometric grandeur, photorealistic, 16:9\n35. very slow dolly-in on the woman in the midnight-blue dress seated at the edge of the darkened stage beside the grand piano, single warm spotlight, head bowed, hands resting open on her knees, dust motes floating in the beam, the vast arena black and silent around her, fragile intimacy, photorealistic, 16:9\n36. static shot inside a dark apartment of the front door slowly closing from within, the strip of warm hallway light narrowing on the wooden floor until it disappears, a hand resting on the lock at the frame edge, final and calm, photorealistic, 16:9\n37. wide shot as the entire stadium erupts from darkness into full golden blaze, every beam and screen igniting at once over a jumping crowd, shockwave of light through haze, maximum cathartic release, photorealistic, 16:9\n38. gimbal medium shot of the woman in the midnight-blue dress with arms flung wide and head thrown back, swallowed by golden backlight and haze, dress shimmering, total surrender to the moment, photorealistic, 16:9\n39. slow-motion wide shot of the stadium crowd leaping together, thousands of phone lights and raised arms, gold wash and haze rolling over the human tide, peak communal euphoria, photorealistic, 16:9\n40. static close-up framed so tightly that only drumsticks smashing into a crash cymbal are visible, spray of light and sweat droplets frozen in golden backlight, explosive percussion moment, photorealistic, 16:9\n41. tracking medium shot of the woman in the midnight-blue dress running along the catwalk over the crowd, dress streaming behind her, crossing beams and phone lights blurring past, unleashed joy and freedom, photorealistic, 16:9\n42. orbiting drone shot around the glowing stadium bowl at night, searchlight beams sweeping the sky, the stage a blazing gold heart at the center of a galaxy of lights, epic scale, photorealistic, 16:9\n43. slow dolly-in close-up framed so tightly that only a thin gold ring resting on the glossy black lid of the grand piano is visible, warm golden concert bokeh sparkling out of focus beyond, quiet symbol of release amid the celebration, photorealistic, 16:9\n44. slow-motion medium shot of the woman in the midnight-blue dress facing the vast crowd with one fist raised high, the first golden confetti drifting down around her through the beams, triumphant dignity, photorealistic, 16:9\n45. wide shot of a blizzard of golden confetti falling over the entire stadium crowd, beams of warm light cutting through the glittering storm, slow motion, phone lights twinkling beneath, overwhelming celebration, photorealistic, 16:9\n46. slow orbiting medium shot of the woman in the midnight-blue dress standing beneath falling golden confetti, eyes closed, a tear glinting on her cheek, a faint relieved smile, warm light halo through the glitter, bittersweet victory, photorealistic, 16:9\n47. drone pull-back revealing the whole glowing stadium under falling golden confetti, beams sweeping, a galaxy of phone lights around the blazing stage, night skyline beyond, grand final image, photorealistic, 16:9\n48. slow dolly-out as all stadium lights fade to a single warm spotlight on the woman in the midnight-blue dress standing alone, chin held high, shoulders settling with a deep breath, confetti settling around her, then the spotlight dims leaving only drifting haze, serene closure, photorealistic, 16:9\n\n## Publicação (YouTube)\n\n- **Título:** Segunda Chance\n- **Tags:** emotivo, maduro, digno, crescente, piano acustico emocional, violao de aco, baixo eletrico melodico\n\n**Descrição:**\n\nUma mulher deu a segunda chance — perdoou, abriu a porta de casa, quis acreditar. Quando o mesmo perfume voltou na mesma roupa, ela entendeu o que a lembrança já sabia: quem esquece a queda torna a cair. Esta é a história de uma despedida sem ódio, cantada por quem ainda ama e é exatamente por isso que vai embora.\n\nO som é sofrência de estádio: começa só piano e uma voz feminina quente e levemente rouca, quase conversando, e cresce seção a seção — violão de aço, sanfona, bateria ao vivo cada vez maior — até um refrão aberto feito para milhares de vozes cantarem juntas. Na ponte, tudo se recolhe para voz e piano em quase silêncio, antes da explosão final com coro de público, aplausos e catarse de arena.\n\nNo clipe, o palco conta a mesma história: a solidão de um spot único vira um mar dourado de luzes de celular, e entre os planos do show aparecem os rastros da decisão — a porta entreaberta, o celular virado para baixo, a mala pronta, a porta que dessa vez fecha por dentro e um anel deixado sobre o piano. No fim, confete dourado, uma lágrima e um meio sorriso: não é vingança, é alívio.\n\n## Disponibilidade dos provedores\n\n- **agnes:** ok\n- **fal:** ok\n- **inemaimg:** ok\n- **kie:** ok\n- **kling:** kling: indisponível — CLI oficial não instalado (`npm i -g @klingai/cli-global`)",
-   "prompts": {
-    "estilo": "Emotional contemporary Brazilian female country-pop / stadium live heartbreak anthem, 127 BPM, E major. Opens immediately with intimate acoustic piano and a vulnerable slightly raspy female vocal delivering a memorable emotional hook line in the first five seconds. Steel-string acoustic guitar, melodic electric bass, expressive accordion fills, atmospheric clean electric guitar, very subtle cinematic synth pads, live drums that grow bigger every section. Conversational intimate verses, rising pre-choruses, huge open chest-voice sing-along choruses with female harmonies and controlled emotional vocal cracks. Bridge strips down to voice and piano in near silence, then explodes into a massive final stadium chorus with thousands of people chanting the central hook, applause, crowd roar and cathartic live concert energy. Production starts close and intimate and progressively opens the stereo field: bright centered lead vocal, crystalline piano, warm low end, stadium-scale drums in the final chorus. Modern polished 2026 live production, sophisticated, grand, emotional. No EDM drop, no trap beat, no heavy autotune, no revenge tone. Lyrics in pt-BR",
-    "imagem": "square 1:1 cinematic photograph, centered dramatic profile portrait of an elegant Brazilian woman in her late twenties with long dark wavy hair, wearing a shimmering midnight-blue stage dress, standing in a dark backstage corridor, her face in calm dignified profile gazing toward a warm golden blaze of stadium light pouring in from off-frame right, cool blue haze behind her, rim of gold light tracing her jaw and hair, shallow depth of field, midnight blue and warm gold palette, clean empty darker space across the bottom for a bold title, photorealistic, sophisticated, emotional",
-    "negativo": "text, letters, typography, words, lyrics, watermark, logo, microphone in front of face, open mouth, extra limbs, deformed hands, cartoon, illustration",
-    "conceito": "Olhar escolhido: PERFIL, olhos para fora do quadro — a capa anterior do acervo (MVD#159) era olhar direto na lente e a anterior a ela (MVD#157) era de costas; esta usa a terceira pose. Ela está no corredor escuro que leva ao palco, vista de perfil no centro do quadro, queixo firme, olhando para o clarão dourado da arena fora do quadro à direita: a decisão já foi tomada e ela caminha para a própria vida, não para ele. Elegância madura, lágrima seca, dignidade sem vitimismo. Azul-noite frio no corredor, ouro quente vindo do palco, faixa inferior limpa para o título composto por código.",
-    "tagline": "quem esquece a queda torna a cair",
-    "shots": [
-     {
-      "n": 1,
-      "secao": "intro",
-      "camera": "plano geral, dolly-in lento",
-      "prompt": "slow cinematic dolly-in through a dark empty stadium toward a grand piano alone on a wide stage under a single warm spotlight, haze hanging in the beam, thousands of faint phone lights in the black stands, quiet and expectant, photorealistic, 16:9",
-      "alt": "slow dolly-in across a dark empty concert stage toward a grand piano under one warm spotlight, haze drifting through the light beam, distant scattered points of light in the darkness, photorealistic, 16:9"
-     },
-     {
-      "n": 2,
-      "secao": "verso 1",
-      "camera": "médio, dolly-in lento",
-      "prompt": "slow dolly-in on an elegant Brazilian woman in her late twenties with long dark wavy hair in a shimmering midnight-blue stage dress, seated on a stool at the edge of a warm spotlight on a dark stage, head bowed, hands clasped in her lap, intimate and vulnerable, cool blue haze around the pool of light, photorealistic, 16:9",
-      "alt": "slow dolly-in on the silhouette of a seated figure on a stool inside a warm pool of stage light surrounded by darkness, head bowed, cool blue haze drifting, intimate and quiet, photorealistic, 16:9"
-     },
-     {
-      "n": 3,
-      "secao": "verso 1",
-      "camera": "plano geral, steadicam",
-      "prompt": "slow steadicam drift down a dim apartment hallway at night toward a front door standing ajar, warm lamplight spilling through the gap onto the wooden floor, coats on a rack, quiet domestic stillness, cinematic low light, photorealistic, 16:9",
-      "alt": "slow drift down a dim empty hallway toward a door standing ajar, warm light spilling through the gap across a wooden floor, quiet and still, cinematic low light, photorealistic, 16:9"
-     },
-     {
-      "n": 4,
-      "secao": "verso 1",
-      "camera": "close, estático",
-      "prompt": "static close-up framed so tightly that only a phone lying face-down on a wooden table and two resting hands beside it are visible, warm lamplight, a cold blue glow pulsing faintly from under the phone, shallow depth of field, tense stillness, photorealistic, 16:9",
-      "alt": "static close-up framed so tightly that only a phone lying face-down on a wooden table is visible, warm lamplight, a faint cold blue glow pulsing from beneath it, shallow depth of field, photorealistic, 16:9"
-     },
-     {
-      "n": 5,
-      "secao": "verso 1",
-      "camera": "médio, steadicam",
-      "prompt": "medium profile shot of the woman in the midnight-blue dress standing on the dark stage, eyes closed, chin low, backlit by a soft spotlight through blue haze, gold rim light on her hair, restrained emotion, photorealistic, 16:9",
-      "alt": "medium shot of a backlit silhouette standing in blue stage haze, head lowered, a soft rim of gold light tracing the outline against darkness, restrained and quiet, photorealistic, 16:9"
-     },
-     {
-      "n": 6,
-      "secao": "pré-refrão 1",
-      "camera": "close, dolly-in lento",
-      "prompt": "slow dolly-in on a man's suit jacket draped over a chair in warm lamplight in a dark room, thin wisps of haze curling above the fabric like lingering perfume, moody domestic night scene, shallow depth of field, photorealistic, 16:9",
-      "alt": "slow dolly-in on an empty chair with a dark jacket draped over it in warm lamplight, thin haze drifting above it in a dark room, moody and still, photorealistic, 16:9"
-     },
-     {
-      "n": 7,
-      "secao": "pré-refrão 1",
-      "camera": "médio, travelling",
-      "prompt": "tracking shot of the woman in the midnight-blue dress rising from the stool on the dark stage, band member silhouettes lighting up one by one behind her in warm backlight, drum kit and accordion silhouettes emerging, energy building, photorealistic, 16:9",
-      "alt": "tracking shot across a dark stage as instrument silhouettes light up one by one in warm backlight, a standing figure in silhouette at the front, haze and rising light, photorealistic, 16:9"
-     },
-     {
-      "n": 8,
-      "secao": "pré-refrão 1",
-      "camera": "plano geral, pan",
-      "prompt": "wide panning shot of stadium lights sweeping on across a packed arena at night, an ocean of phone lights rippling through the dark crowd, warm gold beams cutting blue haze, anticipation swelling, photorealistic, 16:9",
-      "alt": "wide panning shot of gold light beams sweeping across a dark arena filled with thousands of tiny swaying lights, blue haze, rising anticipation, photorealistic, 16:9"
-     },
-     {
-      "n": 9,
-      "secao": "refrão 1",
-      "camera": "plano geral, drone",
-      "prompt": "aerial drone shot over a packed stadium bursting into warm gold light, beams fanning from the stage across a sea of raised arms and phone lights, night sky above, massive live show energy, photorealistic, 16:9",
-      "alt": "aerial drone shot over a bowl of golden light beams fanning outward across a dark arena speckled with thousands of small lights, night sky above, photorealistic, 16:9"
-     },
-     {
-      "n": 10,
-      "secao": "refrão 1",
-      "camera": "médio, gimbal orbital",
-      "prompt": "orbiting gimbal shot around the woman in the shimmering midnight-blue dress at center stage, arms spread wide, head tilted back, eyes shut, drenched in golden backlight and haze, hair catching the light, cathartic energy, photorealistic, 16:9",
-      "alt": "orbiting shot around a backlit silhouette with arms spread wide against a wall of golden stage light and haze, dress fabric catching rim light, triumphant energy, photorealistic, 16:9"
-     },
-     {
-      "n": 11,
-      "secao": "refrão 1",
-      "camera": "plano geral, estático",
-      "prompt": "static wide shot of a stadium crowd jumping in unison under warm gold wash, thousands of raised arms and phone lights, slow motion, haze and lens flare, euphoric live energy, photorealistic, 16:9",
-      "alt": "static wide shot of thousands of raised arms in silhouette against warm gold stage wash, phone lights sparkling, slow motion, haze, euphoric energy, photorealistic, 16:9"
-     },
-     {
-      "n": 12,
-      "secao": "refrão 1",
-      "camera": "close, estático",
-      "prompt": "static close-up framed so tightly that only a clenched fist gripping a microphone stand pole is visible, knuckles tight, warm golden stage light flaring behind, haze, determination, shallow depth of field, photorealistic, 16:9",
-      "alt": "static close-up framed so tightly that only a microphone stand pole is visible against flaring golden stage light and haze, shallow depth of field, photorealistic, 16:9"
-     },
-     {
-      "n": 13,
-      "secao": "refrão 1",
-      "camera": "médio, travelling",
-      "prompt": "fast lateral tracking shot along the front-row barrier, dozens of outstretched hands reaching toward the bright stage, gold light and haze washing over the crowd, phone lights sparkling, live concert energy, photorealistic, 16:9",
-      "alt": "fast lateral tracking shot along a barrier of outstretched hands in silhouette against bright golden stage light, sparkling small lights beyond, photorealistic, 16:9"
-     },
-     {
-      "n": 14,
-      "secao": "refrão 1",
-      "camera": "médio, contra-plongée estático",
-      "prompt": "low-angle medium shot of an accordion player in full silhouette against blazing golden stage lights, bellows stretched wide, light beams cutting through haze around the instrument, dynamic live show, photorealistic, 16:9",
-      "alt": "low-angle medium shot of an accordion held open in silhouette against blazing golden stage light, beams cutting through haze, dynamic energy, photorealistic, 16:9"
-     },
-     {
-      "n": 15,
-      "secao": "refrão 1",
-      "camera": "médio, dolly-in",
-      "prompt": "dolly-in on the woman in the midnight-blue dress, head tilted back, eyes squeezed shut, neck taut, one hand pressed to her chest, hard white spotlight from behind carving her outline in the haze, raw emotion, photorealistic, 16:9",
-      "alt": "dolly-in on a backlit silhouette with head tilted back and a hand pressed to the chest, hard white spotlight carving the outline in haze, raw emotion, photorealistic, 16:9"
-     },
-     {
-      "n": 16,
-      "secao": "refrão 1",
-      "camera": "plano geral, pan rápido",
-      "prompt": "fast panning wide shot of the full stage, drummer with both arms raised smashing cymbals, burst of white light on the hit, band silhouettes, gold beams sweeping over the crowd, explosive live energy, photorealistic, 16:9",
-      "alt": "fast panning wide shot of a stage where a burst of white light erupts behind a drum kit in silhouette, gold beams sweeping across haze, explosive energy, photorealistic, 16:9"
-     },
-     {
-      "n": 17,
-      "secao": "refrão 1",
-      "camera": "plano geral, orbital",
-      "prompt": "wide orbiting shot of the woman in the midnight-blue dress standing at center stage before an ocean of phone lights stretching into the dark stadium, gold and blue beams crossing above, slow motion haze, grand and emotional, photorealistic, 16:9",
-      "alt": "wide orbiting shot of a lone figure in silhouette at center stage before an ocean of tiny lights in a dark stadium, gold and blue beams crossing overhead, slow motion haze, photorealistic, 16:9"
-     },
-     {
-      "n": 18,
-      "secao": "verso 2",
-      "camera": "médio, steadicam",
-      "prompt": "steadicam medium shot following the woman in the midnight-blue dress walking slowly along a catwalk into the crowd, cool blue wash, phone lights drifting like stars around her, subdued and reflective pace, photorealistic, 16:9",
-      "alt": "steadicam shot moving slowly along an elevated catwalk bathed in cool blue light, tiny drifting lights on both sides like stars, a walking figure in distant silhouette, reflective mood, photorealistic, 16:9"
-     },
-     {
-      "n": 19,
-      "secao": "verso 2",
-      "camera": "plano geral, estático",
-      "prompt": "static shot of rain streaking down a dark window pane at night, blurred city lights as warm and cold bokeh beyond the glass, drops merging and sliding, melancholic quiet interior mood, photorealistic, 16:9",
-      "alt": "static shot of rain streaking down dark glass at night, soft blurred city bokeh beyond, drops sliding and merging, melancholic and quiet, photorealistic, 16:9"
-     },
-     {
-      "n": 20,
-      "secao": "verso 2",
-      "camera": "close, estático",
-      "prompt": "static close-up in profile framed so tightly that only one closed eye and the cheekbone are visible, a single tear track catching cool blue light, soft golden rim from behind, framed from the eyes up, quiet grief with dignity, shallow depth of field, photorealistic, 16:9",
-      "alt": "static close-up framed so tightly that only a single water drop sliding down dark glass is visible, catching cool blue light with a soft golden glow behind, quiet and dignified, shallow depth of field, photorealistic, 16:9"
-     },
-     {
-      "n": 21,
-      "secao": "verso 2",
-      "camera": "médio, contra-plongée travelling",
-      "prompt": "low-angle tracking medium shot of the woman in the midnight-blue dress standing at the end of the catwalk, chin firm, gaze far over the crowd, an acoustic guitar player blurred on the stage behind, blue and amber cross light, composed strength, photorealistic, 16:9",
-      "alt": "low-angle tracking shot of a standing figure in silhouette at the end of a catwalk over a sea of small lights, blue and amber cross light in haze, composed and still, photorealistic, 16:9"
-     },
-     {
-      "n": 22,
-      "secao": "pré-refrão 2",
-      "camera": "close, dolly-out lento",
-      "prompt": "slow dolly-out from a packed leather suitcase standing by an apartment front door at night, half lit by warm lamplight and half by cold blue window light, keys resting on top, decisive stillness, photorealistic, 16:9",
-      "alt": "slow dolly-out from a leather suitcase standing alone by a closed door, split between warm lamplight and cold blue light, quiet decisive mood, photorealistic, 16:9"
-     },
-     {
-      "n": 23,
-      "secao": "pré-refrão 2",
-      "camera": "médio, dolly-in",
-      "prompt": "dolly-in on the woman in the midnight-blue dress standing still at center stage, shoulders rising with a deep breath, fists loose at her sides, walls of light climbing brighter behind her through haze, storm about to break, photorealistic, 16:9",
-      "alt": "dolly-in on a still backlit silhouette at center stage as walls of golden light climb brighter behind it through haze, tension building, photorealistic, 16:9"
-     },
-     {
-      "n": 24,
-      "secao": "pré-refrão 2",
-      "camera": "plano geral, travelling",
-      "prompt": "sweeping tracking shot across the front of the stage, full band ignited in warm light, spotlight cannons tilting out over the roaring crowd, beams raking across thousands of phone lights, surging energy, photorealistic, 16:9",
-      "alt": "sweeping tracking shot across a stage of instrument silhouettes as spotlight cannons tilt outward over a dark arena of sparkling lights, surging energy, photorealistic, 16:9"
-     },
-     {
-      "n": 25,
-      "secao": "refrão 2",
-      "camera": "plano geral, drone",
-      "prompt": "aerial drone pull-back over the packed stadium at full blaze, gold beams fanning from the stage over a jumping crowd, phone lights like a galaxy, night sky above, huge celebratory scale, photorealistic, 16:9",
-      "alt": "aerial drone pull-back over an arena bowl of fanning golden beams and a galaxy of tiny lights below, night sky above, huge scale, photorealistic, 16:9"
-     },
-     {
-      "n": 26,
-      "secao": "refrão 2",
-      "camera": "médio, gimbal",
-      "prompt": "gimbal medium shot of the woman in the midnight-blue dress sweeping an outstretched arm over the crowd below the catwalk, hair flying, golden backlight flaring, commanding and generous energy, photorealistic, 16:9",
-      "alt": "gimbal medium shot of a backlit silhouette sweeping an outstretched arm over a sea of small lights, fabric and hair flying against golden flare, commanding energy, photorealistic, 16:9"
-     },
-     {
-      "n": 27,
-      "secao": "refrão 2",
-      "camera": "plano geral, estático",
-      "prompt": "static wide shot of the stadium crowd swaying thousands of arms in unison from side to side, phone lights tracing arcs through the dark, warm gold wash from the stage, communal wave of motion, photorealistic, 16:9",
-      "alt": "static wide shot of thousands of small lights tracing synchronized arcs through a dark arena under a warm gold wash, communal wave of motion, photorealistic, 16:9"
-     },
-     {
-      "n": 28,
-      "secao": "refrão 2",
-      "camera": "close, estático",
-      "prompt": "static close-up framed so tightly that only the stretched bellows of an accordion are visible, golden stage light leaking through the pleats, fingers blurred at the frame edge, haze, rhythmic live texture, photorealistic, 16:9",
-      "alt": "static close-up framed so tightly that only accordion bellows pleats are visible with golden light leaking through them, haze drifting, rhythmic texture, photorealistic, 16:9"
-     },
-     {
-      "n": 29,
-      "secao": "refrão 2",
-      "camera": "médio, orbital",
-      "prompt": "fast orbiting shot around the woman in the midnight-blue dress spinning with the motion, dress fabric flaring, blown-out golden backlight and haze, joyful cathartic release, photorealistic, 16:9",
-      "alt": "fast orbiting shot around a spinning silhouette with dress fabric flaring against blown-out golden backlight and haze, cathartic release, photorealistic, 16:9"
-     },
-     {
-      "n": 30,
-      "secao": "refrão 2",
-      "camera": "plano geral, estático lateral",
-      "prompt": "static wide shot from the stage wing, full band in silhouette against the bright arena, a white strobe flash bursting on the big drum hit, haze and cables in the foreground, raw live power, photorealistic, 16:9",
-      "alt": "static wide shot from a dark stage wing of instrument silhouettes against a bright arena, a white flash bursting through haze, raw live power, photorealistic, 16:9"
-     },
-     {
-      "n": 31,
-      "secao": "refrão 2",
-      "camera": "médio, travelling",
-      "prompt": "slow-motion tracking shot along the front row, hands reaching and waving, phone lights streaking, hair and confetti-free air full of haze and gold flare, pure fan euphoria, photorealistic, 16:9",
-      "alt": "slow-motion tracking shot along a row of reaching hands in silhouette under streaking small lights and gold flare, pure euphoria, photorealistic, 16:9"
-     },
-     {
-      "n": 32,
-      "secao": "refrão 2",
-      "camera": "close, estático",
-      "prompt": "static close-up framed so tightly that only a boot heel stamping down on the glossy stage floor is visible, reflection of golden lights on the black surface, dust kicking in the beam, percussive impact, photorealistic, 16:9",
-      "alt": "static close-up framed so tightly that only golden stage lights reflected on a glossy black stage floor are visible, dust drifting through the beam, percussive energy, photorealistic, 16:9"
-     },
-     {
-      "n": 33,
-      "secao": "refrão 2",
-      "camera": "médio, dolly-in",
-      "prompt": "dolly-in medium shot of the woman in the midnight-blue dress with a fist pressed hard against her chest, head tilted back, eyes squeezed shut, jaw set, golden spotlights blazing behind her through haze, fierce conviction, photorealistic, 16:9",
-      "alt": "dolly-in on a backlit silhouette with a raised fist pressed to the chest and head tilted back against blazing golden light and haze, fierce conviction, photorealistic, 16:9"
-     },
-     {
-      "n": 34,
-      "secao": "refrão 2",
-      "camera": "plano geral, drone top-down",
-      "prompt": "top-down drone shot directly above the stage, light beams radiating outward like a star with the tiny figure at the center, catwalk cutting into the glowing crowd, geometric grandeur, photorealistic, 16:9",
-      "alt": "top-down drone shot of light beams radiating outward like a star from the center of a stage, a catwalk line cutting into a field of glowing dots, geometric grandeur, photorealistic, 16:9"
-     },
-     {
-      "n": 35,
-      "secao": "ponte",
-      "camera": "médio, dolly-in muito lento",
-      "prompt": "very slow dolly-in on the woman in the midnight-blue dress seated at the edge of the darkened stage beside the grand piano, single warm spotlight, head bowed, hands resting open on her knees, dust motes floating in the beam, the vast arena black and silent around her, fragile intimacy, photorealistic, 16:9",
-      "alt": "very slow dolly-in on a lone seated silhouette at the edge of a dark stage beside a grand piano under one warm spotlight, dust motes floating in the beam, vast darkness all around, fragile intimacy, photorealistic, 16:9"
-     },
-     {
-      "n": 36,
-      "secao": "ponte",
-      "camera": "close, estático",
-      "prompt": "static shot inside a dark apartment of the front door slowly closing from within, the strip of warm hallway light narrowing on the wooden floor until it disappears, a hand resting on the lock at the frame edge, final and calm, photorealistic, 16:9",
-      "alt": "static shot of a strip of warm light on a dark wooden floor slowly narrowing as a door closes, until only darkness remains, final and calm, photorealistic, 16:9"
-     },
-     {
-      "n": 37,
-      "secao": "refrão final",
-      "camera": "plano geral, estático",
-      "prompt": "wide shot as the entire stadium erupts from darkness into full golden blaze, every beam and screen igniting at once over a jumping crowd, shockwave of light through haze, maximum cathartic release, photorealistic, 16:9",
-      "alt": "wide shot of a dark arena erupting into full golden light, beams igniting at once over a field of small lights, shockwave of brightness through haze, cathartic release, photorealistic, 16:9"
-     },
-     {
-      "n": 38,
-      "secao": "refrão final",
-      "camera": "médio, gimbal",
-      "prompt": "gimbal medium shot of the woman in the midnight-blue dress with arms flung wide and head thrown back, swallowed by golden backlight and haze, dress shimmering, total surrender to the moment, photorealistic, 16:9",
-      "alt": "gimbal medium shot of a silhouette with arms flung wide and head thrown back, engulfed in golden backlight and haze, total release, photorealistic, 16:9"
-     },
-     {
-      "n": 39,
-      "secao": "refrão final",
-      "camera": "plano geral, estático",
-      "prompt": "slow-motion wide shot of the stadium crowd leaping together, thousands of phone lights and raised arms, gold wash and haze rolling over the human tide, peak communal euphoria, photorealistic, 16:9",
-      "alt": "slow-motion wide shot of thousands of small lights and silhouetted arms leaping together under rolling gold light and haze, peak euphoria, photorealistic, 16:9"
-     },
-     {
-      "n": 40,
-      "secao": "refrão final",
-      "camera": "close, estático",
-      "prompt": "static close-up framed so tightly that only drumsticks smashing into a crash cymbal are visible, spray of light and sweat droplets frozen in golden backlight, explosive percussion moment, photorealistic, 16:9",
-      "alt": "static close-up framed so tightly that only a shimmering cymbal vibrating in golden backlight is visible, droplets of light frozen mid-air, explosive energy, photorealistic, 16:9"
-     },
-     {
-      "n": 41,
-      "secao": "refrão final",
-      "camera": "médio, travelling",
-      "prompt": "tracking medium shot of the woman in the midnight-blue dress running along the catwalk over the crowd, dress streaming behind her, crossing beams and phone lights blurring past, unleashed joy and freedom, photorealistic, 16:9",
-      "alt": "tracking shot of a running silhouette on a catwalk with fabric streaming behind, crossing light beams and blurred small lights rushing past, unleashed freedom, photorealistic, 16:9"
-     },
-     {
-      "n": 42,
-      "secao": "refrão final",
-      "camera": "plano geral, drone orbital",
-      "prompt": "orbiting drone shot around the glowing stadium bowl at night, searchlight beams sweeping the sky, the stage a blazing gold heart at the center of a galaxy of lights, epic scale, photorealistic, 16:9",
-      "alt": "orbiting drone shot around a glowing arena bowl at night, beams sweeping the sky above a gold center of light, epic scale, photorealistic, 16:9"
-     },
-     {
-      "n": 43,
-      "secao": "refrão final",
-      "camera": "close, dolly-in",
-      "prompt": "slow dolly-in close-up framed so tightly that only a thin gold ring resting on the glossy black lid of the grand piano is visible, warm golden concert bokeh sparkling out of focus beyond, quiet symbol of release amid the celebration, photorealistic, 16:9",
-      "alt": "slow dolly-in framed so tightly that only a thin gold ring on a glossy black piano lid is visible, warm golden bokeh sparkling beyond, quiet release, photorealistic, 16:9"
-     },
-     {
-      "n": 44,
-      "secao": "refrão final",
-      "camera": "médio, estático",
-      "prompt": "slow-motion medium shot of the woman in the midnight-blue dress facing the vast crowd with one fist raised high, the first golden confetti drifting down around her through the beams, triumphant dignity, photorealistic, 16:9",
-      "alt": "slow-motion medium shot of a silhouette facing a sea of lights with one fist raised, golden confetti beginning to drift down through the beams, triumphant dignity, photorealistic, 16:9"
-     },
-     {
-      "n": 45,
-      "secao": "refrão final",
-      "camera": "plano geral, estático",
-      "prompt": "wide shot of a blizzard of golden confetti falling over the entire stadium crowd, beams of warm light cutting through the glittering storm, slow motion, phone lights twinkling beneath, overwhelming celebration, photorealistic, 16:9",
-      "alt": "wide shot of golden confetti falling in slow motion through beams of warm light over a dark arena of twinkling lights, overwhelming celebration, photorealistic, 16:9"
-     },
-     {
-      "n": 46,
-      "secao": "refrão final",
-      "camera": "médio, orbital lento",
-      "prompt": "slow orbiting medium shot of the woman in the midnight-blue dress standing beneath falling golden confetti, eyes closed, a tear glinting on her cheek, a faint relieved smile, warm light halo through the glitter, bittersweet victory, photorealistic, 16:9",
-      "alt": "slow orbiting shot of golden confetti swirling around a still backlit silhouette, glitter catching a warm halo of light, bittersweet victory, photorealistic, 16:9"
-     },
-     {
-      "n": 47,
-      "secao": "refrão final",
-      "camera": "plano geral, drone recuando",
-      "prompt": "drone pull-back revealing the whole glowing stadium under falling golden confetti, beams sweeping, a galaxy of phone lights around the blazing stage, night skyline beyond, grand final image, photorealistic, 16:9",
-      "alt": "drone pull-back revealing an entire glowing arena under falling golden confetti, beams sweeping over a galaxy of small lights, night skyline beyond, grand finale, photorealistic, 16:9"
-     },
-     {
-      "n": 48,
-      "secao": "final",
-      "camera": "médio, dolly-out lento",
-      "prompt": "slow dolly-out as all stadium lights fade to a single warm spotlight on the woman in the midnight-blue dress standing alone, chin held high, shoulders settling with a deep breath, confetti settling around her, then the spotlight dims leaving only drifting haze, serene closure, photorealistic, 16:9",
-      "alt": "slow dolly-out as arena lights fade to one warm spotlight on a lone standing silhouette, confetti settling through the beam, the light dimming to drifting haze, serene closure, photorealistic, 16:9"
      }
     ]
    },
@@ -23746,6 +23758,312 @@
   }
  ],
  "analisevideo": [
+  {
+   "fonte": "analisevideo",
+   "slug": "born-to-be-wild-single-version",
+   "titulo": "Born To Be Wild (Single Version)",
+   "quando": "2026-09-08T02:37:04",
+   "url": "https://www.youtube.com/watch?v=igvP806798U",
+   "canal": "Steppenwolf - Topic",
+   "duracao_s": 212,
+   "tipo": "clipe musical",
+   "resumo": "Vídeo estático oficial de áudio apresentando a capa do álbum homônimo da banda Steppenwolf de 1968. A imagem exibe os cinco integrantes em vestimentas psicodélicas de época sobre fundo vintage esbranquiçado e tipografia retro. Trata-se de um asset estático para distribuição de música digital.",
+   "look": "vintage 1960s album print",
+   "paleta": [
+    "#E8E6E3",
+    "#1D1919",
+    "#B24C3B",
+    "#A5733A",
+    "#535971",
+    "#78222E"
+   ],
+   "movimentos": [
+    "estatico"
+   ],
+   "ritmo": "lento",
+   "cortes_por_minuto": 0.0,
+   "musica": "Rock",
+   "bpm": 146,
+   "mood": "rebelde, energetico, estradeiro e triunfante",
+   "tags": [
+    "steppenwolf",
+    "born to be wild",
+    "hard rock",
+    "anos 60",
+    "capa de album",
+    "rock classico",
+    "audio track",
+    "psicodelico",
+    "vintage",
+    "biker rock"
+   ],
+   "referencias": [
+    "Easy Rider (Dennis Hopper, 1969)",
+    "Woodstock (Michael Wadleigh, 1970)",
+    "Capa de album Dunhill Records",
+    "Fotografia psicodelica anos 60",
+    "Estetica Biker B-Movie anos 60"
+   ],
+   "video": null,
+   "doc": "# analisevideo — Born To Be Wild (Single Version)\nFonte: https://www.youtube.com/watch?v=igvP806798U\nDuracao: 212s · tipo: clipe musical · confianca: 0.98\n\nVídeo estático oficial de áudio apresentando a capa do álbum homônimo da banda Steppenwolf de 1968. A imagem exibe os cinco integrantes em vestimentas psicodélicas de época sobre fundo vintage esbranquiçado e tipografia retro. Trata-se de um asset estático para distribuição de música digital.\n\n## Fotografia\n- Paleta: #E8E6E3, #1D1919, #B24C3B, #A5733A, #535971, #78222E\n- Luz: luz suave difusa frontal de estudio fotografico anos 60 (softbox difusa de estudio)\n- Cor: neutra · contraste medio · look vintage 1960s album print\n- Lente/DOF: 50mm · media\n- Textura: grao analogico de impressao grafica e filme 35mm\n\n## Camera (bloco a bloco)\n- 00:00–03:32 · medio · estatico (parado) · nivel — Imagem estatica fixa da capa do disco durante toda a reproducao do audio\n\n## Montagem\n- 0 cortes · 0.0/min · ritmo lento\n- Transicoes: -\n- match cut: False · jump cut: False · corte no beat: False\n- Velocidade: nenhum\n\n## Trilha e som\n- Musica: True · Rock/Hard Rock / Psychedelic Rock · ~146 bpm · E Major\n- Instrumentacao: guitarra eletrica distorcida, baixo eletrico, bateria, orgao hammond, vocal masculino rasgado\n- Mood/energia: rebelde, energetico, estradeiro e triunfante · alta\n- SFX: -\n- Estrutura: intro 00:00-00:14, verso 1 00:14-00:27, pre-refrao 00:27-00:40, verso 2 00:40-00:54, pre-refrao 00:54-01:06, refrao 01:06-01:33, solo instrumental 01:33-02:09, verso 3 02:09-02:23, pre-refrao 02:23-02:35, refrao 02:35-03:02, outro/fade out 03:02-03:32\n- Mixagem: mixagem estereo classica dos anos 60 com guitarras e orgao pan-separados, vocal central dominante e bateria crua · sincronia: nenhuma (arte estatica)\n\n**Prompt de musica (Suno/Udio):**\n```\nEnergetic late 1960s hard rock track at 146 BPM in E major. Features raw overdrive guitar riffs, punchy acoustic drums, driving bassline, gritty Hammond organ chords, and rebellious raspy male rock vocals. Fast-paced open-highway road trip feel building to an anthemic chorus.\n```\nNegativo: `modern synths, electronic beats, autotune, pop production, trap drums, clean digital sound`\n\n## Texto e grafismo\n- Tipografia: bold slab serif vintage com contorno e sombra estilizada (Cooper Black / Egyptian Bold)\n- Animacao: nenhuma · legendas: None\n- Motion graphics: -\n\n## Pos\n- Efeitos: textura de papel fotografico impresso · VFX: None\n- LUT sugerida: Vintage 60s Kodachrome Print · sound design: masterizacao analogica original de fita magnetica\n\n## Narrativa\n- Gancho (3s): Riff iconico de guitarra distorcida que inicia a faixa imediatamente.\n- Estrutura: linear musical baseada na cancao completa · arco: crescendo energetico partindo da introducao ate os refroes e solo eletrico, encerrando em fade out\n- CTA: None\n\n## Refazer semelhante\n\n**Música** (Suno/Udio — cole como está):\n> Energetic late 1960s hard rock track at 146 BPM in E major. Features raw overdrive guitar riffs, punchy acoustic drums, driving bassline, gritty Hammond organ chords, and rebellious raspy male rock vocals. Fast-paced open-highway road trip feel building to an anthemic chorus.\n\nNegativo: `modern synths, electronic beats, autotune, pop production, trap drums, clean digital sound`\n\n**Clipe** (o trecho mais forte, para gerador de vídeo):\n> Vintage 1960s rock band members standing outdoors in desert highway, dressed in psychedelic shirts, medium wide shot eye level, slow steadycam push-in, 35mm lens vintage anamorphic bokeh, harsh afternoon sunlight with warm lens flares, palette #E8E6E3 #1D1919 #B24C3B, Kodachrome film stock heavy grain halation, 60s route 66 road, 4s duration.\n\n**No bot, de uma vez:**\n```\nmusicavideo: Energetic late 1960s hard rock track at 146 BPM in E major. Features raw overdrive guitar riffs, punchy acoustic drums, driving bassline, gritty Hammond organ chords, and rebellious raspy male rock vocals. Fast-paced open-highway road trip feel building to an anthemic chorus.\n```\n\n## Como refazer (dificuldade: facil)\n- Equipamento: camera digital ou celular, computador com software de edicao\n1. Digitalizar ou importar a arte original da capa do album em alta resolucao.\n2. Criar projeto de video na resolucao 1080x1080 em formato 1:1.\n3. Importar o arquivo de audio masterizado da faixa original.\n4. Ajustar a duracao da imagem estatica para coincidir com a duracao total da faixa (212s).\n5. Exportar com codec H.264 e audio descompactado AAC/PCM.\n\n## Prompts p/ gerador de video (5 cenas)\n\n### Cena 1 · 00:00–00:14 · ~14s — Abertura e Riff de Entrada\n> Vintage chopper motorcycle starting engine on cracked desert road, close up low angle, static camera with subtle vibration, 35mm lens f/2.8 shallow depth of field, golden hour direct sun, warm palette #E8E6E3 #A5733A #1D1919, heavy 16mm film grain and lens flare, empty California highway backdrop, 4s duration.\n\nNegativo: `modern vehicles, digital look, CGI, high saturation, smooth gimbal`\n\n### Cena 2 · 00:14–01:06 · ~52s — Verso na Estrada\n> Biker in leather vest speeding down desert highway on vintage motorcycle, medium shot side tracking, smooth tracking shot matching bike speed, 50mm lens natural depth, bright midday harsh sun, palette #A5733A #535971 #1D1919, 1960s Technicolor tone with film dust, vast open desert plains, 5s duration.\n\nNegativo: `modern asphalt, contemporary buildings, oversaturated, digital stabilization`\n\n### Cena 3 · 01:06–01:33 · ~27s — Refrao Born To Be Wild\n> Group of 1960s rock musicians performing intensely in open arid landscape, wide shot low angle looking up, dynamic handheld camera slow push, 28mm wide vintage lens, high contrast sunset backlighting, rich palette #B24C3B #78222E #1D1919, warm halation and Kodachrome grain, dust clouds in sunset desert, 4s duration.\n\nNegativo: `modern concert stage, LED screens, pristine digital look, modern clothing`\n\n### Cena 4 · 01:33–02:09 · ~36s — Solo Instrumental de Orgao e Guitarra\n> Electric guitar player passionately soloing with hands moving on fretboard, close up angled Dutch tilt, fast whip pan and push in, 85mm lens creamy bokeh, flickering warm studio stage light with smoke, palette #B24C3B #A5733A #1D1919, 35mm vintage film stock contrasty, smoky psychedelic venue interior, 4s duration.\n\nNegativo: `modern instruments, clean lighting, 4k digital sharpness, calm movement`\n\n### Cena 5 · 02:09–03:32 · ~83s — Climax Final e Fade Out\n> Vintage chopper motorcycle riding away toward horizon into setting sun, extreme wide shot eye level, slow locked-off static framing, 50mm lens deep focus, deep orange sunset rim light, palette #78222E #A5733A #1D1919, retro vintage print scan look with authentic film grain, vanishing point on endless road, 5s duration.\n\nNegativo: `zoom in, fast cuts, digital artifacts, modern traffic, neon colors`\n\nReferencias: Easy Rider (Dennis Hopper, 1969), Woodstock (Michael Wadleigh, 1970), Capa de album Dunhill Records, Fotografia psicodelica anos 60, Estetica Biker B-Movie anos 60\nTags: steppenwolf, born to be wild, hard rock, anos 60, capa de album, rock classico, audio track, psicodelico, vintage, biker rock\n"
+  },
+  {
+   "fonte": "analisevideo",
+   "slug": "journey-don-t-stop-believin-official-audio",
+   "titulo": "Journey - Don't Stop Believin' (Official Audio)",
+   "quando": "2026-09-08T02:28:41",
+   "url": "https://www.youtube.com/watch?v=1k8craCGpgs",
+   "canal": "journey",
+   "duracao_s": 250,
+   "tipo": "official audio",
+   "resumo": "Vídeo no formato de áudio oficial estático apresentando a arte clássica da capa do álbum 'Escape' (1981). A ilustração exibe uma nave espacial em formato de escaravelho dourado rompendo uma esfera planetária no espaço. A imagem permanece congelada durante toda a execução da faixa musical.",
+   "look": "ilustração sci-fi oitentista em aerógrafo",
+   "paleta": [
+    "#0b1633",
+    "#2c6ca4",
+    "#d5e56d",
+    "#d14b3d",
+    "#f8d575",
+    "#0a0a10"
+   ],
+   "movimentos": [
+    "estatico"
+   ],
+   "ritmo": "lento",
+   "cortes_por_minuto": 0,
+   "musica": "Rock",
+   "bpm": 119,
+   "mood": "nostálgico, triunfante e inspirador",
+   "tags": [
+    "journey",
+    "dont stop believin",
+    "escape album",
+    "arena rock",
+    "anos 80",
+    "audio oficial",
+    "capa estatica",
+    "sci fi vintage",
+    "aerografo",
+    "classic rock"
+   ],
+   "referencias": [
+    "Stanley Mouse (ilustrador do álbum Escape)",
+    "Roger Dean (capas conceituais de rock)",
+    "Estética Sci-Fi Heavy Metal dos anos 80",
+    "Arte aerografada clássica de arena rock"
+   ],
+   "video": null,
+   "doc": "# analisevideo — Journey - Don't Stop Believin' (Official Audio)\nFonte: https://www.youtube.com/watch?v=1k8craCGpgs\nDuracao: 250s · tipo: official audio · confianca: 0.98\n\nVídeo no formato de áudio oficial estático apresentando a arte clássica da capa do álbum 'Escape' (1981). A ilustração exibe uma nave espacial em formato de escaravelho dourado rompendo uma esfera planetária no espaço. A imagem permanece congelada durante toda a execução da faixa musical.\n\n## Fotografia\n- Paleta: #0b1633, #2c6ca4, #d5e56d, #d14b3d, #f8d575, #0a0a10\n- Luz: iluminação ilustrativa com forte backlighting de propulsão (brilho de propulsão e nebulosa cósmica)\n- Cor: fria com realces quentes · contraste alto · look ilustração sci-fi oitentista em aerógrafo\n- Lente/DOF: não aplicável · infinita (ilustração 2D plana)\n- Textura: textura de aerógrafo e impressão gráfica vintage\n\n## Camera (bloco a bloco)\n- 00:00–04:10 · geral · estatico (nula) · nivel — Quadro estático exibindo a capa do álbum com pillarboxing preto lateral\n\n## Montagem\n- 0 cortes · 0/min · ritmo lento\n- Transicoes: -\n- match cut: False · jump cut: False · corte no beat: False\n- Velocidade: False\n\n## Trilha e som\n- Musica: True · Rock/Arena Rock / Classic Rock · ~119 bpm · Mi maior\n- Instrumentacao: piano, baixo elétrico, bateria, guitarra elétrica, vocal solo, backing vocals\n- Mood/energia: nostálgico, triunfante e inspirador · alta\n- SFX: -\n- Estrutura: intro 00:00-00:17, verso 1 00:18-00:48, verso 2 00:49-01:19, pré-refrão 01:20-01:54, verso 3 01:55-02:30, pré-refrão 02:31-03:04, solo de guitarra 03:05-03:22, refrão final 03:23-04:00, fade out 04:01-04:10\n- Mixagem: Mixagem analógica clássica polida, voz límpida e presente em destaque sobre piano percussivo e guitarras abertas no estéreo. · sincronia: Nenhuma, imagem estática independente.\n\n**Prompt de musica (Suno/Udio):**\n```\nClassic 1980s arena rock anthem, 119 BPM, E major. Driving staccato piano intro expanding into energetic drums, melodic bassline, soaring expressive male tenor lead vocals, roaring distorted rock guitars, and an explosive uplifting chorus.\n```\nNegativo: `electronic, hip hop, modern pop, autotune, lo-fi, acoustic folk, ambient`\n\n## Texto e grafismo\n- Tipografia: logotipo estilizado e lettering retrofuturista (Custom sci-fi lettering oitentista)\n- Animacao: nenhuma · legendas: nenhuma\n- Motion graphics: -\n\n## Pos\n- Efeitos: - · VFX: None\n- LUT sugerida: Vibrant 80s Print Film Emulation · sound design: master de áudio estéreo original de estúdio\n\n## Narrativa\n- Gancho (3s): Reconhecimento instantâneo da icônica arte da capa e do riff de piano.\n- Estrutura: linear musical com elemento visual inalterado · arco: construção dinâmica musical da calmaria ao clímax triunfante\n- CTA: nenhum\n\n## Refazer semelhante\n\n**Música** (Suno/Udio — cole como está):\n> Classic 1980s arena rock anthem, 119 BPM, E major. Driving staccato piano intro expanding into energetic drums, melodic bassline, soaring expressive male tenor lead vocals, roaring distorted rock guitars, and an explosive uplifting chorus.\n\nNegativo: `electronic, hip hop, modern pop, autotune, lo-fi, acoustic folk, ambient`\n\n**Clipe** (o trecho mais forte, para gerador de vídeo):\n> A metallic gold scarab spaceship breaking through a cracked glowing sphere into deep space, leaving vibrant magenta and orange exhaust flames. Medium wide shot, static locked-off frame, vintage anamorphic rendering, dramatic inner glow backlighting, deep space blue #0b1633, retro 1980s airbrush sci-fi illustration texture with fine film grain, cosmic environment, 50s duration.\n\n**No bot, de uma vez:**\n```\nmusicavideo: Classic 1980s arena rock anthem, 119 BPM, E major. Driving staccato piano intro expanding into energetic drums, melodic bassline, soaring expressive male tenor lead vocals, roaring distorted rock guitars, and an explosive uplifting chorus.\n```\n\n## Como refazer (dificuldade: facil)\n- Equipamento: software de edição de vídeo (Premiere, DaVinci ou CapCut), arquivo da arte estática, arquivo master de áudio\n1. Importar o arquivo de áudio da música para a linha do tempo.\n2. Importar a ilustração da capa do álbum em alta resolução.\n3. Criar uma sequência de vídeo 16:9 em 1080p a 24fps.\n4. Ajustar a arte centralizada com preenchimento lateral preto.\n5. Estender a duração da imagem estática para coincidir perfeitamente com os 04:10 de áudio.\n6. Adicionar fade in e fade out de vídeo/áudio nas pontas se desejado.\n7. Exportar em codec H.264.\n\n## Prompts p/ gerador de video (5 cenas)\n\n### Cena 1 · 00:00–00:48 · ~48s — Abertura - O Despertar no Espaço\n> Golden scarab spaceship preparing to launch inside an energy sphere in deep space. Medium shot, eye-level, slow subtle camera drift, 50mm clean DOF, soft internal rim lighting, palette of navy #0b1633 and pale gold #f8d575, retro sci-fi airbrush look with delicate grain, dark starfield background, 48s duration.\n\nNegativo: `shaky camera, modern 3d render, low resolution, photorealism, distortion`\n\n### Cena 2 · 00:48–01:40 · ~52s — Desenvolvimento - A Fratura da Esfera\n> Spherical crystalline shell cracking apart as a gold bio-mechanical beetle emerges. Wide shot, low-angle, slow forward push, 35mm deep focus, bright neon core lighting bursting outward, rich teal #2c6ca4 and warm amber #d5e56d, 1980s fantasy poster finish with subtle halation, outer space setting, 52s duration.\n\nNegativo: `blur, jerky motion, oversaturation, cgi artifacts, washed out colors`\n\n### Cena 3 · 01:40–02:40 · ~60s — Virada - A Propulsão Cósmica\n> Scarab vessel accelerating forward firing intense red and gold thruster beams through shattered fragments. Medium wide, dynamic upward tilt, steady tracking pace, vintage anamorphic lens with horizontal flares, dramatic rear backlighting, scarlet #d14b3d and cyan #2c6ca4, classic vinyl cover art texture, nebula field, 60s duration.\n\nNegativo: `fast cuts, modern hyperrealism, monochrome, dark muddy shadows`\n\n### Cena 4 · 02:40–03:22 · ~42s — Pico - O Solo de Energia\n> Metallic scarab vessel soaring triumphantly amid exploding cosmic shards and brilliant radiant trails. Close-up on ship wings, low-angle hero perspective, static locked view with floating debris, 85mm shallow focus, blinding white and crimson engine light, fiery gold #f8d575 and deep void #0a0a10, retro synthwave grain aesthetic, cosmic rift background, 42s duration.\n\nNegativo: `flat lighting, modern digital clean look, desaturated, jitter`\n\n### Cena 5 · 03:22–04:10 · ~48s — Fechamento - Voo Infinito\n> Scarab spaceship journeying toward distant starry horizons leaving an expansive beam across the galaxy. Extreme wide shot, eye-level, gentle slow zoom-out, 24mm wide angle, glowing trailing engine light illuminating deep cosmos, midnight blue #0b1633 and vibrant red #d14b3d, 1980s printed illustration style with soft grain fade, endless starry space, 48s duration.\n\nNegativo: `abrupt motion, modern digital glossy look, low contrast, noise artifacts`\n\nReferencias: Stanley Mouse (ilustrador do álbum Escape), Roger Dean (capas conceituais de rock), Estética Sci-Fi Heavy Metal dos anos 80, Arte aerografada clássica de arena rock\nTags: journey, dont stop believin, escape album, arena rock, anos 80, audio oficial, capa estatica, sci fi vintage, aerografo, classic rock\n"
+  },
+  {
+   "fonte": "analisevideo",
+   "slug": "569k-views-22k-reactions-ravenstrikex-el-dorado-",
+   "titulo": "569K views · 22K reactions | RavenstrikeX - El Dorado Rave , part 1 A high-energy EDM rave music video about finding your inner gold. El Dorado becomes a massive golden festival world filled with wild crowds, ocean stages, fire, water, lights, dancing, and unstoppable energy. The song is about rising from pressure, losing control in the music, and realizing that the real treasure is already inside you. #ElDoradoRave #EDM #RaveMusic #FestivalMusic #DanceMusic #ElectronicMusic #ClubMusic #GoldenRave #MusicVideo #RaveFestival #EDMDrop #FestivalVibes #FemaleVocals #DanceAnthem #RavenstrikeX | RavenstrikeX",
+   "quando": "2026-09-05T07:38:49",
+   "url": "https://www.facebook.com/share/v/1DM81rxbpi/",
+   "canal": "RavenstrikeX",
+   "duracao_s": 116,
+   "tipo": "clipe musical",
+   "resumo": "Clipe de festival EDM de alta energia com estética dourada inspirada em El Dorado. Alterna performances vocais enérgicas em passarelas flutuantes, público em êxtase e efeitos pirotécnicos maciços. Visual hiperestilizado com estética híbrida de festival real e renderização gerada por IA.",
+   "look": "golden fantasy / festival rave glam",
+   "paleta": [
+    "#FFD700",
+    "#D4AF37",
+    "#FF8C00",
+    "#1C1C1C",
+    "#00E5FF",
+    "#FFFFFF"
+   ],
+   "movimentos": [
+    "crash-zoom",
+    "dolly-in",
+    "drone",
+    "gimbal",
+    "handheld",
+    "travelling"
+   ],
+   "ritmo": "acelerado",
+   "cortes_por_minuto": 35.1,
+   "musica": "EDM",
+   "bpm": 128,
+   "mood": "eufórico, triunfante, épico",
+   "tags": [
+    "musica eletronica",
+    "festival",
+    "rave",
+    "clipe musical",
+    "dourado",
+    "pirotecnia",
+    "edm",
+    "aftermovie",
+    "palco gigante",
+    "passarela"
+   ],
+   "referencias": [
+    "Tomorrowland Official Aftermovies",
+    "Steve Aoki & Dimitri Vegas live visuals",
+    "Beeple festival visuals",
+    "Estética videoclipe K-pop futurista"
+   ],
+   "video": null,
+   "doc": "# analisevideo — 569K views · 22K reactions | RavenstrikeX - El Dorado Rave , part 1 A high-energy EDM rave music video about finding your inner gold. El Dorado becomes a massive golden festival world filled with wild crowds, ocean stages, fire, water, lights, dancing, and unstoppable energy. The song is about rising from pressure, losing control in the music, and realizing that the real treasure is already inside you. #ElDoradoRave #EDM #RaveMusic #FestivalMusic #DanceMusic #ElectronicMusic #ClubMusic #GoldenRave #MusicVideo #RaveFestival #EDMDrop #FestivalVibes #FemaleVocals #DanceAnthem #RavenstrikeX | RavenstrikeX\nFonte: https://www.facebook.com/share/v/1DM81rxbpi/\nDuracao: 116s · tipo: clipe musical · confianca: 0.95\n\nClipe de festival EDM de alta energia com estética dourada inspirada em El Dorado. Alterna performances vocais enérgicas em passarelas flutuantes, público em êxtase e efeitos pirotécnicos maciços. Visual hiperestilizado com estética híbrida de festival real e renderização gerada por IA.\n\n## Fotografia\n- Paleta: #FFD700, #D4AF37, #FF8C00, #1C1C1C, #00E5FF, #FFFFFF\n- Luz: luz de palco intensa, canhões traseiros, rim light dourada e chamas (painéis LED de palco, moving heads, chamas pirotécnicas e luz solar)\n- Cor: quente (aprox. 3200K a 4000K predominante) · contraste alto · look golden fantasy / festival rave glam\n- Lente/DOF: 24mm a 35mm grande-angular · baixa a média\n- Textura: limpo digital com ligeiro bloom e halation nos brilhos\n\n## Camera (bloco a bloco)\n- 00:00–00:20 · medio · gimbal (rapida) · contra-plongee — Vocalista feminina interagindo com a passarela e a grade do público com pirotecnia ao fundo.\n- 00:21–00:37 · medio · handheld (dinamica) · nivel — Performance masculina de rap, cortes rápidos para público, palco de jaguar e mergulho na água.\n- 00:38–00:56 · geral · dolly-in (media) · contra-plongee — Desfile na passarela dourada, canhões de fumaça amarela e público pulando.\n- 00:57–01:18 · geral · drone (rapida) · birds-eye — DJ de jaqueta dourada, skate na passarela e visão aérea épica do mega-palco.\n- 01:19–01:39 · medio · travelling (suave) · nivel — Caminhada da vocalista em passarela molhada reflexiva com cortes subaquáticos estilizados.\n- 01:40–01:56 · close · crash-zoom (muito rapida) · nivel — Pintura corporal dourada, explosão de pó e fechamento no rosto em euforia no drop.\n\n## Montagem\n- 68 cortes · 35.1/min · ritmo acelerado\n- Transicoes: corte seco, whip-pan digital, flash frame\n- match cut: False · jump cut: True · corte no beat: True\n- Velocidade: True\n\n## Trilha e som\n- Musica: True · EDM/Festival Big Room / Dance Pop · ~128 bpm · F menor\n- Instrumentacao: lead synth supersaw, kick encorpado, baixo sub rolante, vocais femininos autotunados, vocais masculinos de rap\n- Mood/energia: eufórico, triunfante, épico · alta\n- SFX: risers de festival, white noise sweeps, impact boom, chamas pirotécnicas\n- Estrutura: 00:00-00:20 Hook vocal 1; 00:21-00:36 Rap verse 1; 00:37-00:55 Buildup e Drop; 00:56-01:18 Break com DJ e Rap verse 2; 01:19-01:39 Melodic bridge vocal; 01:40-01:56 Clímax / drop final.\n- Mixagem: Música e vocais em primeiro plano dominante, ruído da plateia estilizado integrado à master. · sincronia: altíssima sincronia rítmica com cuts, passos e pirotecnia no compasso\n\n**Prompt de musica (Suno/Udio):**\n```\nHigh-energy festival EDM anthem, 128 BPM, euphoric melodic female vocal hook contrasting with driving rhythmic male rap verses, massive supersaw synths, heavy sidechained sub bass, punchy 4-on-the-floor kick, epic brass stabs, stadium rave energy.\n```\nNegativo: `slow tempo, lo-fi, acoustic, melancholic, ambient, muddy mix`\n\n## Texto e grafismo\n- Tipografia: None (None)\n- Animacao: None · legendas: None\n- Motion graphics: -\n\n## Pos\n- Efeitos: bloom reforçado, motion blur artificial, flare anamórfico · VFX: Geração e síntese de vídeo por IA, extensões de público em larga escala e simulação de fluidos/fogo.\n- LUT sugerida: Warm Gold & Amber Festival Pop · sound design: Risers sintéticos acentuando viradas de câmera e impacto de chamas.\n\n## Narrativa\n- Gancho (3s): Close rápido da cantora interagindo com público fervoroso sob luzes douradas.\n- Estrutura: Alternância contínua de verso, passarela, público e clímax visual. · arco: Ascensão constante de celebração até explosão pirotécnica completa.\n- CTA: None\n\n## Refazer semelhante\n\n**Música** (Suno/Udio — cole como está):\n> High-energy festival EDM anthem, 128 BPM, euphoric melodic female vocal hook contrasting with driving rhythmic male rap verses, massive supersaw synths, heavy sidechained sub bass, punchy 4-on-the-floor kick, epic brass stabs, stadium rave energy.\n\nNegativo: `slow tempo, lo-fi, acoustic, melancholic, ambient, muddy mix`\n\n**Clipe** (o trecho mais forte, para gerador de vídeo):\n> Singer in gold streetwear walking reflective runway stage, medium shot low angle, smooth forward tracking camera, 28mm lens shallow DOF, warm stadium spotlights and fire blasts, gold and amber palette #FFD700 #1C1C1C, high energy glossy festival look with bloom, massive futuristic EDM stage background, 4 seconds.\n\n**No bot, de uma vez:**\n```\nmusicavideo: High-energy festival EDM anthem, 128 BPM, euphoric melodic female vocal hook contrasting with driving rhythmic male rap verses, massive supersaw synths, heavy sidechained sub bass, punchy 4-on-the-floor kick, epic brass stabs, stadium rave energy.\n```\n\n## Como refazer (dificuldade: dificil)\n- Equipamento: Câmera mirrorless 4K 60fps, Gimbal de 3 eixos, Lente 24-70mm f/2.8, Refletores LED RGB com tom âmbar, Software de IA generativa de vídeo ou VFX 3D\n1. Construir passarela reflexiva com iluminação cênica dourada e backlight potente.\n2. Figurino urbano customizado com detalhes em dourado metálico e óculos escuros.\n3. Filmar performances labiais dinâmicas com gimbal seguindo em velocidade rápida.\n4. Gravar takes de multidão pulando com luz estroboscópica quente.\n5. Gerar planos de palco monumental e efeitos de fumaça dourada via ferramentas de IA de vídeo.\n6. Montar com cortes rigorosamente marcados nos tempos fortes e viradas de bateria do EDM.\n7. Aplicar color grading saturando tons dourados (#FFD700) e aumentando o glow nos realces.\n\n## Prompts p/ gerador de video (6 cenas)\n\n### Cena 1 · 00:00–00:20 · ~4s — Abertura vocal na passarela\n> Female singer in futuristic gold streetwear singing into microphone, medium low-angle shot, rapid forward gimbal movement, 35mm lens soft background, intense golden stage strobes and fire bursts, palette #FFD700 #FF8C00 #1C1C1C, glossy digital look with subtle lens halation, giant festival crowd background at night, 4 seconds.\n\nNegativo: `static shot, dull lighting, low resolution, desaturated, blur`\n\n### Cena 2 · 00:21–00:37 · ~3s — Rap enérgico e palco jaguar\n> Male hip hop performer with sunglasses rapping intensely, medium close-up, dynamic handheld shake, 24mm wide angle, dramatic backlighting with giant golden jaguar stage totem expelling smoke, palette #D4AF37 #1C1C1C #FFFFFF, crisp cinematic grade with rich contrast, nocturnal mega rave stage, 3 seconds.\n\nNegativo: `dark, grainy, muddy colors, amateur framing, calm motion`\n\n### Cena 3 · 00:38–00:56 · ~4s — Caminhada triunfal e pó dourado\n> Female pop artist strutting forward on glossy runway, wide full body shot eye-level, smooth dolly-in camera, 35mm lens medium DOF, bright daylight festival sun with yellow smoke columns firing, palette #FFD700 #FFFFFF #D4AF37, vibrant festival grade with subtle glow, stadium cheering audience background, 4 seconds.\n\nNegativo: `slow motion, empty venue, cold tones, overexposed white`\n\n### Cena 4 · 00:57–01:18 · ~4s — Visão aérea do palco e DJ\n> Futuristic DJ in shiny metallic gold jacket mixing on stage console, wide shot birds-eye angle, descending drone camera movement, 24mm sharp focus, vibrant stadium LED screens and fire cannons firing, palette #FFD700 #FF8C00 #00E5FF, hyper-detailed commercial concert look, massive arena crowd background, 4 seconds.\n\nNegativo: `foggy, underexposed, amateur footage, glitch, distorted faces`\n\n### Cena 5 · 01:19–01:39 · ~4s — Passarela reflexiva e transição aquática\n> Singer walking across wet reflective runway with swimmers submerged beneath clear stage pool, medium tracking shot, slow continuous pan, 50mm cinematic DOF, soft ambient neon and golden spotlights, palette #FFD700 #00E5FF #1C1C1C, surreal dreamlike grade with soft water reflections, night festival venue, 4 seconds.\n\nNegativo: `flat colors, low lighting, choppy motion, pixelated artifacts`\n\n### Cena 6 · 01:40–01:56 · ~3s — Clímax de estátua dourada e explosão\n> Model completely covered in liquid gold body paint smiling, extreme close-up to medium shot, rapid crash zoom, 50mm shallow focus, blinding pyrotechnic bursts and golden glitter rain, palette #FFD700 #D4AF37 #FFFFFF, ultra-sharp luxury glow aesthetic, ecstatic rave festival background, 3 seconds.\n\nNegativo: `matte texture, gray skin, washed out, low contrast, stillness`\n\nReferencias: Tomorrowland Official Aftermovies, Steve Aoki & Dimitri Vegas live visuals, Beeple festival visuals, Estética videoclipe K-pop futurista\nTags: musica eletronica, festival, rave, clipe musical, dourado, pirotecnia, edm, aftermovie, palco gigante, passarela\n"
+  },
+  {
+   "fonte": "analisevideo",
+   "slug": "32k-views-1-9k-reactions-the-sea-calls-to-valhal",
+   "titulo": "150K views · 7.8K reactions | The Sea Calls to Valhalla - Raven Astrid - Viking Song Inspired by “My Mother Told Me” | Raven Astrid Reels",
+   "quando": "2026-09-04T23:59:08",
+   "url": "https://www.facebook.com/share/r/19HzkmEH1E/",
+   "canal": "Raven Astrid Reels",
+   "duracao_s": 21,
+   "tipo": "clipe musical",
+   "resumo": "Performance musical de estetica cinematico-futurista com tematica viking em palco de arena. A cantora se apresenta com traje branco bordado sob iluminacao azulada e feixes de neon, intercalada por reacoes do publico no escuro.",
+   "look": "cinematic sci-fi arena / cold teal & crisp white",
+   "paleta": [
+    "#0a192f",
+    "#1e3a8a",
+    "#f8fafc",
+    "#94a3b8",
+    "#d97706",
+    "#111827"
+   ],
+   "movimentos": [
+    "dolly-in",
+    "dolly-out",
+    "estatico",
+    "pan"
+   ],
+   "ritmo": "medio",
+   "cortes_por_minuto": 31.4,
+   "musica": "nordic folk pop",
+   "bpm": 85,
+   "mood": "epico, contemplativo, heroico",
+   "tags": [
+    "nordic folk",
+    "clipe musical",
+    "show de arena",
+    "viking aesthetic",
+    "iluminacao neon",
+    "cinema sci fi",
+    "reels viral",
+    "producao musical",
+    "color grading azul"
+   ],
+   "referencias": [
+    "Aurora (Live concert aesthetics)",
+    "Eurovision Song Contest stage production",
+    "Vikings (trilha e caracterizacao)",
+    "Tron Legacy (iluminacao geometrica de neon)"
+   ],
+   "video": null,
+   "doc": "# analisevideo — 150K views · 7.8K reactions | The Sea Calls to Valhalla - Raven Astrid - Viking Song Inspired by “My Mother Told Me” | Raven Astrid Reels\nFonte: https://www.facebook.com/share/r/19HzkmEH1E/\nDuracao: 21s · tipo: clipe musical · confianca: 0.95\n\nPerformance musical de estetica cinematico-futurista com tematica viking em palco de arena. A cantora se apresenta com traje branco bordado sob iluminacao azulada e feixes de neon, intercalada por reacoes do publico no escuro.\n\n## Fotografia\n- Paleta: #0a192f, #1e3a8a, #f8fafc, #94a3b8, #d97706, #111827\n- Luz: key frontal suave, rim lights azuis/cian intensos e feixes verticais cenograficos de contra (canhoes de luz de arena, tubos LED verticais, spots de recorte)\n- Cor: fria (~6500K) com pontuais quentes (~3200K) no publico · contraste alto · look cinematic sci-fi arena / cold teal & crisp white\n- Lente/DOF: 50mm a 85mm nos closes, 24mm no geral · curta nos planos medios e closes; profunda no plano geral\n- Textura: limpo e digital com sutil difusao nos halos de luz\n\n## Camera (bloco a bloco)\n- 00:00–00:01 · geral · estatico (parado) · nivel — Visao frontal simetrica do palco de arena com plateia em contra-luz.\n- 00:01–00:03 · medio · estatico (parado) · nivel — Cantora segurando microfone com tubos de LED ao fundo.\n- 00:03–00:04 · medio · pan (lenta) · nivel — Enquadramento levemente lateral em perfil 3/4.\n- 00:05–00:06 · close · dolly-in (sutil) · nivel — Foco nos olhos e boca ao microfone com fundo desfocado.\n- 00:06–00:07 · medio · estatico (parado) · nivel — Plano de corpo quase inteiro no centro da iluminacao vertical.\n- 00:08–00:10 · close · estatico (parado) · contra-plongee — Mulher na plateia olhando extasiada para cima sob luz quente.\n- 00:11–00:12 · geral · dolly-out (media) · plongee — Abertura mostrando linhas geometricas do piso do palco.\n- 00:13–00:13 · medio · estatico (parado) · contra-plongee — Angulo baixo heroico com fundo escuro.\n- 00:14–00:15 · medio · estatico (parado) · nivel — Gesto expressivo cantando com iluminacao neon azul lateral.\n- 00:16–00:18 · medio · estatico (parado) · nivel — Corpo inteiro da cantora em pe cantando no palco.\n- 00:19–00:20 · close · estatico (parado) · contra-plongee — Reacao do publico cantando emocionada.\n- 00:20–00:21 · close · estatico (parado) · nivel — Close final no rosto com trancas viking e olhar direto.\n\n## Montagem\n- 11 cortes · 31.4/min · ritmo medio\n- Transicoes: corte seco\n- match cut: False · jump cut: False · corte no beat: True\n- Velocidade: False\n\n## Trilha e som\n- Musica: True · nordic folk pop/cinematic viking pop / chant · ~85 bpm · D minor\n- Instrumentacao: female lead vocal, war drums / taikos, drone bass, string pads, backing choir\n- Mood/energia: epico, contemplativo, heroico · media\n- SFX: plateia distante, reverb de arena\n- Estrutura: estrofe 00:00-00:10, refrão crescendo 00:11-00:21\n- Mixagem: vocal principal cristalino e frontal em destaque absoluto; bumbo e tambores graves ancorando a base; reverbs longos dando senso de estadio · sincronia: lip-sync preciso acompanhado pelas batidas nos cortes\n\n**Prompt de musica (Suno/Udio):**\n```\nNordic cinematic folk pop song, 85 BPM, D minor. Powerful female lead vocal chanting, heavy orchestral tribal war drums, epic deep sub-bass, atmospheric acoustic ambient pads and ethereal choir. Haunting, courageous and anthemic mood for a large arena fantasy live show.\n```\nNegativo: `edm, trap beat, acoustic guitar strumming, distorted rock, lo-fi, happy upbeat, playful`\n\n## Texto e grafismo\n- Tipografia: None (None)\n- Animacao: None · legendas: None\n- Motion graphics: -\n\n## Pos\n- Efeitos: lens flare sutil, glow difuso em leds · VFX: cenografia digital sintetica de arena futurista gerada por IA\n- LUT sugerida: Clean Sci-Fi Teal & Crisp Highlights · sound design: ambiencia de reverb cavernoso simulando acustica de estadio\n\n## Narrativa\n- Gancho (3s): Impacto visual monumental de palco de arena e entrada imediata da voz\n- Estrutura: Alternancia ritmica entre a cantora no palco e o publico imerso · arco: Contemplacao inicial intimista que explode na grandeza do refrão\n- CTA: nenhum\n\n## Refazer semelhante\n\n**Música** (Suno/Udio — cole como está):\n> Nordic cinematic folk pop song, 85 BPM, D minor. Powerful female lead vocal chanting, heavy orchestral tribal war drums, epic deep sub-bass, atmospheric acoustic ambient pads and ethereal choir. Haunting, courageous and anthemic mood for a large arena fantasy live show.\n\nNegativo: `edm, trap beat, acoustic guitar strumming, distorted rock, lo-fi, happy upbeat, playful`\n\n**Clipe** (o trecho mais forte, para gerador de vídeo):\n> Viking pop singer performing on a futuristic arena stage, close-up centered eye-level, subtle dolly in, 85mm portrait lens shallow depth of field, cool neon vertical blue pillars and cold backlight (#0a192f, #1e3a8a, #f8fafc), cinematic crisp grade with subtle glow, dark hazy stadium atmosphere, 3 seconds.\n\n**No bot, de uma vez:**\n```\nmusicavideo: Nordic cinematic folk pop song, 85 BPM, D minor. Powerful female lead vocal chanting, heavy orchestral tribal war drums, epic deep sub-bass, atmospheric acoustic ambient pads and ethereal choir. Haunting, courageous and anthemic mood for a large arena fantasy live show.\n```\n\n## Como refazer (dificuldade: dificil)\n- Equipamento: Camera mirrorless 4K, Lente 85mm f/1.8, Tubos LED verticais (Nanlite/Astera), Maquina de haze/fumaca, Microfone dinamico de palco\n1. Configurar tubos LED verticais em tom azul frio (#1e3a8a) atras da modelo.\n2. Iluminar a vocalista com softbox difusa frontal e rim light forte vindo de tras.\n3. Aplicar nevoa cenografica densa para destacar os raios de luz volumetricos.\n4. Posicionar a modelo com figurino e penteado trançado nordico/futurista com microfone.\n5. Gravar planos gerais simetricos, seguidos de closes expressivos na lente 85mm.\n6. Gravar planos de figurantes em ambiente escuro com spot direcional quente de recorte.\n7. Montar com cortes no beat marcante do tambor tribal mantendo ritmo constante.\n\n## Prompts p/ gerador de video (6 cenas)\n\n### Cena 1 · 00:00–00:02 · ~2s — Abertura Monumental do Palco\n> Female pop singer in white futuristic leather standing on a grand arena stage, wide symmetrical wide shot at eye-level, static camera, 24mm deep focus, bright white searchlights and vertical blue light rays beaming through dense haze (#0a192f, #f8fafc), cinematic sci-fi look, massive crowd silhouette in foreground, 2 seconds.\n\nNegativo: `blurry, low resolution, daylight, empty stage, cartoon, saturation errors`\n\n### Cena 2 · 00:02–00:05 · ~3s — Close-up Cantora Viking\n> Blonde Nordic singer with braided hair holding a microphone singing passionately, medium close-up shot, static camera, 85mm lens shallow depth of field, cool key light on face with strong vertical cyan neon tubes behind (#1e3a8a, #f8fafc, #94a3b8), crisp digital cinema texture, sci-fi concert hall interior, 3 seconds.\n\nNegativo: `flat lighting, distorted hands, out of focus, motion blur, daylight`\n\n### Cena 3 · 00:05–00:08 · ~3s — Super Close no Olhar\n> Viking female singer face closeup singing into wireless microphone, eye-level angle, slow micro zoom in, 105mm macro portrait lens, sharp rim light sculpting facial features with deep blue haze background (#0a192f, #f8fafc), polished cinematic grade with subtle bloom, stage concert smoke, 3 seconds.\n\nNegativo: `noise, pixelation, bad anatomy, deformed eyes, extra fingers`\n\n### Cena 4 · 00:08–00:11 · ~3s — Reacao Emocionada da Plateia\n> Young woman in dark concert audience looking upwards in admiration, low-angle close-up, static camera, 50mm f/1.4 soft background bokeh, warm amber directional spotlight on face surrounded by deep shadows (#d97706, #111827), natural film grain texture, crowded arena venue at night, 3 seconds.\n\nNegativo: `overexposed, cold blue light, daylight, CGI look, blurry face`\n\n### Cena 5 · 00:11–00:15 · ~4s — Plano Heroico de Palco\n> Nordic singer in full white outfit standing powerfully on glowing geometric stage, low-angle full shot, slow camera crane up, 35mm lens medium depth of field, dramatic backlighting beams and vertical glowing architectural structures (#1e3a8a, #0a192f, #ffffff), futuristic high-contrast concert grade, arena interior, 4 seconds.\n\nNegativo: `shaky camera, washed out colors, amateur look, overexposed highlights`\n\n### Cena 6 · 00:15–00:21 · ~6s — Climax e Fechamento\n> Blonde braided singer looking into camera singing final crescendo, tight medium close-up, static framing, 85mm f/1.8 lens, vibrant blue rim lighting and vertical neon pillars with soft atmosphere haze (#1e3a8a, #f8fafc, #0a192f), clean high-definition music video aesthetics, grand stage backdrop, 6 seconds.\n\nNegativo: `deformed mouth, bad lip sync, desaturated, grainy low-res`\n\nReferencias: Aurora (Live concert aesthetics), Eurovision Song Contest stage production, Vikings (trilha e caracterizacao), Tron Legacy (iluminacao geometrica de neon)\nTags: nordic folk, clipe musical, show de arena, viking aesthetic, iluminacao neon, cinema sci fi, reels viral, producao musical, color grading azul\n"
+  },
+  {
+   "fonte": "analisevideo",
+   "slug": "1m-views-37k-reactions-ravenstrikex-cringe-in-my",
+   "titulo": "1M views · 37K reactions | RavenstrikeX - Cringe in My Head Cringe in My Head is a high-energy EDM rave anthem about living loud, feeling young inside, and finding your people in the chaos. The music video takes place in a futuristic underground rave world filled with graffiti, acid colors, extreme sports, wild dancers, lasers, smoke, fireworks, and nonstop festival energy. It is about being weird, emotional, free, and fully alive for one unforgettable night. #EDM #Rave #DanceMusic #ElectronicMusic #RavenstrikeX #CringeInMyHead #FestivalMusic #ClubMusic #BassMusic #UndergroundRave #ExtremeSports #Skatepark #GraffitiStyle #YouthEnergy #MusicVideo | RavenstrikeX",
+   "quando": "2026-09-03T00:54:35",
+   "url": "https://www.facebook.com/share/v/19NCXa6GMN/",
+   "canal": "RavenstrikeX",
+   "duracao_s": 166,
+   "tipo": "clipe musical",
+   "resumo": "Videoclipe musical de EDM em estética futurista cyberpunk e rave party. A produção mescla elementos de esportes radicais como skate, patins e BMX em uma megaestrutura de festival com público massivo sob um céu cósmico com buraco negro. Os visuais combinam estética neon Y2K, cores pastéis ácidas e iluminação de arena de show eletrônico gerados por IA.",
+   "look": "cyberpunk festivo neon pastel com céu astronômico",
+   "paleta": [
+    "#0d0b26",
+    "#ff2a85",
+    "#00e5ff",
+    "#f4e04d",
+    "#ffffff",
+    "#8b3aff"
+   ],
+   "movimentos": [
+    "dolly-out",
+    "gimbal",
+    "handheld",
+    "orbital",
+    "pan",
+    "travelling"
+   ],
+   "ritmo": "acelerado",
+   "cortes_por_minuto": 34.3,
+   "musica": "Electronic",
+   "bpm": 138,
+   "mood": "eufórico, nostálgico, festivo e rebelde",
+   "tags": [
+    "videoclipe",
+    "EDM",
+    "rave",
+    "skatepark",
+    "cyberpunk",
+    "neon",
+    "festival",
+    "ia generativa",
+    "esportes radicais",
+    "pirotecnia"
+   ],
+   "referencias": [
+    "Estética Tomorrowland / EDC Festival stage design",
+    "Estilo Y2K Cyberpunk esportivo",
+    "Videoclipes pop eletrônicos da era LMFAO e The Black Eyed Peas",
+    "Cultura visual de esportes radicais dos X Games",
+    "Arte generativa digital estilo Runway Gen-3 / Kling"
+   ],
+   "video": null,
+   "doc": "# analisevideo — 1M views · 37K reactions | RavenstrikeX - Cringe in My Head Cringe in My Head is a high-energy EDM rave anthem about living loud, feeling young inside, and finding your people in the chaos. The music video takes place in a futuristic underground rave world filled with graffiti, acid colors, extreme sports, wild dancers, lasers, smoke, fireworks, and nonstop festival energy. It is about being weird, emotional, free, and fully alive for one unforgettable night. #EDM #Rave #DanceMusic #ElectronicMusic #RavenstrikeX #CringeInMyHead #FestivalMusic #ClubMusic #BassMusic #UndergroundRave #ExtremeSports #Skatepark #GraffitiStyle #YouthEnergy #MusicVideo | RavenstrikeX\nFonte: https://www.facebook.com/share/v/19NCXa6GMN/\nDuracao: 166s · tipo: clipe musical · confianca: 0.95\n\nVideoclipe musical de EDM em estética futurista cyberpunk e rave party. A produção mescla elementos de esportes radicais como skate, patins e BMX em uma megaestrutura de festival com público massivo sob um céu cósmico com buraco negro. Os visuais combinam estética neon Y2K, cores pastéis ácidas e iluminação de arena de show eletrônico gerados por IA.\n\n## Fotografia\n- Paleta: #0d0b26, #ff2a85, #00e5ff, #f4e04d, #ffffff, #8b3aff\n- Luz: luzes de palco com canhões móveis, lasers frontais, LEDs neon embutidos e pirotecnia de borda (painéis LED de arena, holofotes estroboscópicos, lasers e labaredas)\n- Cor: fria balanceada por neons saturados e pirotecnia quente · contraste alto · look cyberpunk festivo neon pastel com céu astronômico\n- Lente/DOF: grande-angular 16mm a 24mm com distorção periférica evidente · moderada a ampla com nitidez de cenário e desfoque pontual de plateia\n- Textura: limpo digital com leve difusão glow nos pontos de alta intensidade\n\n## Camera (bloco a bloco)\n- 00:00–00:18 · medio · gimbal (rapida) · nivel — Apresentação dos vocalistas no palco e transições para a rampa de skate.\n- 00:18–00:37 · geral · travelling (moderada) · contra-plongee — DJ em destaque seguido de skatistas manobrando em curvas neon.\n- 00:37–01:05 · medio · orbital (media) · nivel — Patinadores e ciclistas no halfpipe alternando com planos da plateia e vocalista.\n- 01:05–01:43 · close · handheld (rapida) · nivel — Cantores em performance próxima ao microfone intercalados por patins deslizando em corrimãos.\n- 01:43–02:18 · geral · pan (media) · contra-plongee — Tomadas amplas da megaestrutura com labaredas, fumaça e manobras nos bowls.\n- 02:18–02:46 · geral · dolly-out (moderada) · contra-plongee — Clímax da faixa com o duo vocal dançando sob fogos e público celebrando.\n\n## Montagem\n- 95 cortes · 34.3/min · ritmo acelerado\n- Transicoes: corte seco, whip pan, flash de luz\n- match cut: False · jump cut: False · corte no beat: True\n- Velocidade: True\n\n## Trilha e som\n- Musica: True · Electronic/Eurodance / Pop EDM / Hands Up · ~138 bpm · A menor\n- Instrumentacao: supersaw leads, four-on-the-floor kick, sub bass, hi-hats abertos, vocais duplos masculino e feminino autotunados\n- Mood/energia: eufórico, nostálgico, festivo e rebelde · alta\n- SFX: impact risers, white noise sweeps, sparks sound fx\n- Estrutura: Intro 00:00-00:17, Verso 1 00:17-00:36, Pre-Chorus 00:36-00:54, Drop 1 00:54-01:14, Verso 2 01:14-01:36, Pre-Chorus 2 01:36-02:02, Drop 2 02:02-02:40, Final 02:40-02:46\n- Mixagem: Vocais pop em primeiro plano com compressão acentuada sobre base EDM de graves pesados e sintetizadores estéreo amplos. · sincronia: Edição estritamente amarrada aos tempos fortes da bateria e aos drops musicais.\n\n**Prompt de musica (Suno/Udio):**\n```\nHigh-energy 2000s festival EDM anthem, 138 bpm, A minor, pumping sidechain kicks, bright supersaw synth leads, dual energetic male and female vocals, euphoric build-ups and festival drops, rebellious youth rave theme.\n```\nNegativo: `acoustic, slow tempo, lofi, dark ambient, distortion, low energy`\n\n## Texto e grafismo\n- Tipografia: grafite urbano estilizado e tipografia esportiva em jaquetas e cenografia (Display / Graffiti Sans)\n- Animacao: None · legendas: None\n- Motion graphics: branding 'RavenstrikeX' integrado nos painéis e balões cenográficos\n\n## Pos\n- Efeitos: glow bloom, faíscas digitais nas rodas, speed ramps · VFX: céu astronômico gerado com buraco negro em espiral, esferas flutuantes e arenas completas geradas por IA\n- LUT sugerida: Teal and Magenta Cyberpunk Rave Boost · sound design: adicionamento de ruídos de crowd e risers sincronizados\n\n## Narrativa\n- Gancho (3s): Vocalista em óculos magenta cantando em primeiro plano enquanto a arena neon é revelada.\n- Estrutura: linear em formato de performance musical contínua com montagem paralela de esportes radicais · arco: inicia na introdução rítmica, expande com demonstrações acrobáticas e atinge o ápice eufórico nos drops com pirotecnia total\n- CTA: None\n\n## Refazer semelhante\n\n**Música** (Suno/Udio — cole como está):\n> High-energy 2000s festival EDM anthem, 138 bpm, A minor, pumping sidechain kicks, bright supersaw synth leads, dual energetic male and female vocals, euphoric build-ups and festival drops, rebellious youth rave theme.\n\nNegativo: `acoustic, slow tempo, lofi, dark ambient, distortion, low energy`\n\n**Clipe** (o trecho mais forte, para gerador de vídeo):\n> A female pop singer with pink sunglasses and colorblock windbreaker singing into a microphone on a mega futuristic festival stage, medium low-angle shot, rapid forward gimbal push-in, 24mm wide lens, shallow depth of field, neon stage lasers and fireworks, palette of #ff2a85 and #00e5ff, vibrant cinematic grade, massive rave stadium with cosmic black hole sky, 4 seconds.\n\n**No bot, de uma vez:**\n```\nmusicavideo: High-energy 2000s festival EDM anthem, 138 bpm, A minor, pumping sidechain kicks, bright supersaw synth leads, dual energetic male and female vocals, euphoric build-ups and festival drops, rebellious youth rave theme.\n```\n\n## Como refazer (dificuldade: dificil)\n- Equipamento: Câmera mirrorless 4K, Gimbal de 3 eixos, Lente 16-35mm f/2.8, Bastões de LED RGB, Plataforma de IA Generativa de Vídeo (Kling/Runway/Veo)\n1. Definir a faixa de EDM acelerada e marcar os timecodes de batidas e transições.\n2. Criar o conceito de figurino streetwear anos 90/2000 com tons pastéis e jaquetas corta-vento.\n3. Planejar prompts com iluminação neon em arenas futuristas combinando skatepark e palco.\n4. Gerar clipes de esportes radicais (skate, BMX, patins) com iluminação embutida nas rampas.\n5. Gerar planos de performance dos vocalistas dublando o refrão com ângulos baixos e médios.\n6. Montar as tomadas em ritmo de corte no beat aproveitando os drops para planos gerais épicos.\n7. Aplicar gradação de cores saturada puxando ciano, magenta e amarelo.\n8. Adicionar efeitos visuais de faíscas nos patins e glow nas altas luzes dos lasers.\n\n## Prompts p/ gerador de video (6 cenas)\n\n### Cena 1 · 00:00–00:15 · ~4s — Abertura no Palco\n> Female and male duo singers wearing colorful 90s streetwear performing on a futuristic festival runway, medium front shot, fast tracking gimbal movement, 24mm lens sharp focus, night concert lighting with spotlights, vibrant palette of #ff2a85 and #00e5ff, clean digital finish with subtle lens flare, open-air rave arena under a starry sky, 4 seconds.\n\nNegativo: `daylight, dull colors, static shot, grain, desaturated`\n\n### Cena 2 · 00:15–00:35 · ~3s — Manobras de BMX e Halfpipe\n> A BMX rider performing a mid-air tailwhip over a glowing skatepark ramp inside a massive stadium, low-angle tracking shot, fast pan follow, 16mm ultra-wide lens, bright arena LEDs and flame jets, palette #f4e04d and #0d0b26, high contrast cinematic look, futuristic rave skate venue, 3 seconds.\n\nNegativo: `blur, slow motion, dark lighting, flat colors`\n\n### Cena 3 · 00:35–01:05 · ~3s — Patinação e Multidão Rave\n> Female skater in vintage roller skates grinding along a luminous rail throwing sparks, close up on feet then tilt up, dynamic orbiting camera, 35mm lens with mild motion blur, purple neon tubes and laser sweep, palette #ff2a85 and #8b3aff, slick neon glow, crowded EDM festival bowl, 3 seconds.\n\nNegativo: `underexposed, jitter, pixelation, muddy textures`\n\n### Cena 4 · 01:05–01:45 · ~4s — Vocalista Solando na Rampa\n> Young woman in sporty pink outfit singing energetically while carving on a white skate bowl, medium tracking shot backwards, smooth steadicam, 20mm wide lens, intense stage floodlights and smoke plumes, palette #00e5ff and #ffffff, vibrant hyper-real grade, futuristic concert skatepark, 4 seconds.\n\nNegativo: `overcast, dull, shaky camera, vintage film fade`\n\n### Cena 5 · 01:45–02:20 · ~4s — Visão Aérea e Pirotecnia do Drop\n> Massive stadium crowd jumping with lightsticks as pyrotechnic columns erupt on stage, extreme wide low-angle shot, steady upward tilt, 14mm anamorphic look, blinding white fireworks and magenta lasers, palette #ff2a85, #f4e04d and #0d0b26, epic festival concert aesthetic, cosmic sky with swirling black hole, 4 seconds.\n\nNegativo: `empty venue, quiet, muted colors, low resolution`\n\n### Cena 6 · 02:20–02:46 · ~4s — Final Triunfal no Palco Central\n> Two singers raising their hands together smiling at cheering crowd on illuminated stage, medium wide shot, slow dolly out, 28mm lens with crisp foreground, stage cannons shooting vertical CO2 clouds, palette #00e5ff and #ff2a85, high saturation glossy finish, futuristic cyberpunk music festival, 4 seconds.\n\nNegativo: `dark, solemn, static, grainy, washed out colors`\n\nReferencias: Estética Tomorrowland / EDC Festival stage design, Estilo Y2K Cyberpunk esportivo, Videoclipes pop eletrônicos da era LMFAO e The Black Eyed Peas, Cultura visual de esportes radicais dos X Games, Arte generativa digital estilo Runway Gen-3 / Kling\nTags: videoclipe, EDM, rave, skatepark, cyberpunk, neon, festival, ia generativa, esportes radicais, pirotecnia\n"
+  },
+  {
+   "fonte": "analisevideo",
+   "slug": "541k-views-21k-reactions-ravenstrikex-el-dorado-",
+   "titulo": "541K views · 21K reactions | RavenstrikeX - El Dorado Rave , part 1 A high-energy EDM rave music video about finding your inner gold. El Dorado becomes a massive golden festival world filled with wild crowds, ocean stages, fire, water, lights, dancing, and unstoppable energy. The song is about rising from pressure, losing control in the music, and realizing that the real treasure is already inside you. #ElDoradoRave #EDM #RaveMusic #FestivalMusic #DanceMusic #ElectronicMusic #ClubMusic #GoldenRave #MusicVideo #RaveFestival #EDMDrop #FestivalVibes #FemaleVocals #DanceAnthem #RavenstrikeX | RavenstrikeX",
+   "quando": "2026-09-02T06:28:16",
+   "url": "https://www.facebook.com/share/v/1DM81rxbpi/",
+   "canal": "RavenstrikeX",
+   "duracao_s": 116,
+   "tipo": "clipe musical",
+   "resumo": "Videoclipe musical de EDM gerado por IA com temática de rave dourada mítica (El Dorado). Apresenta performances energéticas no palco sobre a água, multidão em êxtase, efeitos pirotécnicos e elementos futuristas com estética dourada brilhante.",
+   "look": "vibrante dourado e festival EDM saturado",
+   "paleta": [
+    "#FFD700",
+    "#D4AF37",
+    "#0A0A0A",
+    "#E67E22",
+    "#3498DB",
+    "#FFFFFF"
+   ],
+   "movimentos": [
+    "crash-zoom",
+    "dolly-in",
+    "gimbal",
+    "handheld",
+    "travelling"
+   ],
+   "ritmo": "acelerado",
+   "cortes_por_minuto": 30.0,
+   "musica": "EDM",
+   "bpm": 130,
+   "mood": "eufórico, épico e energético",
+   "tags": [
+    "edm",
+    "rave",
+    "festival",
+    "el dorado",
+    "ouro",
+    "clipe musical",
+    "ia generativa",
+    "musica eletronica",
+    "pirotecnia",
+    "palco flutuante"
+   ],
+   "referencias": [
+    "Tomorrowland Aftermovies",
+    "Ultra Music Festival visuals",
+    "DJ Snake music videos",
+    "Estética Cyberpunk El Dorado"
+   ],
+   "video": null,
+   "doc": "# analisevideo — 541K views · 21K reactions | RavenstrikeX - El Dorado Rave , part 1 A high-energy EDM rave music video about finding your inner gold. El Dorado becomes a massive golden festival world filled with wild crowds, ocean stages, fire, water, lights, dancing, and unstoppable energy. The song is about rising from pressure, losing control in the music, and realizing that the real treasure is already inside you. #ElDoradoRave #EDM #RaveMusic #FestivalMusic #DanceMusic #ElectronicMusic #ClubMusic #GoldenRave #MusicVideo #RaveFestival #EDMDrop #FestivalVibes #FemaleVocals #DanceAnthem #RavenstrikeX | RavenstrikeX\nFonte: https://www.facebook.com/share/v/1DM81rxbpi/\nDuracao: 116s · tipo: clipe musical · confianca: 0.95\n\nVideoclipe musical de EDM gerado por IA com temática de rave dourada mítica (El Dorado). Apresenta performances energéticas no palco sobre a água, multidão em êxtase, efeitos pirotécnicos e elementos futuristas com estética dourada brilhante.\n\n## Fotografia\n- Paleta: #FFD700, #D4AF37, #0A0A0A, #E67E22, #3498DB, #FFFFFF\n- Luz: iluminação de festival de grande porte com refletores, canhões de fogo e rim lights fortes (painéis de LED, pirotecnia, holofotes de palco e luz solar direta em planos diurnos)\n- Cor: quente · contraste alto · look vibrante dourado e festival EDM saturado\n- Lente/DOF: 24mm a 35mm wide · media a rasa em close-ups\n- Textura: limpo digital com leve textura de IA\n\n## Camera (bloco a bloco)\n- 00:00–00:20 · medio · gimbal (rapida) · contra-plongee — Cantora interagindo na passarela com público ao redor e fumaça pirotécnica.\n- 00:20–00:41 · medio · handheld (rapida) · nivel — Vocalista masculino cantando em frente a escultura colossal de jaguar dourado e pirotecnia.\n- 00:41–01:07 · geral · travelling (media) · contra-plongee — Desfile pela passarela dourada, público dançando com balões e pó dourado.\n- 01:07–01:19 · medio · dolly-in (rapida) · contra-plongee — Cantor andando de skate na passarela com vista aérea e fogos ao fundo.\n- 01:19–01:31 · plano-sequencia · gimbal (media) · nivel — Cantora caminhando no palco aquático cercada por nadadores sob a água.\n- 01:31–01:56 · close · crash-zoom (rapida) · contra-plongee — Momentos climáticos com estátua dourada, chuva de ouro líquido e close intenso no cantor.\n\n## Montagem\n- 58 cortes · 30.0/min · ritmo acelerado\n- Transicoes: corte seco, whip-pan\n- match cut: False · jump cut: True · corte no beat: True\n- Velocidade: True\n\n## Trilha e som\n- Musica: True · EDM/Festival Big Room / Dance Anthem · ~130 bpm · A minor\n- Instrumentacao: sintetizadores supersaw, baixo eletrico/sub bass, bateria eletronica four-on-the-floor, vocais femininos e masculinos, risers\n- Mood/energia: eufórico, épico e energético · alta\n- SFX: lançadores de chama, risers, impactos, gritos de multidão\n- Estrutura: intro 00:00-00:21, verso rap 00:21-00:37, pre-drop 00:37-00:41, drop festival 00:41-01:07, verso 2 01:07-01:18, ponte melódica 01:19-01:40, build e drop final 01:41-01:56\n- Mixagem: Música e vocais em destaque absoluto, ambiência de festival integrada aos efeitos sonoros. · sincronia: alta sincronia com lábios, drops e cortes no beat\n\n**Prompt de musica (Suno/Udio):**\n```\nHigh-energy festival EDM anthem, 130 BPM in A minor, powerful female and male vocals, heavy supersaw synths, driving festival bassline, massive drops with firework impacts, euphoric rave atmosphere.\n```\nNegativo: `lo-fi, acoustic, slow tempo, sad, distorted bass, ambient noise`\n\n## Texto e grafismo\n- Tipografia: None (None)\n- Animacao: None · legendas: None\n- Motion graphics: -\n\n## Pos\n- Efeitos: flares anamórficos, partículas douradas, speed ramps · VFX: Geração completa por IA de palco futurista de El Dorado, águas e multidão.\n- LUT sugerida: Warm Gold Festival Vibrant · sound design: Impactos sonoros nos drops e explosões pirotécnicas alinhadas aos cortes.\n\n## Narrativa\n- Gancho (3s): Vocalista feminina com óculos escuros cantando na passarela dourada cheia de energia.\n- Estrutura: Alternância dinâmica entre versos de rap masculino, refrões pop femininos e drops de festival. · arco: Ascensão contínua de energia e celebração num mundo místico dourado de festa.\n- CTA: None\n\n## Refazer semelhante\n\n**Música** (Suno/Udio — cole como está):\n> High-energy festival EDM anthem, 130 BPM in A minor, powerful female and male vocals, heavy supersaw synths, driving festival bassline, massive drops with firework impacts, euphoric rave atmosphere.\n\nNegativo: `lo-fi, acoustic, slow tempo, sad, distorted bass, ambient noise`\n\n**Clipe** (o trecho mais forte, para gerador de vídeo):\n> A female singer with sunglasses performing on a golden catwalk stage above ocean water, medium shot, low angle, fast gimbal push-in, 35mm lens shallow DOF, night festival concert lighting with fire cannons, palette #FFD700 and #0A0A0A, cinematic vibrant film grain, futuristic massive El Dorado EDM festival, 4 seconds.\n\n**No bot, de uma vez:**\n```\nmusicavideo: High-energy festival EDM anthem, 130 BPM in A minor, powerful female and male vocals, heavy supersaw synths, driving festival bassline, massive drops with firework impacts, euphoric rave atmosphere.\n```\n\n## Como refazer (dificuldade: dificil)\n- Equipamento: Software de IA generativa de vídeo (Kling/Seedance/Veo), Software de edição (Premiere/DaVinci Resolve), DAW de áudio para EDM\n1. Produzir faixa de EDM com alternância vocal masculina e feminina e batida 130 BPM.\n2. Definir identidade visual com estética de ouro, palco sobre água e festival futurista.\n3. Gerar sequências de vídeo usando prompts específicos de iluminação e performance em IA.\n4. Montar cortes dinâmicos sincronizados rigidamente com o compasso musical.\n5. Aplicar gradação de cores realçando tons dourados e adicionar sound design para pirotecnia.\n\n## Prompts p/ gerador de video (5 cenas)\n\n### Cena 1 · 00:00–00:20 · ~20s — Performance Feminina e Interação\n> Female singer with tinted sunglasses singing into microphone and reaching to crowd, medium low angle shot, smooth gimbal tracking, 35mm f/2.0, glowing golden stage lights at night, palette #FFD700 #FFFFFF #1A1A1A, cinematic bloom with light grain, giant rave stage catwalk, 4 seconds.\n\nNegativo: `blurry, low resolution, static shot, desaturated, day scene`\n\n### Cena 2 · 00:20–00:41 · ~21s — Rap e Jaguar Dourado\n> Male hip-hop vocalist with sunglasses rapping energetically, medium frontal shot, handheld camera movement, 28mm lens, massive glowing golden jaguar head stage backdrop emitting smoke and fire, palette #FFD700 #E67E22 #000000, high contrast sharp look, mega EDM arena, 4 seconds.\n\nNegativo: `cartoonish, flat lighting, poor details, bad anatomy`\n\n### Cena 3 · 00:41–01:07 · ~26s — Drop e Multidão Amarela\n> Crowd dancing wildly with giant yellow balls and gold powder bursts, wide shot, high angle crane down, 24mm deep DOF, bright daytime festival lighting with sun flare, palette #FFD700 #3498DB #FFFFFF, saturated summer look with halation, open-air festival stage, 4 seconds.\n\nNegativo: `dark, gloomy, empty space, static crowd, muted colors`\n\n### Cena 4 · 01:07–01:31 · ~24s — Skate na Passarela e Palco Aquático\n> Male performer skateboarding along golden catwalk singing into mic, tracking dolly shot side angle, 35mm lens, fire pyrotechnics erupting behind, palette #FFD700 #0A0A0A #E67E22, glossy reflections and volumetric smoke, futuristic rave ocean stage, 4 seconds.\n\nNegativo: `choppy movement, dull lighting, indoor studio look`\n\n### Cena 5 · 01:31–01:56 · ~25s — Clímax de Ouro e Close Final\n> Close-up of charismatic singer smiling intensely through orange sunglasses, crash zoom in, 50mm shallow depth of field, explosive golden stage pyrotechnics behind, palette #FFD700 #D4AF37 #000000, ultra high contrast filmic grade, monumental rave finale, 4 seconds.\n\nNegativo: `low quality, distorted face, motionless, washed out`\n\nReferencias: Tomorrowland Aftermovies, Ultra Music Festival visuals, DJ Snake music videos, Estética Cyberpunk El Dorado\nTags: edm, rave, festival, el dorado, ouro, clipe musical, ia generativa, musica eletronica, pirotecnia, palco flutuante\n"
+  },
   {
    "fonte": "analisevideo",
    "slug": "facebook-15",
