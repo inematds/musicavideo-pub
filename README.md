@@ -1,5 +1,7 @@
 # musicavideo-pub — INEMA MUSICAVIDEO V2.x.x
 
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
 A **vitrine** do acervo do [musicavideo](https://github.com/inematds/musicavideo):
 os clipes, as faixas e as capas servidos do Hugging Face, o painel na Vercel.
 
