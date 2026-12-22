@@ -1,15 +1,17 @@
 {
   "name": "musicavideo-pub",
-  "version": "2.3.1",
+  "version": "2.4.1",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "test": "node --test --no-warnings"
   },
   "dependencies": {
-    "next": "^16.3.3",
+    "next": "^16.5.3",
     "react": "^19.2.8",
-    "react-dom": "^19.2.8"
+    "react-dom": "^19.2.8",
+    "sharp": "^0.35.6"
   }
 }

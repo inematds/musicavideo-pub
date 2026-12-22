@@ -14,13 +14,30 @@ Não confundir com **o painel** — esse é o local (`musicavideo painel`,
 onde se **aprova o que sobe para cá**. Aqui é só leitura, com uma exceção: o
 **like** do público.
 
+## O processo, do início ao fim
+
+🧠 = sessão com o Nei · ⚙️ = script ou serviço (zero token)
+
+| # | Passo | Comando / o que acontece | Quem |
+|---|---|---|---|
+| 1 | Produzir | o [musicavideo](https://github.com/inematds/musicavideo) faz música, capa e clipe a partir do pedido | 🧠 + ⚙️ |
+| 2 | Escolher | no painel local (`musicavideo painel`, :5400), ouvir as versões e aprovar a que sobe | 🧠 |
+| 3 | Subir a mídia | o botão do painel (ou `musicavideo publica-hf`) manda clipe, faixa e capas para o Hugging Face | ⚙️ |
+| 4 | Gravar o texto | o mesmo comando reescreve `data/manifest.json` neste repo, faz o commit e o `git push` | ⚙️ |
+| 5 | Publicar | o push vira deploy na Vercel; a página de cada música e de cada análise nasce do manifesto | ⚙️ |
+| 6 | Mexer no site | editar aqui, `npm test`, `npm run build`, conferir em `npm run start` e só então `git push` | 🧠 |
+
+Título, letra, busca, estilos, sitemap e capa de compartilhamento saem do
+manifesto sozinhos: produção nova não pede nenhum ajuste à mão neste repo.
+
 ## Como funciona
 
 ```
-painel local  --aprova-->  publica-hf  -->  dataset no Hugging Face
-                                                 |  manifest.json
-                                                 v
-                                          esta app (Vercel)
+painel local  --aprova-->  publica-hf  --mídia-->  dataset no Hugging Face
+                               |                             |
+                               | data/manifest.json          | <video>, <audio>, capas
+                               v                             v
+                        este repo  --push-->  esta app (Vercel)
                                                  |  like
                                                  v
                                    musicavideo likes  -->  painel local
@@ -29,16 +46,24 @@ painel local  --aprova-->  publica-hf  -->  dataset no Hugging Face
 - **Arquivos:** dataset público `Inematds/musicavideo-acervo`. Os `<video>` e
   `<audio>` buscam direto lá — o `resolve/main` do HF serve range request
   (verificado: HTTP 206 com `Content-Range` num mp4 de 101 MB), então a barra do
-  vídeo navega sem proxy nenhum. Esta app nunca serve mídia.
-- **Metadados:** `manifest.json`, escrito pelo `musicavideo publica-hf` a partir
-  do MESMO coletor que o painel local usa. Revalidado de hora em hora.
-- **Identidade:** cada produção é um `MVD-000`, e é a URL da página (`/mvd-014`).
+  vídeo navega sem proxy nenhum. Esta app não guarda mídia. A única imagem que ela
+  faz é a capa deitada (`/capa/<id>.jpg`), montada na hora a partir da quadrada do
+  HF: é o pôster do clipe e a prévia do link no WhatsApp e no Telegram.
+- **Metadados:** `data/manifest.json`, escrito pelo `musicavideo publica-hf` a
+  partir do MESMO coletor que o painel local usa. Mora aqui no repo e viaja no build.
+- **Identidade:** cada música é `MVD-000` + versão, e é a URL da página
+  (`/mvd-014-v1`). A forma antiga (`/mvd-014`) continua abrindo a versão aprovada.
+- **Letra:** sai do plano que já vem no manifesto. Produção derivada, sem plano
+  próprio, usa a da produção-mãe.
+- **Estilos da busca:** os gêneros são texto livre do planejador; `lib/textos.js`
+  agrupa em famílias. Gênero novo que não cair em nenhuma aparece como "outras", e
+  o `npm test` avisa.
 
 ## O que NÃO está aqui
 
 - **`fonte.mp4` das análises.** É vídeo de terceiros baixado do YouTube:
-  re-hospedar seria redistribuição. A aba de análises mostra o TEXTO da análise
-  e o vídeo original pelo embed oficial.
+  re-hospedar seria redistribuição. Cada análise tem a sua página, com o TEXTO e a
+  miniatura que leva ao vídeo original.
 - **`raw/`, pastas de teste, `clipe.mp4` duplicado.** Ficam na máquina.
 - **Lixeira e aprovação.** São gestos de trabalho — vivem no painel local.
 
@@ -75,5 +100,6 @@ disso, publicar é `git push` — o webhook faz o resto.
 ```bash
 npm install
 npm run dev      # http://localhost:3000
+npm test         # as funções de texto, contra o manifesto de verdade
 npm run build
 ```

@@ -7,8 +7,12 @@
   --txt: #ece5da;
   --dim: #a2968a;
   --amb: #f0a92b;
+  --lado: 22px;
 }
 * { box-sizing: border-box; }
+/* O atributo `hidden` perde para qualquer `display` de classe, e o card é flex:
+   sem isto a busca das análises contava certo e não escondia nada. */
+[hidden] { display: none !important; }
 html, body { margin: 0; padding: 0; }
 body {
   background: var(--bg);
@@ -17,19 +21,24 @@ body {
 }
 a { color: var(--amb); text-decoration: none; }
 a:hover { color: #ffc65a; }
+:focus-visible { outline: 2px solid var(--amb); outline-offset: 2px; border-radius: 4px; }
 
 header.topo {
-  padding: 20px 22px 14px;
+  padding: 20px var(--lado) 14px;
   border-bottom: 1px solid var(--linha);
   display: flex;
   gap: 14px;
   align-items: baseline;
   flex-wrap: wrap;
 }
-header.topo h1 { margin: 0; font-size: 19px; letter-spacing: .5px; font-weight: 700; }
-header.topo h1 span { color: var(--amb); }
+.marca-site { margin: 0; font-size: 19px; line-height: 1.3; letter-spacing: .5px; font-weight: 700; }
+.marca-site a { color: inherit; }
+.marca-site a:hover { color: var(--amb); }
+.marca-site span { color: var(--amb); }
 header.topo .sub { color: var(--dim); font-size: 13px; }
-header.topo nav { margin-left: auto; display: flex; gap: 8px; }
+/* `flex-wrap` no MENU, não só no cabeçalho: sem ele os botões ficavam numa linha
+   só e empurravam a página para 612 px num celular de 390. */
+header.topo nav { margin-left: auto; display: flex; flex-wrap: wrap; gap: 8px; }
 header.topo nav a {
   border: 1px solid var(--linha);
   border-radius: 99px;
@@ -45,7 +54,7 @@ header.topo nav a[aria-current="page"] {
 .grade {
   display: grid;
   gap: 14px;
-  padding: 18px 22px 60px;
+  padding: 18px var(--lado) 40px;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
 }
 .card {
@@ -58,7 +67,7 @@ header.topo nav a[aria-current="page"] {
 }
 .card:hover { border-color: var(--amb); }
 .card .b { padding: 11px 13px; }
-.card h3 { margin: 0 0 5px; font-size: 15px; line-height: 1.3; }
+.card h2, .card h3 { margin: 0 0 5px; font-size: 15px; line-height: 1.3; }
 .meta { color: var(--dim); font-size: 12.5px; }
 
 /* O card é uma MÚSICA: capa clicável em cima, texto e play embaixo. */
@@ -87,10 +96,7 @@ header.topo nav a[aria-current="page"] {
   margin: 14px 0 6px; padding: 22px; border: 1px dashed var(--linha);
   border-radius: 12px; color: var(--dim); font-size: 13px;
 }
-.ficha h2 .v { color: var(--dim); font-weight: 400; font-size: 15px; }
-.topo h1 a { color: inherit; text-decoration: none; }
-.topo h1 a:hover { color: var(--amb); }
-.irmas { margin: 14px 0 4px; }
+.ficha .v { color: var(--dim); font-weight: 400; font-size: 15px; }
 
 /* As DUAS capas lado a lado, cada uma com o seu play — igual ao painel local:
    a escolha entre a versão 1 e a 2 não precisa de um clique para começar. */
@@ -120,20 +126,49 @@ header.topo nav a[aria-current="page"] {
 .pal { display: flex; gap: 4px; margin-top: 7px; }
 .pal i { width: 16px; height: 16px; border-radius: 4px; display: block; }
 
-/* ficha de uma produção */
-.ficha { padding: 20px 22px 60px; max-width: 900px; }
-.ficha h2 { margin: 0 0 4px; font-size: 22px; }
-.versao {
-  display: flex; flex-direction: column; align-items: flex-start; gap: 6px;
-  padding: 16px 0; border-bottom: 1px solid var(--linha);
+/* ficha de uma produção (e de uma análise) */
+.ficha { padding: 20px var(--lado) 60px; max-width: 980px; margin: 0 auto; }
+.ficha h1 { margin: 0 0 4px; font-size: 26px; line-height: 1.2; }
+.ficha h2 { margin: 26px 0 8px; font-size: 18px; }
+.ficha > .meta { margin: 6px 0; }
+.ficha .palco { aspect-ratio: 16/9; }
+
+/* A fila de gestos da página: todos com a mesma altura e a mesma forma. */
+.acoes { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0 4px; }
+.acao, .acoes button.like {
+  margin: 0; display: inline-flex; align-items: center; gap: 7px; min-height: 38px;
+  background: transparent; color: var(--txt); border: 1px solid var(--linha);
+  border-radius: 99px; padding: 6px 16px; cursor: pointer; font: inherit; font-size: 13.5px;
 }
-.versao:last-of-type { border-bottom: 0; }
-.versao img {
-  display: block; max-height: 320px; max-width: min(78vw, 420px); width: auto;
-  border: 1px solid var(--linha); border-radius: 8px; background: #0a0806;
+.acao:hover, .acoes button.like:hover { border-color: var(--amb); color: var(--txt); }
+
+/* Letra à esquerda, capa e pedido à direita; no celular, um embaixo do outro. */
+.colunas { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 36px; margin-top: 8px; }
+.colunas aside img {
+  width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid var(--linha);
 }
-.versao audio { width: min(100%, 420px); }
-.versao video { width: 100%; border-radius: 10px; background: #000; }
+.colunas aside audio { width: 100%; height: 36px; display: block; margin: 10px 0 4px; }
+.colunas aside .meta { margin: 4px 0; }
+.letra .bloco { margin: 0 0 18px; }
+.letra h3 {
+  margin: 0 0 3px; font-size: 11.5px; letter-spacing: .7px; text-transform: uppercase;
+  color: var(--amb); font-weight: 600;
+}
+.letra p { margin: 0; white-space: pre-line; font-size: 16px; line-height: 1.65; overflow-wrap: anywhere; }
+
+.pedido {
+  margin: 8px 0 0; padding: 10px 14px; border-left: 3px solid var(--amb); background: #120f0c;
+  border-radius: 0 10px 10px 0; font-size: 14px; white-space: pre-wrap; overflow-wrap: anywhere;
+}
+.pedido-longo > summary {
+  cursor: pointer; list-style: none; margin-top: 8px; padding: 10px 14px; font-size: 14px;
+  border-left: 3px solid var(--amb); background: #120f0c; border-radius: 0 10px 10px 0;
+}
+.pedido-longo > summary::-webkit-details-marker { display: none; }
+.pedido-longo .ver { color: var(--amb); white-space: nowrap; }
+.pedido-longo[open] .curto { display: none; }
+.pedido-longo[open] .ver { font-size: 0; }
+.pedido-longo[open] .ver::after { content: "fechar"; font-size: 14px; }
 
 details.prompts {
   margin-top: 18px; border: 1px solid var(--linha); border-radius: 10px; background: #120f0c;
@@ -145,6 +180,7 @@ details.prompts > summary::-webkit-details-marker { display: none; }
 details.prompts > summary::before { content: "▸ "; color: var(--dim); }
 details.prompts[open] > summary::before { content: "▾ "; }
 details.prompts .corpo { padding: 0 12px 12px; }
+details.prompts .corpo > h4:first-child { margin-top: 0; }
 details.prompts h4 {
   margin: 12px 0 4px; font-size: 12px; letter-spacing: .6px;
   text-transform: uppercase; color: var(--dim); font-weight: 600;
@@ -152,9 +188,6 @@ details.prompts h4 {
 details.prompts p { margin: 0; font-size: 13.5px; white-space: pre-wrap; word-break: break-word; }
 details.prompts .shot { border-top: 1px solid var(--linha); padding-top: 8px; margin-top: 8px; }
 details.prompts .alt { color: var(--dim); font-size: 12.5px; margin-top: 4px; }
-
-.embed { position: relative; width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 10px; overflow: hidden; }
-.embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
 pre {
   white-space: pre-wrap; word-break: break-word; background: #120f0c;
@@ -189,7 +222,140 @@ header.topo nav a.marca.pro {
   background: #000; border-color: #fff; color: #fff;
 }
 header.topo nav a.marca.pro:hover { background: #111; border-color: #fff; color: #fff; }
-header.topo nav a.marca.yt {
-  background: #ff0033; border-color: #ff0033; color: #fff;
+
+/* ─────────────── a abertura: o que é este lugar ─────────────── */
+.abertura {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 34px;
+  align-items: center; padding: 30px var(--lado) 14px;
 }
-header.topo nav a.marca.yt:hover { background: #ff2a52; border-color: #ff2a52; color: #fff; }
+.abertura.so-texto { display: block; padding-bottom: 0; }
+.abertura > div { max-width: 640px; }
+.abertura h1 {
+  margin: 0 0 12px; font-size: clamp(27px, 3.3vw, 46px); line-height: 1.13;
+  letter-spacing: -.012em; font-weight: 700; text-wrap: balance;
+}
+.abertura h1 b { color: var(--amb); font-weight: 700; }
+.abertura p { margin: 0 0 14px; font-size: 16.5px; color: #cfc5b8; max-width: 60ch; }
+.abertura .chamada { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin: 18px 0 0; }
+.abertura .chamada span { font-size: 14px; color: var(--dim); }
+.botao {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 8px 22px; border-radius: 10px;
+  background: var(--amb); color: #1a1206; font-weight: 700; font-size: 15.5px;
+}
+.botao:hover { background: #ffc65a; color: #1a1206; }
+.destaque {
+  display: block; border-radius: 14px; overflow: hidden;
+  border: 1px solid var(--linha); background: #0a0806;
+}
+.destaque:hover { border-color: var(--amb); }
+.destaque img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; }
+/* A legenda fica EMBAIXO da capa: a capa já traz o título desenhado, e por cima
+   dele o nome aparecia duas vezes, uma em cima da outra. */
+.destaque .faixa { display: flex; flex-wrap: wrap; gap: 0 12px; align-items: baseline; padding: 10px 16px 12px; color: var(--txt); background: var(--card); }
+.destaque .faixa b { font-size: 16.5px; }
+.destaque .faixa i { font-style: normal; font-size: 13px; color: var(--dim); }
+
+/* ───────────────────── busca e filtros ───────────────────── */
+.busca {
+  background: var(--bg); border-bottom: 1px solid var(--linha);
+  display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; padding: 12px var(--lado);
+}
+.busca input[type="search"] {
+  flex: 1 1 300px; max-width: 460px; min-height: 42px; background: var(--card); color: var(--txt);
+  border: 1px solid var(--linha); border-radius: 99px; padding: 8px 18px;
+  /* 16px: abaixo disso o iPhone dá zoom na página ao tocar no campo. */
+  font: inherit; font-size: 16px;
+}
+.busca input[type="search"]::placeholder { color: #8b8074; }
+.busca .so { display: inline-flex; gap: 8px; align-items: center; font-size: 14px; color: var(--dim); cursor: pointer; }
+.busca .so input { accent-color: var(--amb); width: 17px; height: 17px; }
+.busca .conta { color: var(--dim); font-size: 14px; }
+.chips { flex: 1 0 100%; display: flex; flex-wrap: wrap; gap: 7px; }
+.busca .legenda { flex: 1 0 100%; margin: 0; color: var(--dim); font-size: 13px; }
+/* Título que existe para o leitor de tela e para a hierarquia, e não na tela. */
+.so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.chip {
+  background: transparent; border: 1px solid var(--linha); border-radius: 99px; color: var(--dim);
+  padding: 6px 13px; cursor: pointer; font: inherit; font-size: 13.5px; white-space: nowrap;
+}
+.chip i { font-style: normal; margin-left: 3px; font-size: 12.5px; }
+.chip:hover { border-color: var(--amb); color: var(--txt); }
+.chip[aria-pressed="true"] { background: var(--amb); border-color: var(--amb); color: #1a1206; font-weight: 600; }
+.mais { margin: 0; padding: 0 var(--lado) 50px; text-align: center; }
+.mais button {
+  background: transparent; border: 1px solid var(--amb); color: var(--amb); border-radius: 99px;
+  min-height: 44px; padding: 8px 26px; font: inherit; font-weight: 600; cursor: pointer;
+}
+.mais button:hover { background: var(--amb); color: #1a1206; }
+.mais i { font-style: normal; font-weight: 400; opacity: .8; }
+.limpar { background: none; border: 0; padding: 0; color: var(--amb); font: inherit; cursor: pointer; text-decoration: underline; }
+
+/* ───────────────────────── análises ───────────────────────── */
+.analise .capa img { aspect-ratio: 16/9; }
+.paleta { display: flex; aspect-ratio: 16/9; position: relative; }
+.paleta b {
+  position: absolute; top: 8px; left: 8px; background: #000a; color: var(--txt); border-radius: 99px;
+  padding: 1px 8px; font-size: 10.5px; font-weight: 400; letter-spacing: .3px;
+}
+.paleta i { flex: 1; }
+.analise .b { display: flex; flex-direction: column; flex: 1; }
+.analise .resumo { margin: 8px 0 10px; font-size: 14px; color: #cfc5b8; }
+.analise .ler { margin-top: auto; font-size: 14px; }
+.original { position: relative; display: block; margin: 14px 0 6px; border-radius: 12px; overflow: hidden; border: 1px solid var(--linha); max-width: 640px; }
+.original:hover { border-color: var(--amb); }
+.original img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+.original span {
+  position: absolute; left: 12px; bottom: 12px; background: #000c; color: var(--txt);
+  border-radius: 99px; padding: 7px 16px; font-size: 14px; font-weight: 600;
+}
+.lead { font-size: 17px; color: #cfc5b8; max-width: 70ch; }
+.pal.grande i { flex: 1; height: 34px; }
+.doc section { border-top: 1px solid var(--linha); margin-top: 22px; }
+.doc h2 { margin: 18px 0 8px; }
+.doc h3 { margin: 18px 0 6px; font-size: 15px; color: var(--amb); font-weight: 600; }
+.doc p, .doc li { font-size: 15.5px; line-height: 1.6; max-width: 76ch; overflow-wrap: anywhere; }
+.doc ul, .doc ol { margin: 0 0 10px; padding-left: 20px; }
+.doc li { margin: 4px 0; }
+.doc code { font-size: 13.5px; background: #120f0c; border: 1px solid var(--linha); border-radius: 5px; padding: 1px 5px; }
+.doc pre { margin: 6px 0 12px; font-size: 14px; line-height: 1.55; font-family: ui-monospace, Menlo, Consolas, monospace; }
+
+.rodape {
+  border-top: 1px solid var(--linha); padding: 20px var(--lado) 34px; color: var(--dim); font-size: 14px;
+}
+.rodape p { margin: 0 0 6px; max-width: 80ch; }
+
+/* ───────────────────────── telas menores ───────────────────────── */
+@media (max-width: 860px) {
+  .abertura { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .colunas { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .colunas aside a > img { max-width: 320px; }
+}
+@media (max-width: 640px) {
+  :root { --lado: 14px; }
+  header.topo { padding-top: 14px; gap: 10px; }
+  header.topo .sub { display: none; }
+  header.topo nav { margin-left: 0; width: 100%; }
+  header.topo nav a { padding: 6px 12px; }
+  .abertura { padding-top: 20px; }
+  .abertura p { font-size: 16px; }
+  /* Os estilos deslizam DENTRO da faixa deles; a página não anda para o lado. */
+  .chips { flex-wrap: nowrap; overflow-x: auto; margin: 0 calc(-1 * var(--lado)); padding: 0 var(--lado) 2px; scrollbar-width: none; }
+  .chips::-webkit-scrollbar { display: none; }
+  .busca { gap: 9px 14px; padding: 10px var(--lado); }
+  .busca input[type="search"] { flex: 1 0 100%; max-width: none; }
+  .busca .conta { margin-left: auto; }
+  /* A música deitada: capa pequena ao lado do nome e do play. Em pé, cada card
+     tomava mais de meia tela. */
+  .grade { grid-template-columns: minmax(0, 1fr); gap: 10px; padding-top: 12px; }
+  .grade .card { flex-direction: row; }
+  .grade .card .capa { flex: 0 0 118px; }
+  .grade .card .capa img, .analise .paleta { height: 100%; aspect-ratio: auto; }
+  .grade .card .b { flex: 1; min-width: 0; padding: 9px 11px; }
+  /* Nas análises o resumo fica para a página de cada uma: a lista é para achar. */
+  .analise .resumo { display: none; }
+  .analise .ler { padding-top: 6px; }
+  .musicas .card h3 { margin: 0; display: inline; }
+  .musicas .card .pill.mvd { margin: 0 0 0 7px; vertical-align: 1px; }
+  .musicas .card .meta { margin-top: 6px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .musicas .card button.like { margin-top: 7px; padding: 2px 11px; font-size: 12.5px; }
+}
