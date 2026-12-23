@@ -14,13 +14,31 @@ Don’t confuse it with **the dashboard** — that’s the local one (`musicavid
 **approve what gets uploaded here**. This is read-only, with one exception: the
 public **like**.
 
+## The process from start to finish
+
+🧠 = session with Nei · ⚙️ = script or service (zero tokens)
+
+| # | Step | Command / what happens | Who |
+|---|---|---|---|
+| 1 | Produce | [musicavideo](https://github.com/inematds/musicavideo) creates the music, cover, and clip from the request | 🧠 + ⚙️ |
+| 2 | Choose | In the local dashboard (`musicavideo painel`, :5400), listen to the versions and approve one for upload | 🧠 |
+| 3 | Upload the media | The dashboard button (or `musicavideo publica-hf`) uploads the clip, track, and covers to Hugging Face | ⚙️ |
+| 4 | Save the text | The same command rewrites `data/manifest.json` in this repo, commits it, and runs `git push` | ⚙️ |
+| 5 | Publish | The push triggers a Vercel deployment. The site generates a page for each song and each analysis from the manifest | ⚙️ |
+| 6 | Update the site | Make edits here, run `npm test` and `npm run build`, check the site with `npm run start`, then run `git push` | 🧠 |
+
+Titles, lyrics, search, style filters, the sitemap, and social sharing covers all
+come from the manifest automatically. New productions require no manual changes in
+this repo.
+
 ## How it works
 
 ```
-painel local  --aprova-->  publica-hf  -->  dataset no Hugging Face
-                                                 |  manifest.json
-                                                 v
-                                          esta app (Vercel)
+painel local  --aprova-->  publica-hf  --mídia-->  dataset no Hugging Face
+                               |                             |
+                               | data/manifest.json          | <video>, <audio>, capas
+                               v                             v
+                        este repo  --push-->  esta app (Vercel)
                                                  |  like
                                                  v
                                    musicavideo likes  -->  painel local
@@ -29,16 +47,26 @@ painel local  --aprova-->  publica-hf  -->  dataset no Hugging Face
 - **Files:** public dataset `Inematds/musicavideo-acervo`. The `<video>` and
   `<audio>` elements fetch directly from there — HF’s `resolve/main` supports range requests
   (verified: HTTP 206 with `Content-Range` on a 101 MB mp4), so you can seek through
-  the video without any proxy. This app never serves media.
-- **Metadata:** `manifest.json`, written by `musicavideo publica-hf` using
-  the SAME collector as the local dashboard. Revalidated every hour.
-- **Identity:** each production is an `MVD-000`, and its page URL (`/mvd-014`).
+  the video without any proxy. This app doesn’t store media. The only image it
+  generates is the landscape cover (`/capa/<id>.jpg`). The app creates it on demand
+  from the square cover on HF and uses it as the clip’s poster image and the link
+  preview on WhatsApp and Telegram.
+- **Metadata:** `data/manifest.json`, written by `musicavideo publica-hf` using
+  the SAME collector as the local dashboard. The file lives in this repo and is
+  included in the build.
+- **Identity:** each song’s `MVD-000` ID and version form its page URL
+  (`/mvd-014-v1`). The old URL format (`/mvd-014`) still opens the approved version.
+- **Lyrics:** they come from the plan included in the manifest. A derivative
+  production without its own plan uses the parent production’s lyrics.
+- **Search styles:** the planner enters genres as free text, and `lib/textos.js`
+  groups them into families. If a new genre doesn’t fit any group, it appears
+  under "outras" (other), and `npm test` flags it.
 
 ## What is NOT here
 
-- **`fonte.mp4` files from the analyses.** These are third-party videos downloaded from YouTube:
-  rehosting them would be redistribution. The analyses tab shows the analysis TEXT
-  and the original video through the official embed.
+- **`fonte.mp4` files from the analyses.** These are third-party videos downloaded from YouTube.
+  Rehosting them would amount to redistribution. Each analysis has its own page
+  with the TEXT and a thumbnail that links to the original video.
 - **`raw/`, test folders, duplicate `clipe.mp4`.** They stay on the machine.
 - **Trash and approval.** These are work actions — they live in the local dashboard.
 
@@ -76,4 +104,6 @@ that, publishing is `git push` — the webhook does the rest.
 ```bash
 npm install
 npm run dev      # http://localhost:3000
+npm test         # test the text functions against the actual manifest
 npm run build
+```

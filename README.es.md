@@ -14,31 +14,56 @@ No confundir con **el panel** — ese es el local (`musicavideo painel`,
 donde se **aprueba lo que se publica aquí**. Aquí solo se puede leer, con una excepción: el
 **like** del público.
 
+## El proceso, de principio a fin
+
+🧠 = sesión con Nei · ⚙️ = script o servicio (cero tokens)
+
+| # | Paso | Comando / qué sucede | Quién |
+|---|---|---|---|
+| 1 | Producir | [musicavideo](https://github.com/inematds/musicavideo) crea la música, la portada y el clip a partir del pedido | 🧠 + ⚙️ |
+| 2 | Elegir | en el panel local (`musicavideo painel`, :5400), escuchar las versiones y aprobar la que se va a publicar | 🧠 |
+| 3 | Subir los archivos | el botón del panel (o `musicavideo publica-hf`) envía el clip, la pista y las portadas a Hugging Face | ⚙️ |
+| 4 | Guardar el texto | el mismo comando reescribe `data/manifest.json` en este repo, hace el commit y ejecuta `git push` | ⚙️ |
+| 5 | Publicar | el push activa el despliegue en Vercel; la página de cada canción y de cada análisis se genera a partir del manifiesto | ⚙️ |
+| 6 | Modificar el sitio | editar aquí, ejecutar `npm test` y `npm run build`, verificar con `npm run start` y solo entonces ejecutar `git push` | 🧠 |
+
+El título, la letra, la búsqueda, los estilos, el sitemap y la portada para compartir salen
+automáticamente del manifiesto: cada nueva producción se incorpora sin ajustes manuales en este repo.
+
 ## Cómo funciona
 
 ```
-painel local  --aprova-->  publica-hf  -->  dataset no Hugging Face
-                                                 |  manifest.json
-                                                 v
-                                          esta app (Vercel)
+painel local  --aprova-->  publica-hf  --mídia-->  dataset no Hugging Face
+                               |                             |
+                               | data/manifest.json          | <video>, <audio>, capas
+                               v                             v
+                        este repo  --push-->  esta app (Vercel)
                                                  |  like
                                                  v
                                    musicavideo likes  -->  painel local
 ```
 
-- **Archivos:** dataset público `Inematds/musicavideo-acervo`. Los `<video>` y
-  `<audio>` buscan directamente allí — el `resolve/main` de HF sirve solicitudes de rango
-  (verificado: HTTP 206 con `Content-Range` en un mp4 de 101 MB), así que la barra del
-  video permite navegar sin ningún proxy. Esta app nunca sirve contenido multimedia.
-- **Metadatos:** `manifest.json`, escrito por `musicavideo publica-hf` a partir
-  del MISMO colector que usa el panel local. Se revalida cada hora.
-- **Identidad:** cada producción es un `MVD-000`, y la URL de la página es (`/mvd-014`).
+- **Archivos:** dataset público `Inematds/musicavideo-acervo`. Los elementos `<video>` y
+  `<audio>` cargan los archivos directamente desde allí — el `resolve/main` de HF admite solicitudes de rango
+  (verificado: HTTP 206 con `Content-Range` en un mp4 de 101 MB), así que se puede avanzar o retroceder
+  en el video sin ningún proxy. Esta app no almacena archivos multimedia. La única imagen que genera
+  es la portada horizontal (`/capa/<id>.jpg`), que se crea al momento a partir de la portada cuadrada
+  de HF: sirve como póster del clip y como vista previa del enlace en WhatsApp y Telegram.
+- **Metadatos:** `data/manifest.json`, escrito por `musicavideo publica-hf` a
+  partir del MISMO colector que usa el panel local. Se guarda en este repo y se incluye en el build.
+- **Identidad:** cada canción se identifica con `MVD-000` + versión, y ese identificador forma la URL de la página
+  (`/mvd-014-v1`). El formato anterior (`/mvd-014`) sigue abriendo la versión aprobada.
+- **Letra:** se obtiene del plan incluido en el manifiesto. Si una producción derivada no tiene
+  un plan propio, usa la letra de la producción madre.
+- **Estilos de búsqueda:** el planificador escribe los géneros como texto libre; `lib/textos.js`
+  los agrupa en familias. Si un género nuevo no encaja en ninguna, aparece como "outras" (otras) y
+  `npm test` avisa.
 
 ## Qué NO está aquí
 
 - **`fonte.mp4` de los análisis.** Es un video de terceros descargado de YouTube:
-  volver a alojarlo sería redistribuirlo. La pestaña de análisis muestra el TEXTO del análisis
-  y el video original mediante la inserción oficial.
+  volver a alojarlo sería redistribuirlo. Cada análisis tiene su propia página con el TEXTO y
+  una miniatura que lleva al video original.
 - **`raw/`, carpetas de prueba, `clipe.mp4` duplicado.** Se quedan en la máquina.
 - **Papelera y aprobación.** Son acciones de trabajo: están en el panel local.
 
@@ -75,4 +100,6 @@ de eso, publicar es `git push` — el webhook hace el resto.
 ```bash
 npm install
 npm run dev      # http://localhost:3000
+npm test         # prueba las funciones de texto con el manifiesto real
 npm run build
+```
