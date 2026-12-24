@@ -7,7 +7,7 @@ import { AVISA, agora, filaDe, tocarFila } from '@/lib/radio';
 import { NOME_DA_FAMILIA, ORDEM_DAS_FAMILIAS, semAcento } from '@/lib/textos';
 import Like from './Like';
 
-// Quantos cards por vez. Com os 109 de uma vez, a página tinha quase 60 mil
+// Quantos cards por vez. Com mais de 100 de uma vez, a página tinha quase 60 mil
 // pixels de altura no celular.
 const PASSO = 24;
 const TUDO = { q: '', familia: '', uma: false, ate: PASSO };

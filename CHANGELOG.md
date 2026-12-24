@@ -1,5 +1,13 @@
 # CHANGELOG — INEMA MUSICAVIDEO V2
 
+## 2.5.2 — 2026-12-24
+
+- **Três músicas novas:** "Luz Verde", "A Fondo" e "We Are the Storm". O estilo "rock"
+  passou a se chamar "rock e metal", porque "A Fondo" é metal e não tinha onde ficar.
+- **14 clipes do tamanho da música.** Alguns paravam antes do fim da música e outros
+  terminavam mudos. O endereço de cada um é o mesmo.
+- "Menos Eu" e "Em Pouca Foto" saíam com o título errado na capa.
+
 ## 2.5.1 — 2026-12-24
 
 - **Tocar em sequência.** Um botão ao lado da busca toca o que está na tela, uma

@@ -66,6 +66,8 @@ test('o pedido é o texto de alguém, nunca o argumento do comando', () => {
     assert.ok(!/(^|\s)--[a-z]/i.test(p), `${x.mvd}: ${p.slice(0, 60)}`);
   }
   assert.equal(pedidoDe(lista, mvd(159)), pedidoDe(lista, mvd(147)));
+  // Marca de código e ícone de botão vieram junto no copiar e colar (MVD#174 e #178).
+  for (const x of lista) assert.ok(!/`|[\uE000-\uF8FF]| {2}/.test(pedidoDe(lista, x)), x.mvd);
 });
 
 test('idioma escrito à mão vira nome de língua', () => {
@@ -103,6 +105,9 @@ test('cada gênero cai na família certa', () => {
     'tech house / deep house vocal': 'eletronica',
     'neo-soul ballad': 'soul',
     'late 1960s hard rock': 'rock',
+    'melodic death metal': 'rock',
+    'epic symphonic viking metal': 'epica',
+    'jazz com naipe de metais': 'outras',
     'valsa brasileira': 'outras',
   };
   for (const [g, f] of Object.entries(casos)) assert.equal(familiaDe(g), f, g);
