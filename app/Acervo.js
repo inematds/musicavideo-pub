@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { useEffect, useMemo, useState } from 'react';
 // Só `textos`: importar `acervo` aqui mandaria o manifesto inteiro ao navegador.
 import { gravarNoEndereco } from '@/lib/endereco';
+import { AVISA, agora, filaDe, tocarFila } from '@/lib/radio';
 import { NOME_DA_FAMILIA, ORDEM_DAS_FAMILIAS, semAcento } from '@/lib/textos';
 import Like from './Like';
 
@@ -15,9 +16,9 @@ const TUDO = { q: '', familia: '', uma: false, ate: PASSO };
 // cada uma é uma música diferente — mesma letra e mesmo material de vídeo,
 // outra interpretação. Empilhar as duas dentro de um card só obrigava a
 // escolher antes de ouvir, e escondia o clipe atrás de um segundo clique.
-function Card({ m, contador }) {
+function Card({ m, contador, tocando }) {
   return (
-    <div className="card">
+    <div className={`card${tocando ? ' no-ar' : ''}`}>
       {/* `prefetch={false}`: cada página de música leva os prompts dela (uns 40
           KB). Com a prévia ligada, só rolar a grade baixava todas. */}
       <Link className="capa" href={`/${m.id}`} prefetch={false}>
@@ -50,6 +51,14 @@ function Card({ m, contador }) {
 
 export default function Acervo({ musicas, contador }) {
   const [f, setF] = useState(TUDO);
+  const [noAr, setNoAr] = useState('');
+
+  useEffect(() => {
+    const ouvir = (e) => setNoAr(e.detail);
+    setNoAr(agora());
+    window.addEventListener(AVISA, ouvir);
+    return () => window.removeEventListener(AVISA, ouvir);
+  }, []);
 
   // O filtro mora no endereço: dá para mandar "só as de sertanejo" para alguém,
   // e voltar da página de uma música não perde o que se estava procurando.
@@ -87,6 +96,7 @@ export default function Acervo({ musicas, contador }) {
     return { base: b, contas: c, lista: f.familia ? b.filter((m) => m.familia === f.familia) : b };
   }, [musicas, f.q, f.uma, f.familia]);
 
+  const fila = useMemo(() => filaDe(lista), [lista]);
   const visiveis = lista.slice(0, f.ate);
   const faltam = lista.length - visiveis.length;
 
@@ -108,6 +118,11 @@ export default function Acervo({ musicas, contador }) {
         <span className="conta" aria-live="polite">
           {lista.length === 1 ? '1 música' : `${lista.length} músicas`}
         </span>
+        {fila.length > 1 ? (
+          <button className="tocar-tudo" onClick={() => tocarFila(fila, NOME_DA_FAMILIA[f.familia] || '')}>
+            <span aria-hidden="true">▶</span> tocar em sequência
+          </button>
+        ) : null}
         <div className="chips" role="group" aria-label="filtrar por estilo">
           <button className="chip" aria-pressed={!f.familia} onClick={() => muda({ familia: '' })}>
             todas <i>{base.length}</i>
@@ -129,7 +144,7 @@ export default function Acervo({ musicas, contador }) {
       {lista.length ? (
         <div className="grade musicas">
           {visiveis.map((m) => (
-            <Card key={m.id} m={m} contador={contador} />
+            <Card key={m.id} m={m} contador={contador} tocando={m.id === noAr} />
           ))}
         </div>
       ) : (

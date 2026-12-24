@@ -56,6 +56,12 @@ painel local  --aprova-->  publica-hf  --mídia-->  dataset no Hugging Face
   included in the build.
 - **Identity:** each song’s `MVD-000` ID and version form its page URL
   (`/mvd-014-v1`). The old URL format (`/mvd-014`) still opens the approved version.
+- **Play in order:** the home page button queues all tracks that match the search and style filters
+  (including those hidden behind "mostrar mais"), with one version per track. The player lives in the `layout`,
+  which stays mounted when you switch pages, so playback continues (`app/Radio.js`, `lib/radio.js`).
+- **Which video inspired the track:** new productions include the analysis `slug` in the manifest
+  (`analise`). Older productions are listed in `data/inspiracoes.json` and matched by text.
+  `npm test` checks that each analysis prompt appears in the request.
 - **Lyrics:** they come from the plan included in the manifest. A derivative
   production without its own plan uses the parent production’s lyrics.
 - **Search styles:** the planner enters genres as free text, and `lib/textos.js`

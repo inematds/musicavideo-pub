@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { acharAnalise, analises, carregarAcervo } from '@/lib/acervo';
+import { acharAnalise, analises, carregarAcervo, musicasDa } from '@/lib/acervo';
 import { pedacos, secoesDoDoc } from '@/lib/documento';
 import { previa } from '@/lib/site';
 import { cortar } from '@/lib/textos';
@@ -47,9 +47,11 @@ function duracao(s) {
 
 export default async function Analise({ params }) {
   const { slug } = await params;
-  const a = acharAnalise(carregarAcervo(), slug);
+  const acervo = carregarAcervo();
+  const a = acharAnalise(acervo, slug);
   if (!a) notFound();
   const secoes = secoesDoDoc(a.doc);
+  const nasceram = musicasDa(acervo, a);
   return (
     <div className="ficha">
       <p className="meta"><Link href="/analises">← as análises</Link></p>
@@ -73,6 +75,16 @@ export default async function Analise({ params }) {
         </p>
       ) : null}
       {a.resumo ? <p className="lead">{a.resumo}</p> : null}
+      {nasceram.length ? (
+        <p className="acoes">
+          <span>{nasceram.length === 1 ? 'Esta análise virou música:' : 'Esta análise virou músicas:'}</span>
+          {nasceram.map((m) => (
+            <Link className="acao" key={m.id} href={`/${m.id}`} prefetch={false}>
+              ♪ {m.producao.titulo} →
+            </Link>
+          ))}
+        </p>
+      ) : null}
       <p className="meta">
         Abaixo, como o vídeo foi feito: luz, câmera, cortes, som e texto na tela. No fim, os passos e
         os prompts para você refazer algo parecido.

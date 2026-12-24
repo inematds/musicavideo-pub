@@ -1,5 +1,16 @@
 # CHANGELOG — INEMA MUSICAVIDEO V2
 
+## 2.5.1 — 2026-12-24
+
+- **Tocar em sequência.** Um botão ao lado da busca toca o que está na tela, uma
+  música depois da outra, e respeita o estilo e a busca: dá para pôr só o sertanejo.
+  A barra fica embaixo e continua tocando quando se abre outra página do site. Tem
+  próxima, anterior e embaralhar; onde o navegador permite, avançar e voltar respondem
+  também aos botões do fone e da tela bloqueada. De cada música toca uma versão só.
+- **De que vídeo a música nasceu.** Muita música do acervo começou numa análise daqui.
+  Agora a página da música leva à análise, e a da análise leva à música. As 19 que já
+  estavam no ar foram ligadas pelo texto: o prompt da análise está inteiro no pedido.
+
 ## 2.4.1 — 2026-12-22
 
 Pacote de melhorias aprovado pelo dono depois da auditoria de 22/12.

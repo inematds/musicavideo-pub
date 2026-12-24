@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import {
   acharMusica,
   acharProducao,
+  analiseDe,
   capaDeitada,
   carregarAcervo,
   langDaLetra,
@@ -212,6 +213,7 @@ function Musica({ acervo, m, irmas }) {
   const lista = acervo.musicavideo;
   const raiz = raizDe(lista, x);
   const pedido = pedidoDe(lista, x);
+  const inspirou = analiseDe(acervo, x);
   const virou = ['a música', 'a capa', f.clipe && 'o clipe'].filter(Boolean);
   // O mesmo canto com outro clipe: cada produção leva à versão que ela aprovou.
   const outros = outrosClipes(lista, x)
@@ -292,6 +294,12 @@ function Musica({ acervo, m, irmas }) {
                   ? `Foi este texto que virou ${virou.slice(0, -1).join(', ')} e ${virou[virou.length - 1]}.`
                   : `A música veio de ${raiz.mvd}, e este foi o pedido dela. O clipe daqui é outro.`}
               </p>
+              {inspirou ? (
+                <p className="meta">
+                  Ele saiu da análise de um vídeo:{' '}
+                  <Link href={`/analises/${inspirou.id}`} prefetch={false}>{cortar(inspirou.nome, 90)} →</Link>
+                </p>
+              ) : null}
               <Pedido texto={pedido} />
             </>
           ) : null}

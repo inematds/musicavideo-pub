@@ -53,6 +53,13 @@ painel local  --aprova-->  publica-hf  --mídia-->  dataset no Hugging Face
   partir do MESMO coletor que o painel local usa. Mora aqui no repo e viaja no build.
 - **Identidade:** cada música é `MVD-000` + versão, e é a URL da página
   (`/mvd-014-v1`). A forma antiga (`/mvd-014`) continua abrindo a versão aprovada.
+- **Tocar em sequência:** o botão da home monta a fila com tudo o que a busca e o estilo
+  acharam (também o que está atrás do "mostrar mais"), uma versão por música. O player
+  mora no `layout`, que não é desmontado ao trocar de página, e por isso não para
+  (`app/Radio.js`, `lib/radio.js`).
+- **De que vídeo a música nasceu:** produção nova traz o `slug` da análise no manifesto
+  (`analise`). As antigas estão em `data/inspiracoes.json`, ligadas pelo texto, e o
+  `npm test` confere que o prompt de cada análise está mesmo no pedido.
 - **Letra:** sai do plano que já vem no manifesto. Produção derivada, sem plano
   próprio, usa a da produção-mãe.
 - **Estilos da busca:** os gêneros são texto livre do planejador; `lib/textos.js`

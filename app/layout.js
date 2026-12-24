@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { CODIGO, GUIA, NOME, SITE, VERSAO } from '@/lib/site';
 import Nav from './Nav';
+import Radio from './Radio';
 import UmPorVez from './UmPorVez';
 import './globals.css';
 
@@ -61,6 +62,7 @@ export default function RootLayout({ children }) {
             Nas análises, o texto é nosso e os vídeos são dos autores: ficam no endereço original.
           </p>
         </footer>
+        <Radio />
         <UmPorVez />
       </body>
     </html>
